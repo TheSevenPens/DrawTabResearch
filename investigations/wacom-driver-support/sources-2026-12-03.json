@@ -1,0 +1,328 @@
+{
+  "CheckedOnUtc": "2026-12-03",
+  "Scope": "Index of retrieved or cited sources, not a complete inventory of all releases. Case variants and pages covering multiple builds are not separate releases. A missing page or model name does not prove removal.",
+  "RetrievedReleaseNoteUrls": [
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.20.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.21.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.22.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.23.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.24.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.25.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.27.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.28.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.29.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.30.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.31.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.32.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.33.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.34.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.35.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.36.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.37.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.38.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.39.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.40.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.41.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.42.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.43.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.44.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.45.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.46.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.0.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.1-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.1-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.12-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.13-4.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.14-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.14-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.2-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.2-4.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.3-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.4-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.4-5.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.5-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.6-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.7-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.8-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.9-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/mac_6.3.23.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.20.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.21.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.22.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.23.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.24.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.25.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.27.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.28.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.29.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.30.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.31.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.32.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.33.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.34.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.35.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.36.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.37.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.38.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.39.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.40.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.41.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.42.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.43.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.44.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.45.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.46.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.1-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.1-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.12-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.13-4.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.14-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.2-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.2-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.3-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.4-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.4-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.5-5.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.6-1.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.6-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.7-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.8-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.8-3.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.8-5.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.8-6.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.9-2.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.20.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.21.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.22.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.23.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.24.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.25.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.27.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.28.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.29.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.30.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.32.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.33.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.34.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.35.html",
+    "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/windows_6.3.40.html"
+  ],
+  "AdditionalAuditEvidenceUrls": [
+    "https://101.wacom.com/productsupport/cintiq_manual/Cintiq21UX.pdf#page=2",
+    "https://community.wacom.com.cn/driver_detail_1698.html",
+    "https://device.report/m/2b00c8cee830e0347a54327941d2939ca93c0d8a9149604198c569d94656f4e2",
+    "https://github.com/TheSevenPens/DrawTabData/blob/3456860caaa9ae980d622bb9ca9bd44123fef3e3/data/tablets/WACOM-tablets.json",
+    "https://link.wacom.com/wdc/update.xml",
+    "https://support.wacom.com/hc/en-us/articles/1500006264541",
+    "https://support.wacom.com/hc/en-us/articles/35307611485463",
+    "https://support.wacom.com/hc/zh-tw/articles/1500006341242",
+    "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+    "https://www.wacom.com/en-us/enterprise/signature-solutions/products/discontinued-products"
+  ],
+  "UpdaterManifest": {
+    "Url": "https://link.wacom.com/wdc/update.xml",
+    "SnapshotSha256": "276a1e5102f582e35a75989a02dcc9e7bf667fd373bf0ff996767766021c0518",
+    "SelectedProductBoundsByOS": {
+      "Windows": [
+        {
+          "name": "Intuos4 XL",
+          "sensorid": "90833083",
+          "drivermin": "6.3.8-4",
+          "drivermax": "6.4.3-1"
+        },
+        {
+          "name": "Intuos5 PT S",
+          "sensorid": "90832934",
+          "drivermin": "6.3.8-4",
+          "drivermax": "6.3.46-1"
+        },
+        {
+          "name": "Cintiq 12WX",
+          "sensorid": "90833094",
+          "drivermin": "6.3.8-4",
+          "drivermax": "6.3.40-2"
+        },
+        {
+          "name": "Cintiq 21UX 2",
+          "sensorid": "90833100",
+          "drivermin": "6.3.8-4",
+          "drivermax": "6.3.40-2"
+        },
+        {
+          "name": "Cintiq Companion Hybrid",
+          "sensorid": "90833671",
+          "drivermin": "6.3.8-4",
+          "drivermax": "6.3.46-1"
+        },
+        {
+          "name": "Cintiq Companion 2",
+          "sensorid": "90833701",
+          "drivermin": "6.3.11w3",
+          "drivermax": "6.4.7-3"
+        },
+        {
+          "name": "MobileStudio Pro 13 (1.0)",
+          "sensorid": "90833741",
+          "drivermin": "6.3.18-3",
+          "drivermax": null
+        },
+        {
+          "name": "MobileStudio Pro 16 (1.0)",
+          "sensorid": "90833742",
+          "drivermin": "6.3.18-3",
+          "drivermax": null
+        },
+        {
+          "name": "Cintiq Pro 13",
+          "sensorid": "90833743",
+          "drivermin": "6.3.19-3",
+          "drivermax": "6.4.12-3"
+        },
+        {
+          "name": "Cintiq Pro 16",
+          "sensorid": "90833744",
+          "drivermin": "6.3.19-3",
+          "drivermax": null
+        },
+        {
+          "name": "One by Wacom S",
+          "sensorid": "90833664",
+          "drivermin": "6.3.25-5",
+          "drivermax": "6.4.3-1"
+        },
+        {
+          "name": "One by Wacom M",
+          "sensorid": "90833665",
+          "drivermin": "6.3.25-5",
+          "drivermax": "6.4.3-1"
+        },
+        {
+          "name": "One by Wacom S",
+          "sensorid": "90833786",
+          "drivermin": "6.3.24-2",
+          "drivermax": null
+        },
+        {
+          "name": "One by Wacom M",
+          "sensorid": "90833787",
+          "drivermin": "6.3.24-2",
+          "drivermax": null
+        }
+      ],
+      "macOS": [
+        {
+          "name": "Intuos4 XL",
+          "sensorid": "90833083",
+          "drivermin": "6.3.8-2",
+          "drivermax": "6.4.3-2"
+        },
+        {
+          "name": "Intuos5 PT S",
+          "sensorid": "90832934",
+          "drivermin": "6.3.8-2",
+          "drivermax": "6.3.46-1"
+        },
+        {
+          "name": "Cintiq 12WX",
+          "sensorid": "90833094",
+          "drivermin": "6.3.8-2",
+          "drivermax": "6.3.40-2"
+        },
+        {
+          "name": "Cintiq 21UX 2",
+          "sensorid": "90833100",
+          "drivermin": "6.3.8-2",
+          "drivermax": "6.3.40-2"
+        },
+        {
+          "name": "Cintiq Companion Hybrid",
+          "sensorid": "90833671",
+          "drivermin": "6.3.8-2",
+          "drivermax": "6.3.46-1"
+        },
+        {
+          "name": "Cintiq Companion 2",
+          "sensorid": "90833701",
+          "drivermin": "6.3.11w3",
+          "drivermax": "6.4.7-2"
+        },
+        {
+          "name": "MobileStudio Pro 13 (1.0)",
+          "sensorid": "90833741",
+          "drivermin": "6.3.18-4",
+          "drivermax": null
+        },
+        {
+          "name": "MobileStudio Pro 16 (1.0)",
+          "sensorid": "90833742",
+          "drivermin": "6.3.18-4",
+          "drivermax": null
+        },
+        {
+          "name": "Cintiq Pro 13",
+          "sensorid": "90833743",
+          "drivermin": "6.3.19-6",
+          "drivermax": null
+        },
+        {
+          "name": "Cintiq Pro 16",
+          "sensorid": "90833744",
+          "drivermin": "6.3.19-6",
+          "drivermax": null
+        },
+        {
+          "name": "One by Wacom S",
+          "sensorid": "90833664",
+          "drivermin": "6.3.25-2",
+          "drivermax": "6.4.3-2"
+        },
+        {
+          "name": "One by Wacom M",
+          "sensorid": "90833665",
+          "drivermin": "6.3.25-2",
+          "drivermax": "6.4.3-2"
+        },
+        {
+          "name": "One by Wacom S",
+          "sensorid": "90833786",
+          "drivermin": "6.3.24-1",
+          "drivermax": null
+        },
+        {
+          "name": "One by Wacom M",
+          "sensorid": "90833787",
+          "drivermin": "6.3.24-1",
+          "drivermax": null
+        }
+      ]
+    }
+  },
+  "UnresolvedExamples": [
+    {
+      "OS": "macOS",
+      "Version": "6.4.15-1",
+      "Finding": "Public installer and Homebrew history verify availability, but no separate build-specific removal note was found.",
+      "References": [
+        "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7",
+        "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+      ]
+    },
+    {
+      "OS": "Windows and macOS",
+      "Version": "After 6.3.15-3",
+      "Finding": "No explicit next-build drop notice verified for Intuos3 and first-generation Cintiq 21UX. The manufacturer update manifest and model-specific support pages establish an endpoint, not the removal-note publication date.",
+      "References": [
+        "https://link.wacom.com/wdc/update.xml",
+        "https://support.wacom.com/hc/en-us/articles/1500006264541"
+      ]
+    }
+  ]
+}
