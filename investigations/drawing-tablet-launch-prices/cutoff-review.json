@@ -1,0 +1,22 @@
+[
+  {
+    "workbook_row": 9,
+    "Brand": "HUION",
+    "Model ID": "GT220V2",
+    "Product": "Kamvas GT-220 V2 (GT220V2)",
+    "Launch price (USD)": null,
+    "Launch price basis": "Not verified",
+    "Dated retail (USD)": 599,
+    "Current retail (USD)": null,
+    "Current availability": "no verified new US offer found",
+    "Current offer / condition": "new",
+    "Checked on": "2026-11-04",
+    "Historical coverage": "Dated retail only",
+    "Current coverage": "No verified USD quote",
+    "Catalog release": "2016",
+    "Release assessment": "partial",
+    "Evidence IDs": "P079, P080, P081",
+    "Price qualifications": "8192 pressure revision, not early 2048 V2. Window uncertainty: catalog 2016 may describe 2048-pressure predecessor; exact 8192 revision documented September 2017. Later 599 price does not resolve revision or first launch date. Exclude from precise launch-price trend. Later price list names GT220V2, does not separately identify pressure revision. Not verified launch; earlier 2048 prices excluded. Search found no verified new US retail offer for exact model. This is not proof of worldwide discontinuation.",
+    "Entity ID": "huion.tablet.gt220v2"
+  }
+]

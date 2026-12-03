@@ -8,6 +8,9 @@ Research on drawing tablets, pen displays, drivers, and related software. Each i
 
 - [Wacom Driver Support Lifespans](investigations/wacom-driver-support/README.md) tracks model-level Windows and macOS endpoints, release-note evidence, and a reproducible support-duration histogram.
 
+- [Drawing Tablet Release Dates](investigations/tablet-release-dates/README.md) preserves the model-level source evidence and the 2026 judgment audit, including uncertain dates and proposed corrections.
+- [Drawing Tablet Launch Prices](investigations/drawing-tablet-launch-prices/README.md) preserves workbook observations, source references, and grouping caveats for screenless tablets and pen displays.
+
 ## OpenTabletDriver on Linux
 
 - [Install OpenTabletDriver](otd-linux-install-guide/linux-otd-install.md)
