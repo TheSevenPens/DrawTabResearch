@@ -1,0 +1,101 @@
+{
+  "source_workbook": "pen-tablet-and-display-prices.xlsx",
+  "sha256": "837cf132bda74de685f08e8b453956e4fed62bd191a10caa652e9b719e7f6bcb",
+  "sheet_counts": {
+    "Prices": 80,
+    "Uncertain candidates": 11,
+    "Other package offers": 1,
+    "Pen display prices": 97,
+    "Price evidence": 298,
+    "Cutoff review": 1,
+    "Release scope": 98,
+    "Methodology": 17
+  },
+  "methodology": [
+    {
+      "workbook_row": 6,
+      "field": "As of",
+      "value": "2026-11-04. Prices are advertised page observations, not completed transactions or a guarantee of availability."
+    },
+    {
+      "workbook_row": 7,
+      "field": "Included population",
+      "value": "80 Explorer records with Model.Type = PENTABLET and releases inside 2016-11-04 through 2026-11-04 inclusive. Screen displays, standalone tablets, accessories, and older dated pen tablets are excluded."
+    },
+    {
+      "workbook_row": 8,
+      "field": "Uncertain dates",
+      "value": "11 candidates are separate: three have only the boundary year 2016; eight have no release date. 125 older pen-tablet records are outside the window."
+    },
+    {
+      "workbook_row": 9,
+      "field": "Explorer snapshot",
+      "value": "Version 2026.11.01, commit a02671e4a91fe994c912599da57b2e8ba303c606. Brand bundles were checked against the manifest counts and SHA-256 hashes. Explorer has no price fields."
+    },
+    {
+      "workbook_row": 10,
+      "field": "Explorer manifest",
+      "value": "https://thesevenpens.github.io/DrawTabDataExplorer/version.json"
+    },
+    {
+      "workbook_row": 11,
+      "field": "Explorer table",
+      "value": "https://thesevenpens.github.io/DrawTabDataExplorer/tablets"
+    },
+    {
+      "workbook_row": 12,
+      "field": "Release precision",
+      "value": "Exact dates are Excel dates. Month-only and year-only releases remain text with explicit precision; no missing day or month is invented. These are Explorer assertions unless a note describes independent evidence."
+    },
+    {
+      "workbook_row": 13,
+      "field": "Launch MSRP",
+      "value": "Original recommended/list prices supported by launch or contemporary evidence where available. The adjacent kind field preserves qualifications such as a FROM price. Unknown is never zero."
+    },
+    {
+      "workbook_row": 14,
+      "field": "Early retail",
+      "value": "Dated launch-era or review-era retail is recorded separately from MSRP. The evidence date and kind establish whether it is contemporaneous with launch; a later review is not proof of the original launch price."
+    },
+    {
+      "workbook_row": 15,
+      "field": "Later list prices",
+      "value": "Historic list/regular prices after launch are kept in their own columns. A current crossed-out or compare-at price is not treated as launch MSRP."
+    },
+    {
+      "workbook_row": 16,
+      "field": "Current prices",
+      "value": "New-product advertised retail. USD is preferred. Non-US offers retain their native currency and region. Sold-out or discontinued prices are labelled as unavailable listings, not purchasable offers. No currency conversion, used, or refurbished prices are used."
+    },
+    {
+      "workbook_row": 17,
+      "field": "Stock and checkout",
+      "value": "In stock and Add to cart are source-page indications. Some pages expose conflicting stock text. No checkout was completed, so delivery eligibility, taxes, shipping, and final stock are not verified."
+    },
+    {
+      "workbook_row": 18,
+      "field": "Product matching",
+      "value": "Model IDs, wired/Bluetooth, size, generation, package, and pressure-level revisions remain distinct. The package/model-match and notes fields identify uncertain matches. Separate bundle offers are not inserted into tablet-only current prices."
+    },
+    {
+      "workbook_row": 19,
+      "field": "Sources",
+      "value": "Exact Explorer, launch/early, historical, and current URLs sit beside the relevant model. When an amount is unknown, a URL can still support stock, identity, or a failed price lookup. Multiple URLs in one cell support the same observation or caveat."
+    },
+    {
+      "workbook_row": 20,
+      "field": "Search limitations",
+      "value": "Unknown means a reliable price was not located in this research, not that a product was free or never sold. Listings can change, and stale search snippets can differ from opened pages. Prefer the documented refreshed product-page observation."
+    },
+    {
+      "workbook_row": 21,
+      "field": "Important comparisons",
+      "value": "Wacom PTH-660 original MSRP is $349.95, not its later $379.95 price. Xencelabs V1/V2 and tablet-only/bundle pricing are not interchangeable. Veikk Voila L current 16K-pressure listing differs from its original 8K launch specification."
+    },
+    {
+      "workbook_row": 22,
+      "field": "Using the workbook",
+      "value": "Filter the Prices table by brand, model, availability, currency, or evidence kind. Frozen headers and identifiers remain visible. No change percentages are calculated because missing dates, packages, regions, or exact versions can prevent a valid like-for-like comparison."
+    }
+  ]
+}
