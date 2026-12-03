@@ -1,0 +1,822 @@
+[
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenPilotWin_1.1.0.261105",
+    "listingDate": "2026-11-16",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=5007&pid=1295&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/pilot-pro.html",
+    "sourceModel": "Pilot Pro Editing Console",
+    "updateLogMarkerCount": 3,
+    "platformText": "Windows 10 or newer"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenPilotMac_1.1.0.20261111",
+    "listingDate": "2026-11-16",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4981&pid=1295&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/pilot-pro.html",
+    "sourceModel": "Pilot Pro Editing Console",
+    "updateLogMarkerCount": 3,
+    "platformText": "macOS 11.0 or newer"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.21_261026",
+    "listingDate": "2026-10-29",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4948&pid=1342&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-14.html",
+    "sourceModel": "Artist Ultra 14",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.13 or newer"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.21_260918",
+    "listingDate": "2026-10-14",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4855&pid=1133&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/deco-mini7-v2.html",
+    "sourceModel": "Deco mini7 V2",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.13 or newer"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.18_260723",
+    "listingDate": "2026-07-31",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4722&pid=1342&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-14.html",
+    "sourceModel": "Artist Ultra 14",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.22.261116",
+    "listingDate": "2026-11-18",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=5059&pid=1342&ext=exe",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-14.html",
+    "sourceModel": "Artist Ultra 14",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10/11"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.21.261022",
+    "listingDate": "2026-10-29",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4935&pid=1360&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-16-3rd-25k.html",
+    "sourceModel": "Artist 16 3rd (2.5K)",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10/11"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.19.260907",
+    "listingDate": "2026-10-14",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4868&pid=1342&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-14.html",
+    "sourceModel": "Artist Ultra 14",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.18.260720",
+    "listingDate": "2026-07-31",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4735&pid=1342&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-14.html",
+    "sourceModel": "Artist Ultra 14",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-4.0.21_260916.deb",
+    "listingDate": "2026-11-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=5033&pid=1342&ext=21_260916",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-14.html",
+    "sourceModel": "Artist Ultra 14",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Debian、elementary OS、Mint、ezgo Linux、Pop!_OS"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-4.0.21_260916.rpm",
+    "listingDate": "2026-11-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=5046&pid=1342&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-14.html",
+    "sourceModel": "Artist Ultra 14",
+    "updateLogMarkerCount": 1,
+    "platformText": "Centos、Fedora、Red Hat、OpenSUSE、Mageia"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.18_260716",
+    "listingDate": "2026-07-28",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4696&pid=1242&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.17_260623",
+    "listingDate": "2026-07-01",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4613&pid=1321&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-12-pro-lite.html",
+    "sourceModel": "Artist 12 Pro Lite",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.13 or newer"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.15_260424",
+    "listingDate": "2026-04-28",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4469&pid=1242&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": "macOS 12 or newer"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.14_260313",
+    "listingDate": "2026-03-18",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4255&pid=1242&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.17.260626",
+    "listingDate": "2026-07-10",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4644&pid=1242&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.14.260211",
+    "listingDate": "2026-03-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4229&pid=1242&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.13.251216",
+    "listingDate": "2026-01-06",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4100&pid=1242&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.15-260422.tar.gz",
+    "listingDate": "2026-04-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4404&pid=1242&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Centos、Fedora、Red Hat、Manjaro、Arch、Debian、OpenSUSE、elementary OS、Mint、ezgo Linux、Pop!_OS、Mageia"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.13-251226.tar.gz",
+    "listingDate": "2025-12-31",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4032&pid=1242&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-ultra-16.html",
+    "sourceModel": "Artist Ultra 16",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.15-260422.deb",
+    "listingDate": "2026-04-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4417&pid=1321&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-12-pro-lite.html",
+    "sourceModel": "Artist 12 Pro Lite",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Debian、elementary OS、Mint、ezgo Linux、Pop!_OS"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.13-251226.deb",
+    "listingDate": "2025-12-31",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4045&pid=680&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-24.html",
+    "sourceModel": "Artist 24",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Debian、elementary OS、Mint、ezgo Linux、Pop!_OS"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.15-260422.rpm",
+    "listingDate": "2026-04-24",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4430&pid=1321&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-12-pro-lite.html",
+    "sourceModel": "Artist 12 Pro Lite",
+    "updateLogMarkerCount": 1,
+    "platformText": "Centos、Fedora、Red Hat、OpenSUSE、Mageia"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-4.0.13.251226.rpm",
+    "listingDate": "2025-12-31",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4058&pid=680&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-24.html",
+    "sourceModel": "Artist 24",
+    "updateLogMarkerCount": 1,
+    "platformText": "Centos、Fedora、Red Hat、OpenSUSE、Mageia"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_3.4.15_240313",
+    "listingDate": "2024-04-15",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2818&pid=1321&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-12-pro-lite.html",
+    "sourceModel": "Artist 12 Pro Lite",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.12 or newer"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "Mac10.10",
+    "listingDate": "2023-10-14",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2752&pid=1321&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-12-pro-lite.html",
+    "sourceModel": "Artist 12 Pro Lite",
+    "updateLogMarkerCount": 1,
+    "platformText": "Previous versions"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.14.260211",
+    "listingDate": "2026-03-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4216&pid=1321&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-12-pro-lite.html",
+    "sourceModel": "Artist 12 Pro Lite",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10/11"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.14_260319",
+    "listingDate": "2026-03-20",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4284&pid=1282&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-27-gen-2.html",
+    "sourceModel": "Artist Pro 27 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.15.260319",
+    "listingDate": "2026-03-20",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4297&pid=1282&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-27-gen-2.html",
+    "sourceModel": "Artist Pro 27 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-4.0.21_260916.tar.gz",
+    "listingDate": "2026-11-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=5020&pid=1282&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-27-gen-2.html",
+    "sourceModel": "Artist Pro 27 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Centos、Fedora、Red Hat、Manjaro、Arch、Debian、OpenSUSE、elementary OS、Mint、ezgo Linux、Pop!_OS、Mageia"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.15_260424",
+    "listingDate": "2026-04-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4456&pid=1211&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-22-gen-2.html",
+    "sourceModel": "Artist Pro 22 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.14_260313",
+    "listingDate": "2026-03-18",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=4242&pid=1211&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-22-gen-2.html",
+    "sourceModel": "Artist Pro 22 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.5-241126.tar.gz",
+    "listingDate": "2024-12-02",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3538&pid=1211&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-22-gen-2.html",
+    "sourceModel": "Artist Pro 22 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.5-241126.deb",
+    "listingDate": "2024-12-02",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3539&pid=1211&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-22-gen-2.html",
+    "sourceModel": "Artist Pro 22 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.5-241126.rpm",
+    "listingDate": "2024-12-02",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3540&pid=1211&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-22-gen-2.html",
+    "sourceModel": "Artist Pro 22 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.8_250414",
+    "listingDate": "2025-04-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3820&pid=1172&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-24-gen-2-165hz.html",
+    "sourceModel": "Artist Pro 24 (Gen 2) 165Hz",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.0_231220",
+    "listingDate": "2024-04-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2792&pid=1016&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-pro-16-gen-2.html",
+    "sourceModel": "Artist Pro 16 (Gen 2)",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.12 or newer"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux3.4.9-231023.tar.gz",
+    "listingDate": "2023-10-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1936&pid=46&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/star-g430.html",
+    "sourceModel": "Star G430",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Centos、Fedora、Red Hat、Manjaro、Arch、Debian、OpenSUSE、elementary OS、Mint、ezgo Linux、Pop!_OS、Mageia"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux_3.4.9_231023.deb",
+    "listingDate": "2023-10-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1949&pid=46&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/star-g430.html",
+    "sourceModel": "Star G430",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Debian、elementary OS、Mint、ezgo Linux、Pop!_OS"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-3.4.9-231023.rpm",
+    "listingDate": "2023-10-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1948&pid=46&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/star-g430.html",
+    "sourceModel": "Star G430",
+    "updateLogMarkerCount": 1,
+    "platformText": "Centos、Fedora、Red Hat、OpenSUSE、Mageia"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux3.4.9-240607.tar.gz",
+    "listingDate": "2024-06-18",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2901&pid=67&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22e-pro.html",
+    "sourceModel": "Artist 22E Pro",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Centos、Fedora、Red Hat、Manjaro、Arch、Debian、OpenSUSE、elementary OS、Mint、ezgo Linux、Pop!_OS、Mageia"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPENLinux3.4.9-240607.deb",
+    "listingDate": "2024-08-19",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3250&pid=67&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22e-pro.html",
+    "sourceModel": "Artist 22E Pro",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Debian、elementary OS、Mint、ezgo Linux、Pop!_OS"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-3.4.9-240607.rpm",
+    "listingDate": "2024-08-19",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3251&pid=67&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22e-pro.html",
+    "sourceModel": "Artist 22E Pro",
+    "updateLogMarkerCount": 1,
+    "platformText": "Centos、Fedora、Red Hat、OpenSUSE、Mageia"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_3.4.14.240603",
+    "listingDate": "2024-06-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2866&pid=67&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22e-pro.html",
+    "sourceModel": "Artist 22E Pro",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10/11"
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux3.4.9-240131.tar.gz",
+    "listingDate": "2024-04-16",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2829&pid=300&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/deco-02.html",
+    "sourceModel": "Deco 02",
+    "updateLogMarkerCount": 1,
+    "platformText": "Ubuntu、Centos、Fedora、Red Hat、Manjaro、Arch、Debian、OpenSUSE、elementary OS、Mint、ezgo Linux、Pop!_OS、Mageia"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.4.240923",
+    "listingDate": "2024-09-26",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3390&pid=1185&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-13-3-pro-v2.html",
+    "sourceModel": "Artist 13.3 Pro V2",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_3.4.11_231204",
+    "listingDate": "2023-12-12",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2444&pid=1042&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22-plus.html",
+    "sourceModel": "Artist 22 Plus",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "Artist 2048 for Catalina(20191225)",
+    "listingDate": "2019-12-25",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1601&pid=61&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22e.html",
+    "sourceModel": "Artist 22E",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.15"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "Artist series 16/22HD/22E",
+    "listingDate": "2018-09-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=369&pid=61&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22e.html",
+    "sourceModel": "Artist 22E",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.10~10.14"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "Artist 10S/16/22HD/22E beta driver",
+    "listingDate": "2018-09-14",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=515&pid=61&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-22e.html",
+    "sourceModel": "Artist 22E",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_3.4.14_240125",
+    "listingDate": "2024-01-25",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2486&pid=42&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-03.html",
+    "sourceModel": "Star 03",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.12 or newer"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_3.4.13.231129",
+    "listingDate": "2023-12-12",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2460&pid=964&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-24-fhd.html",
+    "sourceModel": "Artist 24 (FHD)",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_2.1.8.210330",
+    "listingDate": "2021-05-13",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1706&pid=64&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-15-6.html",
+    "sourceModel": "Artist 15.6",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.10~11.0"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_1.6.4.210812",
+    "listingDate": "2021-08-16",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1707&pid=64&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-15-6.html",
+    "sourceModel": "Artist 15.6",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_3.3.9.220815",
+    "listingDate": "2022-08-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2346&pid=63&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-13-3.html",
+    "sourceModel": "Artist 13.3",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10/11"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "Artist10S (5543) for Mac",
+    "listingDate": "2018-09-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=372&pid=59&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-10s.html",
+    "sourceModel": "Artist 10S",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.10~10.14"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "Artist10S (5543)",
+    "listingDate": "2018-09-14",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=85&pid=59&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/artist-10s.html",
+    "sourceModel": "Artist 10S",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "Wireless Pairing Tool for Win",
+    "listingDate": "2023-05-07",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1994&pid=660&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/deco-pro-sw-mw.html",
+    "sourceModel": "Deco Pro SW/MW",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux3.4.9-240607.tar.gz",
+    "listingDate": "2024-07-01",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3184&pid=660&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/deco-pro-sw-mw.html",
+    "sourceModel": "Deco Pro SW/MW",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "Wireless Pairing Tool for Mac",
+    "listingDate": "2023-03-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=1993&pid=819&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/deco-lw.html",
+    "sourceModel": "Deco LW",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XP-PENWin_1.6.4.211025_OSU",
+    "listingDate": "2021-11-03",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=89&pid=58&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-g640s.html",
+    "sourceModel": "Star G640S",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.4_240923",
+    "listingDate": "2024-09-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3403&pid=56&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-g430s.html",
+    "sourceModel": "Star G430S",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "Star 04 for Mac",
+    "listingDate": "2018-09-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=371&pid=45&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-04.html",
+    "sourceModel": "Star 04",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.10~10.14"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "Star 04",
+    "listingDate": "2018-09-14",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=84&pid=45&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-04.html",
+    "sourceModel": "Star 04",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "Star 03V1 for Windows Beta driver (the last fifth Serial No. is 1 or 2)",
+    "listingDate": "2018-08-01",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=91&pid=42&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-03.html",
+    "sourceModel": "Star 03",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "Star 01, Star 02, Star 03V1",
+    "listingDate": "2018-09-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=379&pid=40&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-02.html",
+    "sourceModel": "Star 02",
+    "updateLogMarkerCount": 1,
+    "platformText": "Mac 10.10~10.14"
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "Star 01, Star 02 beta driver",
+    "listingDate": "2018-09-14",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=516&pid=40&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/star-02.html",
+    "sourceModel": "Star 02",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10"
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.3_240814",
+    "listingDate": "2024-08-20",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3284&pid=977&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "mac",
+    "listingLabel": "XPPenMac_4.0.1_240603",
+    "listingDate": "2024-06-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2890&pid=977&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_4.0.3.240801",
+    "listingDate": "2024-08-07",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3237&pid=977&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_3.4.12.231011",
+    "listingDate": "2024-02-06",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2779&pid=977&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "XPPenWin_ShortcutRemote_3.4.9.230815",
+    "listingDate": "2023-08-17",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2553&pid=977&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.4-240815.tar.gz",
+    "listingDate": "2024-08-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3325&pid=977&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.0-240329.tar",
+    "listingDate": "2024-05-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2854&pid=977&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-3.4.9.240205.tar.gz",
+    "listingDate": "2023-05-07",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2526&pid=977&ext=gz",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.4-240815.deb",
+    "listingDate": "2024-08-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3326&pid=977&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPENLinux4.0.0-240329.deb",
+    "listingDate": "2024-08-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3299&pid=977&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-3.4.9.240205.x86_64.deb",
+    "listingDate": "2023-05-07",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2525&pid=977&ext=deb",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux4.0.4-240815.rpm",
+    "listingDate": "2024-08-27",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3327&pid=977&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-4.0.0-240329.rpm",
+    "listingDate": "2024-08-23",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=3300&pid=977&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "linux",
+    "listingLabel": "XPPenLinux-3.4.9.240205.x86_64.rpm",
+    "listingDate": "2023-05-07",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=2524&pid=977&ext=rpm",
+    "sourceUrl": "https://www.xp-pen.com/download/ack05.html",
+    "sourceModel": "ACK05",
+    "updateLogMarkerCount": 1,
+    "platformText": ""
+  },
+  {
+    "osTab": "windows",
+    "listingLabel": "AC 19 Shortcut Remote",
+    "listingDate": "2019-07-29",
+    "handlerUrl": "https://www.xp-pen.com/download/file.html?id=86&pid=79&ext=zip",
+    "sourceUrl": "https://www.xp-pen.com/download/ac-19.html",
+    "sourceModel": "AC 19",
+    "updateLogMarkerCount": 1,
+    "platformText": "Windows 7/8/10"
+  }
+]

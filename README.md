@@ -6,6 +6,8 @@ Research on drawing tablets, pen displays, drivers, and related software. Each i
 
 - [Tablet Driver Install Footprint](investigations/tablet-driver-install-footprint/README.md) covers sampled Windows, macOS, and Linux installers. It includes file fingerprints, package and filesystem evidence, and an analysis of installing drivers from multiple brands. The published findings distinguish static inspection from questions that still need live testing.
 
+- [Huion and XPPen Driver Release History](investigations/huion-xppen-driver-releases/README.md) preserves manufacturer listing evidence and repeatable Windows, macOS, and Linux collection scripts.
+
 - [Wacom Driver Support Lifespans](investigations/wacom-driver-support/README.md) tracks model-level Windows and macOS endpoints, release-note evidence, and a reproducible support-duration histogram.
 
 - [Drawing Tablet Release Dates](investigations/tablet-release-dates/README.md) preserves the model-level source evidence and the 2026 judgment audit, including uncertain dates and proposed corrections.
