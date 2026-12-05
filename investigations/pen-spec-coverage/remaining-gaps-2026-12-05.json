@@ -1,0 +1,228 @@
+{
+  "checked_on": "2026-12-05",
+  "revision": "b274382ea47ff9ba8ac6ea2e80fe88ee8ecd61b0",
+  "entries": {
+    "apple.pen.a1603": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_PUBLISHED",
+      "observation": "Apple describes pressure sensitivity without a public numeric level count.",
+      "next_check": "Leave blank unless Apple documents a numeric count or a separately labeled measurement is collected for the exact pairing.",
+      "sources": [
+        "https://www.apple.com/apple-pencil/"
+      ]
+    },
+    "apple.pen.a2051": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_PUBLISHED",
+      "observation": "Apple describes pressure sensitivity without a public numeric level count.",
+      "next_check": "Leave blank unless Apple documents a numeric count or a separately labeled measurement is collected for the exact pairing.",
+      "sources": [
+        "https://www.apple.com/apple-pencil/"
+      ]
+    },
+    "apple.pen.a2538": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_PUBLISHED",
+      "observation": "Apple describes pressure sensitivity without a public numeric level count.",
+      "next_check": "Leave blank unless Apple documents a numeric count or a separately labeled measurement is collected for the exact pairing.",
+      "sources": [
+        "https://www.apple.com/apple-pencil/"
+      ]
+    },
+    "apple.pen.a3085": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_APPLICABLE",
+      "observation": "Apple Pencil (USB-C) does not support pressure sensitivity.",
+      "next_check": "Leave the numeric field blank; do not use zero as a pressure level count.",
+      "sources": [
+        "https://www.apple.com/apple-pencil/"
+      ]
+    },
+    "digidraw.pen.m3": {
+      "fields": [
+        "Eraser"
+      ],
+      "reason": "UNVERIFIED",
+      "observation": "The product page documents two side inputs; a side button mapped to Erase does not establish a rear sensor.",
+      "next_check": "Ask for a manual that labels each end or test rear contact and eraser events with this exact pen and tablet.",
+      "sources": [
+        "https://shop.digidraw.com/products/digidraw-magic-pen-3-0"
+      ]
+    },
+    "digidraw.pen.m5": {
+      "fields": [
+        "Eraser"
+      ],
+      "reason": "UNVERIFIED",
+      "observation": "The product page documents two side inputs; a side button mapped to Erase does not establish a rear sensor.",
+      "next_check": "Ask for a manual that labels each end or test rear contact and eraser events with this exact pen and tablet.",
+      "sources": [
+        "https://shop.digidraw.com/products/digidraw-magic-pen-5-0-battery-free-stylus-pen"
+      ]
+    },
+    "huion.pen.hs230": {
+      "fields": [
+        "ButtonCount"
+      ],
+      "reason": "CONFLICTING",
+      "observation": "The Slate 11 and 13 hardware diagrams label a single programmable key; an alternate Huion manual describes two side buttons in its app instructions.",
+      "next_check": "Test both ends of the physical control in HiPaint or Huion Note and record hardware revision, observed actions and manual revision.",
+      "sources": [
+        "https://driverdl.huion.com/instruction/Kamvas-Slate-11/User_Manual_Kamvas_Slate_11_EN.pdf#page=5",
+        "https://driverdl.huion.com/instruction/Kamvas-Slate-13/User_Manual_Kamvas_Slate_13_EN.pdf#page=5",
+        "https://device.report/m/2e8a38ebbe628892f6c830856f09ffa5fe5abb572ddb22791c4bf494fca3ad0a"
+      ]
+    },
+    "huion.pen.pe330": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "PAIR_DEPENDENT",
+      "observation": "The original GT-156HD specifications give 2048; GT-156HD V2 gives 8192. Both cite PE330.",
+      "next_check": "Retain the pair-specific counts; do not pick a universal value. If the schema gains pairing-level storage, map both sources to the exact tablet IDs.",
+      "sources": [
+        "https://manualsnet.com/huion/gt-156hd",
+        "https://m.media-amazon.com/images/I/A1orVC3GOJL.pdf#page=19",
+        "https://www.pentablet.cz/user/documents/upload/Manualy/User_Manual_GT-191_GT-220%20V2.pdf"
+      ]
+    },
+    "ugee.pen.m908stylus": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "FIRMWARE_DEPENDENT",
+      "observation": "UGEE names PH23 on the M908 and qualifies 16384 as requiring a firmware upgrade.",
+      "next_check": "Record the M908 revision, firmware and driver, and verify an actual reported range before representing an older or newer unit specifically.",
+      "sources": [
+        "https://shop.ugee.com/pages/m908-specifications",
+        "https://www.ugee.com/drawing-tablets/m908"
+      ]
+    },
+    "ugee.pen.p06": {
+      "fields": [
+        "PressureLevels",
+        "ButtonCount",
+        "Eraser"
+      ],
+      "reason": "UNVERIFIED",
+      "observation": "UGEE's shared Linux feature table names P06 and PH01, not an exact-model hardware specification. XP-Pen also uses the P06 name.",
+      "next_check": "Find a UGEE-branded part listing, labeled package or exact manual and confirm its paired digitizer and physical rear/input features.",
+      "sources": [
+        "https://www.ugee.com/drawing-tablets/s1060w",
+        "https://www.ugee.com.cn/accessories/89"
+      ]
+    },
+    "wacom.pen.lp110": {
+      "fields": [
+        "PressureLevels",
+        "ButtonCount",
+        "Eraser"
+      ],
+      "reason": "UNVERIFIED",
+      "observation": "No exact-ID spec was verified. Similar Wacom LP IDs are not interchangeable evidence.",
+      "next_check": "Start with a package label, device manual, or a known device and a pen with the exact marked ID. Avoid prefix and suffix substitution.",
+      "sources": [
+        "https://support.wacom.com/hc/en-us/articles/1500006342322-Where-do-I-find-the-manual-for-a-Wacom-Device",
+        "https://kuuuube.github.io/kuuube%27s_wacom_tablet_mastersheet.pdf"
+      ]
+    },
+    "wacom.pen.lp120": {
+      "fields": [
+        "PressureLevels",
+        "ButtonCount",
+        "Eraser"
+      ],
+      "reason": "UNVERIFIED",
+      "observation": "No exact-ID spec was verified. Similar Wacom LP IDs are not interchangeable evidence.",
+      "next_check": "Start with a package label, device manual, or a known device and a pen with the exact marked ID. Avoid prefix and suffix substitution.",
+      "sources": [
+        "https://support.wacom.com/hc/en-us/articles/1500006342322-Where-do-I-find-the-manual-for-a-Wacom-Device",
+        "https://kuuuube.github.io/kuuube%27s_wacom_tablet_mastersheet.pdf"
+      ]
+    },
+    "wacom.pen.lp300e": {
+      "fields": [
+        "PressureLevels",
+        "ButtonCount",
+        "Eraser"
+      ],
+      "reason": "UNVERIFIED",
+      "observation": "No exact-ID spec was verified. Similar Wacom LP IDs are not interchangeable evidence.",
+      "next_check": "Start with a package label, device manual, or a known device and a pen with the exact marked ID. Avoid prefix and suffix substitution.",
+      "sources": [
+        "https://support.wacom.com/hc/en-us/articles/1500006342322-Where-do-I-find-the-manual-for-a-Wacom-Device",
+        "https://kuuuube.github.io/kuuube%27s_wacom_tablet_mastersheet.pdf"
+      ]
+    },
+    "wacom.pen.sp200": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_APPLICABLE",
+      "observation": "The catalog identifies an on/off tip switch, not graded pressure. The SP-300 and SP-310 are separate models.",
+      "next_check": "Leave this numeric field blank unless exact-model evidence contradicts the binary-tip classification.",
+      "sources": [
+        "https://www.manualslib.com/manual/4153286/Wacom-Sd-510c.html?page=10",
+        "https://kuuuube.github.io/kuuube%27s_wacom_tablet_mastersheet.pdf"
+      ]
+    },
+    "wacom.pen.sp200a": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_APPLICABLE",
+      "observation": "The catalog identifies an on/off tip switch, not graded pressure. The SP-300 and SP-310 are separate models.",
+      "next_check": "Leave this numeric field blank unless exact-model evidence contradicts the binary-tip classification.",
+      "sources": [
+        "https://www.manualslib.com/manual/4153286/Wacom-Sd-510c.html?page=10",
+        "https://kuuuube.github.io/kuuube%27s_wacom_tablet_mastersheet.pdf"
+      ]
+    },
+    "wacom.pen.sp210": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_APPLICABLE",
+      "observation": "The catalog identifies an on/off tip switch, not graded pressure. The SP-300 and SP-310 are separate models.",
+      "next_check": "Leave this numeric field blank unless exact-model evidence contradicts the binary-tip classification.",
+      "sources": [
+        "https://www.manualslib.com/manual/4153286/Wacom-Sd-510c.html?page=10",
+        "https://kuuuube.github.io/kuuube%27s_wacom_tablet_mastersheet.pdf"
+      ]
+    },
+    "wacom.pen.sp210a": {
+      "fields": [
+        "PressureLevels"
+      ],
+      "reason": "NOT_APPLICABLE",
+      "observation": "The catalog identifies an on/off tip switch, not graded pressure. The SP-300 and SP-310 are separate models.",
+      "next_check": "Leave this numeric field blank unless exact-model evidence contradicts the binary-tip classification.",
+      "sources": [
+        "https://www.manualslib.com/manual/4153286/Wacom-Sd-510c.html?page=10",
+        "https://kuuuube.github.io/kuuube%27s_wacom_tablet_mastersheet.pdf"
+      ]
+    },
+    "xppen.pen.p55c": {
+      "fields": [
+        "PressureLevels",
+        "ButtonCount",
+        "Eraser"
+      ],
+      "reason": "UNVERIFIED",
+      "observation": "XP-Pen identifies P55C as rechargeable and names compatible models. Its P02 specs and reseller pressure listings do not establish P55C's own controls or one exact pairing.",
+      "next_check": "Check an original P55C box/manual or hardware with its exact product label. Record pressure by the paired Artist model and inspect the tail and side input without relying on P02 specifications.",
+      "sources": [
+        "https://www.xp-pen.de/faq-0-133.html",
+        "https://www.xp-pen.com/store/buy/p05-p05s-battery-free-stylus.html"
+      ]
+    }
+  }
+}

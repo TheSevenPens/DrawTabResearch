@@ -13,6 +13,8 @@ Research on drawing tablets, pen displays, drivers, and related software. Each i
 - [Drawing Tablet Release Dates](investigations/tablet-release-dates/README.md) preserves the model-level source evidence and the 2026 judgment audit, including uncertain dates and proposed corrections.
 - [Drawing Tablet Launch Prices](investigations/drawing-tablet-launch-prices/README.md) preserves workbook observations, source references, and grouping caveats for screenless tablets and pen displays.
 
+- [Pen Spec Coverage](investigations/pen-spec-coverage/README.md) preserves the backfill methodology, remaining evidence gaps, and a repeatable coverage audit.
+
 ## OpenTabletDriver on Linux
 
 - [Install OpenTabletDriver](otd-linux-install-guide/linux-otd-install.md)
