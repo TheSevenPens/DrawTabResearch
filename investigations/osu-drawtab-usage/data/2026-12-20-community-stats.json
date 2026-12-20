@@ -1,0 +1,44 @@
+{
+  "snapshot_date_utc": "2026-12-20",
+  "osu_homepage_registered_players": 38694513,
+  "osu_stable_circleclickers": {
+    "daily_latest": {
+      "timestamp": "2026-12-20 00:00:00",
+      "value": 92414
+    },
+    "daily_prev": {
+      "timestamp": "2026-12-19 00:00:00",
+      "value": 89997
+    },
+    "weekly_latest": {
+      "timestamp": "2026-12-19 00:00:00",
+      "value": 250133
+    },
+    "monthly_latest": {
+      "timestamp": "2026-12-15 00:00:00",
+      "value": 500554
+    }
+  },
+  "osu_lazer_osuck_net_browser_observed_2026_12_20": {
+    "weekly_unique": 365603,
+    "monthly_unique_mtd": 644010,
+    "daily_peak": {
+      "date": "2026-09-19",
+      "value": 166422
+    },
+    "weekly_peak": {
+      "week": "2026-W38",
+      "value": 422476
+    },
+    "monthly_peak": {
+      "month": "2026-10",
+      "value": 853119
+    },
+    "note": "stats.osuck.net renders counters via client-side JS; values recorded via headless browser on 2026-12-20."
+  },
+  "osuconfigs_tablet_vs_mouse": {
+    "players_with_setup": 1337,
+    "tablet_pct": 83,
+    "mouse_pct": 17
+  }
+}

@@ -15,6 +15,8 @@ Research on drawing tablets, pen displays, drivers, and related software. Each i
 
 - [Pen Spec Coverage](investigations/pen-spec-coverage/README.md) preserves the backfill methodology, remaining evidence gaps, and a repeatable coverage audit.
 
+- [osu! Drawing Tablet Usage Analysis](investigations/osu-drawtab-usage/README.md) preserves dated `osuconfigs.com` and osu! community snapshots, anonymized `CTL-472` active area CSVs, and reproducible chart scripts supporting DrawingTabletDocs.
+
 ## OpenTabletDriver on Linux
 
 - [Install OpenTabletDriver](otd-linux-install-guide/linux-otd-install.md)
