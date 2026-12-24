@@ -1,32 +1,12 @@
 {
   "source": {
     "repo": "OpenTabletDriver/OpenTabletDriver",
-    "ref": "master",
-    "commit": "1cad28e3f6bc1616d4f01fbea127b105cddc0bbe",
-    "commitDate": "2025-12-05T19:05:24Z",
+    "ref": "0.6.x",
+    "commit": "3b3c521252996ec7a11c9f69d603b70c85efba21",
+    "commitDate": "2026-12-23T19:41:44Z",
     "configGlob": "OpenTabletDriver.Configurations/Configurations/*/*.json"
   },
   "tablets": [
-    {
-      "vendor": "10moon",
-      "file": "10moon/1060N.json",
-      "name": "10moon 1060N",
-      "specs": {
-        "widthMM": 254,
-        "heightMM": 152.4,
-        "maxX": 4095,
-        "maxY": 4095,
-        "penMaxPressure": 8191,
-        "penButtons": 2,
-        "auxButtons": 12
-      },
-      "identifiers": [
-        {
-          "vendorID": 2290,
-          "productID": 26641
-        }
-      ]
-    },
     {
       "vendor": "Acepen",
       "file": "Acepen/AP1060.json",
@@ -113,6 +93,26 @@
     },
     {
       "vendor": "Artisul",
+      "file": "Artisul/A801.json",
+      "name": "Artisul A801",
+      "specs": {
+        "widthMM": 202.99,
+        "heightMM": 126.99,
+        "maxX": 40598,
+        "maxY": 25398,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 4
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 109
+        }
+      ]
+    },
+    {
+      "vendor": "Artisul",
       "file": "Artisul/AP604.json",
       "name": "Artisul AP604",
       "specs": {
@@ -153,6 +153,66 @@
     },
     {
       "vendor": "Artisul",
+      "file": "Artisul/D16.json",
+      "name": "Artisul D16",
+      "specs": {
+        "widthMM": 345.46,
+        "heightMM": 194.86,
+        "maxX": 34546,
+        "maxY": 19486,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 21827,
+          "productID": 71
+        }
+      ]
+    },
+    {
+      "vendor": "Artisul",
+      "file": "Artisul/D22.json",
+      "name": "Artisul D22",
+      "specs": {
+        "widthMM": 476.758,
+        "heightMM": 267.97,
+        "maxX": 37540,
+        "maxY": 21100,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": 7
+      },
+      "identifiers": [
+        {
+          "vendorID": 21827,
+          "productID": 72
+        }
+      ]
+    },
+    {
+      "vendor": "Artisul",
+      "file": "Artisul/D22S.json",
+      "name": "Artisul D22S",
+      "specs": {
+        "widthMM": 476.76,
+        "heightMM": 268.225,
+        "maxX": 95352,
+        "maxY": 53645,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Artisul",
       "file": "Artisul/M0610 Pro.json",
       "name": "Artisul M0610 Pro",
       "specs": {
@@ -172,6 +232,74 @@
         {
           "vendorID": 9580,
           "productID": 111
+        },
+        {
+          "vendorID": 9580,
+          "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Artisul",
+      "file": "Artisul/M0610.json",
+      "name": "Artisul M0610",
+      "specs": {
+        "widthMM": 254.25,
+        "heightMM": 152.65,
+        "maxX": 25425,
+        "maxY": 15265,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 21827,
+          "productID": 129
+        }
+      ]
+    },
+    {
+      "vendor": "Bosto",
+      "file": "Bosto/BT-12HD.json",
+      "name": "Bosto BT-12HD",
+      "specs": {
+        "widthMM": 113.792,
+        "heightMM": 65.024,
+        "maxX": 17920,
+        "maxY": 10240,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 3793,
+          "productID": 30753
+        },
+        {
+          "vendorID": 3793,
+          "productID": 30753
+        }
+      ]
+    },
+    {
+      "vendor": "Fansjoy",
+      "file": "Fansjoy/FJ-S1.json",
+      "name": "Fansjoy FJ-S1",
+      "specs": {
+        "widthMM": 152,
+        "heightMM": 95,
+        "maxX": 15200,
+        "maxY": 9500,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 5
+      },
+      "identifiers": [
+        {
+          "vendorID": 11648,
+          "productID": 12305
         }
       ]
     },
@@ -224,6 +352,10 @@
         {
           "vendorID": 9580,
           "productID": 100
+        },
+        {
+          "vendorID": 9580,
+          "productID": 8196
         }
       ]
     },
@@ -239,6 +371,26 @@
         "penMaxPressure": 8191,
         "penButtons": 2,
         "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 109
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
+      "file": "Gaomon/GM156HD (16K).json",
+      "name": "Gaomon GM156HD (16K)",
+      "specs": {
+        "widthMM": 344.2,
+        "heightMM": 193.6,
+        "maxX": 68840,
+        "maxY": 38720,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 10
       },
       "identifiers": [
         {
@@ -313,10 +465,30 @@
     },
     {
       "vendor": "Gaomon",
+      "file": "Gaomon/M10K Pro (16K).json",
+      "name": "Gaomon M10K Pro (16K)",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 158.75,
+        "maxX": 50800,
+        "maxY": 31750,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 10
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 111
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
       "file": "Gaomon/M10K Pro.json",
       "name": "Gaomon M10K Pro",
       "specs": {
-        "widthMM": 254.1,
+        "widthMM": 254,
         "heightMM": 158.75,
         "maxX": 50800,
         "maxY": 31750,
@@ -352,6 +524,10 @@
         {
           "vendorID": 9580,
           "productID": 110
+        },
+        {
+          "vendorID": 9580,
+          "productID": 111
         }
       ]
     },
@@ -401,6 +577,46 @@
     },
     {
       "vendor": "Gaomon",
+      "file": "Gaomon/M5 V2.json",
+      "name": "Gaomon M5 V2",
+      "specs": {
+        "widthMM": 177.8,
+        "heightMM": 110,
+        "maxX": 35560,
+        "maxY": 22000,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 8206
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
+      "file": "Gaomon/M5.json",
+      "name": "Gaomon M5",
+      "specs": {
+        "widthMM": 179.15,
+        "heightMM": 118.5,
+        "maxX": 35830,
+        "maxY": 23700,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 1
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 100
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
       "file": "Gaomon/M6.json",
       "name": "Gaomon M6",
       "specs": {
@@ -420,6 +636,26 @@
         {
           "vendorID": 9580,
           "productID": 109
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
+      "file": "Gaomon/M7.json",
+      "name": "Gaomon M7",
+      "specs": {
+        "widthMM": 258.445,
+        "heightMM": 171.54,
+        "maxX": 51689,
+        "maxY": 34308,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 13
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 100
         }
       ]
     },
@@ -485,10 +721,30 @@
     },
     {
       "vendor": "Gaomon",
+      "file": "Gaomon/PD1320.json",
+      "name": "Gaomon PD1320",
+      "specs": {
+        "widthMM": 293.76,
+        "heightMM": 165.24,
+        "maxX": 58752,
+        "maxY": 33048,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 109
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
       "file": "Gaomon/PD156 Pro.json",
       "name": "Gaomon PD156 Pro",
       "specs": {
-        "widthMM": 344.4,
+        "widthMM": 344.2,
         "heightMM": 193.6,
         "maxX": 68840,
         "maxY": 38720,
@@ -548,7 +804,7 @@
       "file": "Gaomon/PD2200.json",
       "name": "Gaomon PD2200",
       "specs": {
-        "widthMM": 476.765,
+        "widthMM": 476.725,
         "heightMM": 268.225,
         "maxX": 95345,
         "maxY": 53645,
@@ -560,6 +816,10 @@
         {
           "vendorID": 9580,
           "productID": 110
+        },
+        {
+          "vendorID": 9580,
+          "productID": 109
         }
       ]
     },
@@ -588,6 +848,26 @@
         {
           "vendorID": 9580,
           "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
+      "file": "Gaomon/S620 (16K).json",
+      "name": "Gaomon S620 (16K)",
+      "specs": {
+        "widthMM": 165.1,
+        "heightMM": 101.6,
+        "maxX": 33020,
+        "maxY": 20320,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 4
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 111
         }
       ]
     },
@@ -640,7 +920,7 @@
       "file": "Gaomon/S830.json",
       "name": "Gaomon S830",
       "specs": {
-        "widthMM": 182.3,
+        "widthMM": 172.3,
         "heightMM": 107.7,
         "maxX": 34460,
         "maxY": 21540,
@@ -652,6 +932,30 @@
         {
           "vendorID": 9580,
           "productID": 109
+        },
+        {
+          "vendorID": 9580,
+          "productID": 111
+        }
+      ]
+    },
+    {
+      "vendor": "Gaomon",
+      "file": "Gaomon/WH851.json",
+      "name": "Gaomon WH851",
+      "specs": {
+        "widthMM": 203.2,
+        "heightMM": 127,
+        "maxX": 40640,
+        "maxY": 25400,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 9
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 8195
         }
       ]
     },
@@ -664,7 +968,7 @@
         "heightMM": 114.2873,
         "maxX": 11999,
         "maxY": 8999,
-        "penMaxPressure": 1024,
+        "penMaxPressure": 1023,
         "penButtons": 2,
         "auxButtons": 12
       },
@@ -672,6 +976,26 @@
         {
           "vendorID": 1112,
           "productID": 20483
+        }
+      ]
+    },
+    {
+      "vendor": "Genius",
+      "file": "Genius/G-Pen F509.json",
+      "name": "Genius G-Pen F509",
+      "specs": {
+        "widthMM": 227.584,
+        "heightMM": 136.5504,
+        "maxX": 17920,
+        "maxY": 10752,
+        "penMaxPressure": 1023,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 5935,
+          "productID": 56
         }
       ]
     },
@@ -700,8 +1024,8 @@
       "file": "Genius/i608x.json",
       "name": "Genius i608x",
       "specs": {
-        "widthMM": 203.2,
-        "heightMM": 152.4,
+        "widthMM": 204.8,
+        "heightMM": 153.6,
         "maxX": 40960,
         "maxY": 30720,
         "penMaxPressure": 2047,
@@ -744,8 +1068,8 @@
       "file": "Huion/420.json",
       "name": "Huion 420",
       "specs": {
-        "widthMM": 101.6,
-        "heightMM": 57.01295,
+        "widthMM": 105.918,
+        "heightMM": 59.436,
         "maxX": 8340,
         "maxY": 4680,
         "penMaxPressure": 2047,
@@ -839,6 +1163,66 @@
         "penMaxPressure": 8191,
         "penButtons": 2,
         "auxButtons": 14
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/GT-156HD.json",
+      "name": "Huion GT-156HD",
+      "specs": {
+        "widthMM": 344.17,
+        "heightMM": 193.55,
+        "maxX": 68834,
+        "maxY": 38710,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": 14
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/GT-191 V2.json",
+      "name": "Huion GT-191 V2",
+      "specs": {
+        "widthMM": 434.88,
+        "heightMM": 238.68,
+        "maxX": 86976,
+        "maxY": 47736,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/GT-220 V2 (2048).json",
+      "name": "Huion GT-220 V2 (2048)",
+      "specs": {
+        "widthMM": 476.758,
+        "heightMM": 268.224,
+        "maxX": 37540,
+        "maxY": 21120,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": null
       },
       "identifiers": [
         {
@@ -1008,8 +1392,8 @@
       "file": "Huion/H420.json",
       "name": "Huion H420",
       "specs": {
-        "widthMM": 101.6,
-        "heightMM": 57.01295,
+        "widthMM": 105.918,
+        "heightMM": 59.436,
         "maxX": 8340,
         "maxY": 4680,
         "penMaxPressure": 2047,
@@ -1096,6 +1480,10 @@
         {
           "vendorID": 9580,
           "productID": 100
+        },
+        {
+          "vendorID": 9580,
+          "productID": 109
         }
       ]
     },
@@ -1301,6 +1689,26 @@
     },
     {
       "vendor": "Huion",
+      "file": "Huion/H950P (16K).json",
+      "name": "Huion H950P (16K)",
+      "specs": {
+        "widthMM": 221,
+        "heightMM": 138,
+        "maxX": 44200,
+        "maxY": 27600,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 111
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
       "file": "Huion/H950P.json",
       "name": "Huion H950P",
       "specs": {
@@ -1348,6 +1756,26 @@
         {
           "vendorID": 9580,
           "productID": 103
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/HC16 (Variant 2).json",
+      "name": "Huion HC16 (Variant 2)",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 158.75,
+        "maxX": 50800,
+        "maxY": 31750,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 12
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 100
         }
       ]
     },
@@ -1553,6 +1981,30 @@
     },
     {
       "vendor": "Huion",
+      "file": "Huion/Kamvas 16 (Gen 3).json",
+      "name": "Huion Kamvas 16 (Gen 3)",
+      "specs": {
+        "widthMM": 349.6,
+        "heightMM": 196.7,
+        "maxX": 69920,
+        "maxY": 39340,
+        "penMaxPressure": 16383,
+        "penButtons": 3,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 8201
+        },
+        {
+          "vendorID": 9580,
+          "productID": 8201
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
       "file": "Huion/Kamvas 16.json",
       "name": "Huion Kamvas 16",
       "specs": {
@@ -1635,6 +2087,26 @@
       "vendor": "Huion",
       "file": "Huion/Kamvas 24 Plus.json",
       "name": "Huion Kamvas 24 Plus",
+      "specs": {
+        "widthMM": 526.85,
+        "heightMM": 296.35,
+        "maxX": 105370,
+        "maxY": 59270,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 109
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/Kamvas 24.json",
+      "name": "Huion Kamvas 24",
       "specs": {
         "widthMM": 526.85,
         "heightMM": 296.35,
@@ -1785,6 +2257,26 @@
     },
     {
       "vendor": "Huion",
+      "file": "Huion/Kamvas Pro 16 V2.json",
+      "name": "Huion Kamvas Pro 16 V2",
+      "specs": {
+        "widthMM": 344.2,
+        "heightMM": 193.6,
+        "maxX": 68840,
+        "maxY": 38720,
+        "penMaxPressure": 16383,
+        "penButtons": 3,
+        "auxButtons": 7
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 8192
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
       "file": "Huion/Kamvas Pro 16.json",
       "name": "Huion Kamvas Pro 16",
       "specs": {
@@ -1817,7 +2309,7 @@
         "maxX": 81792,
         "maxY": 46006,
         "penMaxPressure": 16383,
-        "penButtons": 2,
+        "penButtons": 3,
         "auxButtons": null
       },
       "identifiers": [
@@ -1872,8 +2364,8 @@
       "file": "Huion/Kamvas Pro 24 (4K).json",
       "name": "Huion Kamvas Pro 24 (4K)",
       "specs": {
-        "widthMM": 527.04,
-        "heightMM": 296.46,
+        "widthMM": 526.85,
+        "heightMM": 296.35,
         "maxX": 105370,
         "maxY": 59270,
         "penMaxPressure": 8191,
@@ -1884,6 +2376,26 @@
         {
           "vendorID": 9580,
           "productID": 109
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/Kamvas Pro 24 (Gen 3).json",
+      "name": "Huion Kamvas Pro 24 (Gen 3)",
+      "specs": {
+        "widthMM": 527.04,
+        "heightMM": 296.45,
+        "maxX": 105408,
+        "maxY": 59290,
+        "penMaxPressure": 16383,
+        "penButtons": 3,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 108
         }
       ]
     },
@@ -1909,6 +2421,90 @@
     },
     {
       "vendor": "Huion",
+      "file": "Huion/Kamvas Pro 27.json",
+      "name": "Huion Kamvas Pro 27",
+      "specs": {
+        "widthMM": 596.735,
+        "heightMM": 335.66,
+        "maxX": 119347,
+        "maxY": 67132,
+        "penMaxPressure": 16383,
+        "penButtons": 3,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 108
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/KD200.json",
+      "name": "Huion KD200",
+      "specs": {
+        "widthMM": 228.6,
+        "heightMM": 142.875,
+        "maxX": 45720,
+        "maxY": 28575,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 6
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 109
+        },
+        {
+          "vendorID": 9580,
+          "productID": 100
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/L310.json",
+      "name": "Huion L310",
+      "specs": {
+        "widthMM": 160,
+        "heightMM": 100,
+        "maxX": 32000,
+        "maxY": 20000,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 8209
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/L610.json",
+      "name": "Huion L610",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 158.75,
+        "maxX": 50800,
+        "maxY": 31750,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 8210
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
       "file": "Huion/New 1060 Plus (2048).json",
       "name": "Huion New 1060 Plus (2048)",
       "specs": {
@@ -1921,6 +2517,10 @@
         "auxButtons": 12
       },
       "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 110
+        },
         {
           "vendorID": 9580,
           "productID": 110
@@ -1952,6 +2552,26 @@
         {
           "vendorID": 9580,
           "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/Note X10.json",
+      "name": "Huion Note X10",
+      "specs": {
+        "widthMM": 187,
+        "heightMM": 141,
+        "maxX": 37400,
+        "maxY": 28200,
+        "penMaxPressure": 8191,
+        "penButtons": 0,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 109
         }
       ]
     },
@@ -2030,7 +2650,7 @@
         "maxY": 33340,
         "penMaxPressure": 8191,
         "penButtons": 2,
-        "auxButtons": 6
+        "auxButtons": 8
       },
       "identifiers": [
         {
@@ -2056,6 +2676,26 @@
         {
           "vendorID": 9580,
           "productID": 109
+        }
+      ]
+    },
+    {
+      "vendor": "Huion",
+      "file": "Huion/RDS-220.json",
+      "name": "Huion RDS-220",
+      "specs": {
+        "widthMM": 476.76,
+        "heightMM": 268.225,
+        "maxX": 95352,
+        "maxY": 53645,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 8193
         }
       ]
     },
@@ -2208,12 +2848,52 @@
       ]
     },
     {
+      "vendor": "LetSketch",
+      "file": "LetSketch/WP9620C.json",
+      "name": "LetSketch WP9620C",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 158.75,
+        "maxX": 50800,
+        "maxY": 31750,
+        "penMaxPressure": 8192,
+        "penButtons": 2,
+        "auxButtons": 5
+      },
+      "identifiers": [
+        {
+          "vendorID": 24929,
+          "productID": 19733
+        }
+      ]
+    },
+    {
+      "vendor": "LetSketch",
+      "file": "LetSketch/WP9622C.json",
+      "name": "LetSketch WP9622C",
+      "specs": {
+        "widthMM": 269.445,
+        "heightMM": 167.955,
+        "maxX": 53889,
+        "maxY": 33591,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 5
+      },
+      "identifiers": [
+        {
+          "vendorID": 24929,
+          "productID": 19733
+        }
+      ]
+    },
+    {
       "vendor": "Lifetec",
       "file": "Lifetec/LT9570.json",
       "name": "LifeTec LT9570",
       "specs": {
-        "widthMM": 300,
-        "heightMM": 225,
+        "widthMM": 299.95,
+        "heightMM": 224.95,
         "maxX": 5999,
         "maxY": 4499,
         "penMaxPressure": 1023,
@@ -2244,6 +2924,34 @@
         {
           "vendorID": 9580,
           "productID": 110
+        },
+        {
+          "vendorID": 9580,
+          "productID": 110
+        },
+        {
+          "vendorID": 9580,
+          "productID": 110
+        }
+      ]
+    },
+    {
+      "vendor": "Monoprice",
+      "file": "Monoprice/21826.json",
+      "name": "Monoprice 21826",
+      "specs": {
+        "widthMM": 344.17,
+        "heightMM": 193.55,
+        "maxX": 68834,
+        "maxY": 38710,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 10
+      },
+      "identifiers": [
+        {
+          "vendorID": 9580,
+          "productID": 110
         }
       ]
     },
@@ -2252,8 +2960,8 @@
       "file": "Monoprice/MP1060-HA60.json",
       "name": "Monoprice MP1060-HA60",
       "specs": {
-        "widthMM": 254,
-        "heightMM": 158.75,
+        "widthMM": 253.99365,
+        "heightMM": 158.74365,
         "maxX": 39999,
         "maxY": 24999,
         "penMaxPressure": 1023,
@@ -2289,6 +2997,46 @@
     },
     {
       "vendor": "Parblo",
+      "file": "Parblo/A610 Plus.json",
+      "name": "Parblo A610 Plus",
+      "specs": {
+        "widthMM": 260.5,
+        "heightMM": 160,
+        "maxX": 26050,
+        "maxY": 16000,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 10
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 6401
+        }
+      ]
+    },
+    {
+      "vendor": "Parblo",
+      "file": "Parblo/A610 Pro (Variant 2).json",
+      "name": "Parblo A610 Pro (Variant 2)",
+      "specs": {
+        "widthMM": 252,
+        "heightMM": 157.5,
+        "maxX": 25200,
+        "maxY": 15750,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 1155,
+          "productID": 40994
+        }
+      ]
+    },
+    {
+      "vendor": "Parblo",
       "file": "Parblo/A610 Pro.json",
       "name": "Parblo A610 Pro",
       "specs": {
@@ -2298,7 +3046,7 @@
         "maxY": 32000,
         "penMaxPressure": 8191,
         "penButtons": 2,
-        "auxButtons": 8
+        "auxButtons": 9
       },
       "identifiers": [
         {
@@ -2332,8 +3080,8 @@
       "file": "Parblo/A640 V2.json",
       "name": "Parblo A640 V2",
       "specs": {
-        "widthMM": 150,
-        "heightMM": 90,
+        "widthMM": 156.015,
+        "heightMM": 93.65,
         "maxX": 31203,
         "maxY": 18730,
         "penMaxPressure": 8191,
@@ -2352,8 +3100,8 @@
       "file": "Parblo/A640.json",
       "name": "Parblo A640",
       "specs": {
-        "widthMM": 155,
-        "heightMM": 93,
+        "widthMM": 148.08,
+        "heightMM": 85.85,
         "maxX": 29616,
         "maxY": 17170,
         "penMaxPressure": 8191,
@@ -2396,8 +3144,8 @@
       "file": "Parblo/Intangbo S.json",
       "name": "Parblo Intangbo S",
       "specs": {
-        "widthMM": 177.5,
-        "heightMM": 103.5,
+        "widthMM": 173.06,
+        "heightMM": 100.45,
         "maxX": 17306,
         "maxY": 10045,
         "penMaxPressure": 8191,
@@ -2412,6 +3160,26 @@
         {
           "vendorID": 1155,
           "productID": 40980
+        }
+      ]
+    },
+    {
+      "vendor": "Parblo",
+      "file": "Parblo/Intangbo SW.json",
+      "name": "Parblo Intangbo SW",
+      "specs": {
+        "widthMM": 182.88,
+        "heightMM": 102.869,
+        "maxX": 28800,
+        "maxY": 16200,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 6
+      },
+      "identifiers": [
+        {
+          "vendorID": 1155,
+          "productID": 40982
         }
       ]
     },
@@ -2441,6 +3209,26 @@
     },
     {
       "vendor": "Parblo",
+      "file": "Parblo/Ninos N10B.json",
+      "name": "Parblo Ninos N10B",
+      "specs": {
+        "widthMM": 252,
+        "heightMM": 157.5,
+        "maxX": 25200,
+        "maxY": 15750,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 6
+      },
+      "identifiers": [
+        {
+          "vendorID": 1155,
+          "productID": 41499
+        }
+      ]
+    },
+    {
+      "vendor": "Parblo",
       "file": "Parblo/Ninos N4.json",
       "name": "Parblo Ninos N4",
       "specs": {
@@ -2453,6 +3241,10 @@
         "auxButtons": null
       },
       "identifiers": [
+        {
+          "vendorID": 1155,
+          "productID": 40985
+        },
         {
           "vendorID": 1155,
           "productID": 40985
@@ -2508,8 +3300,8 @@
       "file": "Parblo/Ninos S.json",
       "name": "Parblo Ninos S",
       "specs": {
-        "widthMM": 152,
-        "heightMM": 95,
+        "widthMM": 157.11805,
+        "heightMM": 104.013,
         "maxX": 24743,
         "maxY": 16380,
         "penMaxPressure": 8191,
@@ -2532,8 +3324,8 @@
       "file": "RobotPen/T9A.json",
       "name": "RobotPen T9A",
       "specs": {
-        "widthMM": 295.11,
-        "heightMM": 216.69,
+        "widthMM": 287.7312,
+        "heightMM": 211.2772,
         "maxX": 22656,
         "maxY": 16636,
         "penMaxPressure": 1023,
@@ -2544,6 +3336,26 @@
         {
           "vendorID": 1155,
           "productID": 24579
+        }
+      ]
+    },
+    {
+      "vendor": "Silvercrest",
+      "file": "Silvercrest/Silvercrest SGT 10.6 A2.json",
+      "name": "Silvercrest SGT 10.6 A2",
+      "specs": {
+        "widthMM": 228.6,
+        "heightMM": 139.7,
+        "maxX": 36000,
+        "maxY": 22000,
+        "penMaxPressure": 1023,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 5935,
+          "productID": 1281
         }
       ]
     },
@@ -2608,6 +3420,10 @@
         {
           "vendorID": 21827,
           "productID": 129
+        },
+        {
+          "vendorID": 21827,
+          "productID": 129
         }
       ]
     },
@@ -2616,8 +3432,8 @@
       "file": "UC-Logic/PF1209.json",
       "name": "UC-Logic PF1209",
       "specs": {
-        "widthMM": 305,
-        "heightMM": 229,
+        "widthMM": 304.79365,
+        "heightMM": 228.59365,
         "maxX": 47999,
         "maxY": 35999,
         "penMaxPressure": 1023,
@@ -2632,15 +3448,59 @@
       ]
     },
     {
+      "vendor": "UC-Logic",
+      "file": "UC-Logic/TWMNA62.json",
+      "name": "UC-Logic TWMNA62",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 158.75,
+        "maxX": 40000,
+        "maxY": 25000,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": 6
+      },
+      "identifiers": [
+        {
+          "vendorID": 21827,
+          "productID": 113
+        }
+      ]
+    },
+    {
       "vendor": "UGEE",
       "file": "UGEE/M708 V2.json",
       "name": "UGEE M708 V2",
       "specs": {
-        "widthMM": 253.96,
-        "heightMM": 152.305,
-        "maxX": 50792,
-        "maxY": 30461,
+        "widthMM": 254,
+        "heightMM": 152.4,
+        "maxX": 50800,
+        "maxY": 30480,
         "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2340
+        },
+        {
+          "vendorID": 10429,
+          "productID": 2340
+        }
+      ]
+    },
+    {
+      "vendor": "UGEE",
+      "file": "UGEE/M708 V3.json",
+      "name": "UGEE M708 V3",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 152.4,
+        "maxX": 50800,
+        "maxY": 30480,
+        "penMaxPressure": 16383,
         "penButtons": 2,
         "auxButtons": 8
       },
@@ -2748,10 +3608,6 @@
         {
           "vendorID": 10429,
           "productID": 2359
-        },
-        {
-          "vendorID": 10429,
-          "productID": 2359
         }
       ]
     },
@@ -2796,6 +3652,26 @@
       ]
     },
     {
+      "vendor": "UGEE",
+      "file": "UGEE/UE16.json",
+      "name": "UGEE UE16",
+      "specs": {
+        "widthMM": 340.995,
+        "heightMM": 191.995,
+        "maxX": 68199,
+        "maxY": 38399,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 9
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 10508
+        }
+      ]
+    },
+    {
       "vendor": "VEIKK",
       "file": "VEIKK/A15 Pro.json",
       "name": "VEIKK A15 Pro",
@@ -2825,7 +3701,7 @@
       "name": "VEIKK A15 V2",
       "specs": {
         "widthMM": 254,
-        "heightMM": 152.4,
+        "heightMM": 158.75,
         "maxX": 50800,
         "maxY": 31750,
         "penMaxPressure": 8191,
@@ -3025,6 +3901,46 @@
     },
     {
       "vendor": "VEIKK",
+      "file": "VEIKK/VK1200.json",
+      "name": "VEIKK VK1200",
+      "specs": {
+        "widthMM": 294.4,
+        "heightMM": 165.6,
+        "maxX": 58880,
+        "maxY": 33120,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 6
+      },
+      "identifiers": [
+        {
+          "vendorID": 12267,
+          "productID": 4101
+        }
+      ]
+    },
+    {
+      "vendor": "VEIKK",
+      "file": "VEIKK/VK2200PRO.json",
+      "name": "VEIKK VK2200PRO",
+      "specs": {
+        "widthMM": 476,
+        "heightMM": 268,
+        "maxX": 95200,
+        "maxY": 53600,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 10
+      },
+      "identifiers": [
+        {
+          "vendorID": 12267,
+          "productID": 4102
+        }
+      ]
+    },
+    {
+      "vendor": "VEIKK",
       "file": "VEIKK/VK430 V2.json",
       "name": "VEIKK VK430 V2",
       "specs": {
@@ -3089,6 +4005,26 @@
     },
     {
       "vendor": "VEIKK",
+      "file": "VEIKK/VK850.json",
+      "name": "VEIKK VK850",
+      "specs": {
+        "widthMM": 203.2,
+        "heightMM": 127,
+        "maxX": 40640,
+        "maxY": 25400,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 10
+      },
+      "identifiers": [
+        {
+          "vendorID": 12267,
+          "productID": 32
+        }
+      ]
+    },
+    {
+      "vendor": "VEIKK",
       "file": "VEIKK/VO1060.json",
       "name": "VEIKK Voila (VO1060)",
       "specs": {
@@ -3121,6 +4057,10 @@
         "auxButtons": null
       },
       "identifiers": [
+        {
+          "vendorID": 1347,
+          "productID": 58983
+        },
         {
           "vendorID": 1347,
           "productID": 58983
@@ -3400,8 +4340,8 @@
       "file": "Wacom/CTH-300.json",
       "name": "Wacom CTH-300",
       "specs": {
-        "widthMM": 107,
-        "heightMM": 67,
+        "widthMM": 106.9,
+        "heightMM": 66.8,
         "maxX": 10690,
         "maxY": 6680,
         "penMaxPressure": 511,
@@ -3420,8 +4360,8 @@
       "file": "Wacom/CTH-301.json",
       "name": "Wacom CTH-301",
       "specs": {
-        "widthMM": 107,
-        "heightMM": 67,
+        "widthMM": 106.9,
+        "heightMM": 66.8,
         "maxX": 10690,
         "maxY": 6680,
         "penMaxPressure": 511,
@@ -3456,6 +4396,10 @@
         {
           "vendorID": 1386,
           "productID": 214
+        },
+        {
+          "vendorID": 1386,
+          "productID": 209
         },
         {
           "vendorID": 1386,
@@ -3673,6 +4617,26 @@
     },
     {
       "vendor": "Wacom",
+      "file": "Wacom/CTK-4120.json",
+      "name": "Wacom CTK-4120",
+      "specs": {
+        "widthMM": 170,
+        "heightMM": 96,
+        "maxX": 34000,
+        "maxY": 19200,
+        "penMaxPressure": 8191,
+        "penButtons": 3,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 1329,
+          "productID": 265
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
       "file": "Wacom/CTL-4100.json",
       "name": "Wacom CTL-4100",
       "specs": {
@@ -3706,7 +4670,7 @@
         "maxY": 9500,
         "penMaxPressure": 4095,
         "penButtons": 2,
-        "auxButtons": 4
+        "auxButtons": 5
       },
       "identifiers": [
         {
@@ -3914,7 +4878,7 @@
         "maxY": 13500,
         "penMaxPressure": 4095,
         "penButtons": 2,
-        "auxButtons": 4
+        "auxButtons": 5
       },
       "identifiers": [
         {
@@ -4025,6 +4989,26 @@
     },
     {
       "vendor": "Wacom",
+      "file": "Wacom/DTC-121.json",
+      "name": "Wacom DTC-121",
+      "specs": {
+        "widthMM": 256.32,
+        "heightMM": 144.18,
+        "maxX": 25632,
+        "maxY": 14418,
+        "penMaxPressure": 4095,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 974
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
       "file": "Wacom/DTC-133.json",
       "name": "Wacom DTC-133",
       "specs": {
@@ -4044,6 +5028,26 @@
         {
           "vendorID": 1386,
           "productID": 934
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
+      "file": "Wacom/DTH-1300.json",
+      "name": "Wacom Cintiq 13HD Touch (DTH-1300)",
+      "specs": {
+        "widthMM": 297.76,
+        "heightMM": 169.24,
+        "maxX": 59552,
+        "maxY": 33848,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 819
         }
       ]
     },
@@ -4089,6 +5093,70 @@
     },
     {
       "vendor": "Wacom",
+      "file": "Wacom/DTH-2200.json",
+      "name": "Wacom Cintiq 22HD Touch (DTH-2200)",
+      "specs": {
+        "widthMM": 478,
+        "heightMM": 271,
+        "maxX": 95600,
+        "maxY": 54200,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": 20
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 91
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
+      "file": "Wacom/DTH-227.json",
+      "name": "Wacom Cintiq Pro 22 (DTH-227)",
+      "specs": {
+        "widthMM": 480.06,
+        "heightMM": 271.78,
+        "maxX": 96012,
+        "maxY": 54356,
+        "penMaxPressure": 8191,
+        "penButtons": 3,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 976
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
+      "file": "Wacom/DTH-2700.json",
+      "name": "Wacom Cintiq 27QHD (DTH-2700)",
+      "specs": {
+        "widthMM": 600.7,
+        "heightMM": 339,
+        "maxX": 120140,
+        "maxY": 67800,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 810
+        },
+        {
+          "vendorID": 1386,
+          "productID": 811
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
       "file": "Wacom/DTH-271.json",
       "name": "Wacom Cintiq Pro 27 (DTH-271)",
       "specs": {
@@ -4109,6 +5177,26 @@
     },
     {
       "vendor": "Wacom",
+      "file": "Wacom/DTH-3220.json",
+      "name": "Wacom Cintiq Pro 32 (DTH-3220)",
+      "specs": {
+        "widthMM": 701.92,
+        "heightMM": 396.58,
+        "maxX": 140384,
+        "maxY": 79316,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 850
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
       "file": "Wacom/DTK-1300.json",
       "name": "Wacom Cintiq 13HD (DTK-1300)",
       "specs": {
@@ -4116,7 +5204,7 @@
         "heightMM": 171,
         "maxX": 59800,
         "maxY": 34200,
-        "penMaxPressure": 2048,
+        "penMaxPressure": 2047,
         "penButtons": 2,
         "auxButtons": 8
       },
@@ -4130,7 +5218,7 @@
     {
       "vendor": "Wacom",
       "file": "Wacom/DTK-1660.json",
-      "name": "Wacom Cintiq 16 (DTK1660)",
+      "name": "Wacom Cintiq 16 (DTK-1660)",
       "specs": {
         "widthMM": 348.16,
         "heightMM": 197.59,
@@ -4153,14 +5241,34 @@
     },
     {
       "vendor": "Wacom",
+      "file": "Wacom/DTK-2100.json",
+      "name": "Wacom Cintiq 21UX (DTK-2100)",
+      "specs": {
+        "widthMM": 436,
+        "heightMM": 328,
+        "maxX": 87200,
+        "maxY": 65600,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": 18
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 204
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
       "file": "Wacom/DTK-2200.json",
       "name": "Wacom Cintiq 22HD (DTK-2200)",
       "specs": {
-        "widthMM": 479,
-        "heightMM": 271,
+        "widthMM": 475.2,
+        "heightMM": 271.3,
         "maxX": 95040,
         "maxY": 54260,
-        "penMaxPressure": 2048,
+        "penMaxPressure": 2047,
         "penButtons": 2,
         "auxButtons": 20
       },
@@ -4192,6 +5300,26 @@
         {
           "vendorID": 1386,
           "productID": 198
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
+      "file": "Wacom/DTZ-2100.json",
+      "name": "Wacom Cintiq 21UX (DTZ-2100)",
+      "specs": {
+        "widthMM": 436,
+        "heightMM": 328,
+        "maxX": 87200,
+        "maxY": 65600,
+        "penMaxPressure": 2046,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 63
         }
       ]
     },
@@ -4408,6 +5536,26 @@
         {
           "vendorID": 1386,
           "productID": 101
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
+      "file": "Wacom/PL-800.json",
+      "name": "Wacom Cintiq 18SX (PL-800-U)",
+      "specs": {
+        "widthMM": 361,
+        "heightMM": 289,
+        "maxX": 7220,
+        "maxY": 5780,
+        "penMaxPressure": 511,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 53
         }
       ]
     },
@@ -4642,7 +5790,7 @@
         "maxY": 60960,
         "penMaxPressure": 2047,
         "penButtons": 2,
-        "auxButtons": 9
+        "auxButtons": 8
       },
       "identifiers": [
         {
@@ -4666,7 +5814,7 @@
         "maxY": 19685,
         "penMaxPressure": 2047,
         "penButtons": 2,
-        "auxButtons": 7
+        "auxButtons": 6
       },
       "identifiers": [
         {
@@ -4705,6 +5853,26 @@
     },
     {
       "vendor": "Wacom",
+      "file": "Wacom/PTK-470.json",
+      "name": "Wacom PTK-470",
+      "specs": {
+        "widthMM": 187,
+        "heightMM": 105,
+        "maxX": 37400,
+        "maxY": 21000,
+        "penMaxPressure": 8191,
+        "penButtons": 3,
+        "auxButtons": 5
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 1013
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
       "file": "Wacom/PTK-540WL.json",
       "name": "Wacom PTK-540WL",
       "specs": {
@@ -4714,7 +5882,7 @@
         "maxY": 25400,
         "penMaxPressure": 2047,
         "penButtons": 2,
-        "auxButtons": 9
+        "auxButtons": 8
       },
       "identifiers": [
         {
@@ -4738,7 +5906,7 @@
         "maxY": 27940,
         "penMaxPressure": 2047,
         "penButtons": 2,
-        "auxButtons": 9
+        "auxButtons": 8
       },
       "identifiers": [
         {
@@ -4777,6 +5945,26 @@
     },
     {
       "vendor": "Wacom",
+      "file": "Wacom/PTK-670.json",
+      "name": "Wacom PTK-670",
+      "specs": {
+        "widthMM": 263,
+        "heightMM": 148,
+        "maxX": 52600,
+        "maxY": 29600,
+        "penMaxPressure": 8191,
+        "penButtons": 3,
+        "auxButtons": 10
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 1015
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
       "file": "Wacom/PTK-840.json",
       "name": "Wacom PTK-840",
       "specs": {
@@ -4786,7 +5974,7 @@
         "maxY": 40640,
         "penMaxPressure": 2047,
         "penButtons": 2,
-        "auxButtons": 9
+        "auxButtons": 8
       },
       "identifiers": [
         {
@@ -4796,6 +5984,26 @@
         {
           "vendorID": 1386,
           "productID": 186
+        }
+      ]
+    },
+    {
+      "vendor": "Wacom",
+      "file": "Wacom/PTK-870.json",
+      "name": "Wacom PTK-870",
+      "specs": {
+        "widthMM": 349,
+        "heightMM": 195,
+        "maxX": 69800,
+        "maxY": 39000,
+        "penMaxPressure": 8191,
+        "penButtons": 3,
+        "auxButtons": 10
+      },
+      "identifiers": [
+        {
+          "vendorID": 1386,
+          "productID": 1017
         }
       ]
     },
@@ -5232,6 +6440,26 @@
       ]
     },
     {
+      "vendor": "XOPPOX",
+      "file": "XOPPOX/D161.json",
+      "name": "XOPPOX D161",
+      "specs": {
+        "widthMM": 344.2,
+        "heightMM": 193.6,
+        "maxX": 68840,
+        "maxY": 38720,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 12267,
+          "productID": 4100
+        }
+      ]
+    },
+    {
       "vendor": "XP-Pen",
       "file": "XP-Pen/Artist 10 (2nd Gen).json",
       "name": "XP-Pen Artist 10 (2nd Gen)",
@@ -5336,8 +6564,8 @@
       "file": "XP-Pen/Artist 13 (2nd Gen).json",
       "name": "XP-Pen Artist 13 (2nd Gen)",
       "specs": {
-        "widthMM": 293.76,
-        "heightMM": 165.24,
+        "widthMM": 293.8,
+        "heightMM": 165.2,
         "maxX": 58760,
         "maxY": 33040,
         "penMaxPressure": 8191,
@@ -5348,6 +6576,26 @@
         {
           "vendorID": 10429,
           "productID": 2382
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist 13.3 Pro V2.json",
+      "name": "XP-Pen Artist 13.3 Pro V2",
+      "specs": {
+        "widthMM": 293.8,
+        "heightMM": 165.225,
+        "maxX": 58760,
+        "maxY": 33045,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2414
         }
       ]
     },
@@ -5388,6 +6636,26 @@
         {
           "vendorID": 10429,
           "productID": 11
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist 15.6 Pro V2.json",
+      "name": "XP-Pen Artist 15.6 Pro V2",
+      "specs": {
+        "widthMM": 340.995,
+        "heightMM": 191.995,
+        "maxX": 68199,
+        "maxY": 38399,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2415
         }
       ]
     },
@@ -5457,6 +6725,26 @@
     },
     {
       "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist 16 (3rd Gen).json",
+      "name": "XP-Pen Artist 16 (3rd Gen)",
+      "specs": {
+        "widthMM": 340.995,
+        "heightMM": 191.795,
+        "maxX": 68199,
+        "maxY": 38359,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2430
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
       "file": "XP-Pen/Artist 16 Pro.json",
       "name": "XP-Pen Artist 16 Pro",
       "specs": {
@@ -5520,8 +6808,8 @@
       "file": "XP-Pen/Artist 22HD.json",
       "name": "XP-Pen Artist 22HD",
       "specs": {
-        "widthMM": 476.64,
-        "heightMM": 268.11,
+        "widthMM": 477.0125,
+        "heightMM": 268.225,
         "maxX": 38161,
         "maxY": 21458,
         "penMaxPressure": 2047,
@@ -5532,6 +6820,26 @@
         {
           "vendorID": 21827,
           "productID": 71
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist 22R Pro.json",
+      "name": "XP-Pen Artist 22R Pro",
+      "specs": {
+        "widthMM": 476.64,
+        "heightMM": 267.78,
+        "maxX": 47664,
+        "maxY": 26778,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 20
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2331
         }
       ]
     },
@@ -5557,11 +6865,51 @@
     },
     {
       "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist 24.json",
+      "name": "XP-Pen Artist 24",
+      "specs": {
+        "widthMM": 526.85,
+        "heightMM": 296.35,
+        "maxX": 105370,
+        "maxY": 59270,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2362
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist Pro 14 (Gen2).json",
+      "name": "XP-Pen Artist Pro 14 (Gen2)",
+      "specs": {
+        "widthMM": 301.6,
+        "heightMM": 188.49,
+        "maxX": 60320,
+        "maxY": 37698,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2394
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
       "file": "XP-Pen/Artist Pro 16 (Gen2).json",
       "name": "XP-Pen Artist Pro 16 (Gen2)",
       "specs": {
-        "widthMM": 344.68,
-        "heightMM": 215.42,
+        "widthMM": 344.6,
+        "heightMM": 215.39,
         "maxX": 68920,
         "maxY": 43078,
         "penMaxPressure": 16383,
@@ -5597,8 +6945,108 @@
     },
     {
       "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist Pro 19 (Gen2).json",
+      "name": "XP-Pen Artist Pro 19 (Gen2)",
+      "specs": {
+        "widthMM": 408.965,
+        "heightMM": 230.045,
+        "maxX": 81793,
+        "maxY": 46009,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2410
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist Pro 22 (Gen2).json",
+      "name": "XP-Pen Artist Pro 22 (Gen2)",
+      "specs": {
+        "widthMM": 476.065,
+        "heightMM": 267.785,
+        "maxX": 95213,
+        "maxY": 53557,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2411
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist Pro 24 (Gen2).json",
+      "name": "XP-Pen Artist Pro 24 (Gen2)",
+      "specs": {
+        "widthMM": 526.08,
+        "heightMM": 295.91,
+        "maxX": 105216,
+        "maxY": 59182,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2396
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist Ultra 14.json",
+      "name": "XP-Pen Artist Ultra 14",
+      "specs": {
+        "widthMM": 301.82,
+        "heightMM": 188.64,
+        "maxX": 60364,
+        "maxY": 37728,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 2
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2442
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Artist Ultra 16.json",
+      "name": "XP-Pen Artist Ultra 16",
+      "specs": {
+        "widthMM": 345.005,
+        "heightMM": 193.975,
+        "maxX": 69001,
+        "maxY": 38795,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2397
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
       "file": "XP-Pen/CT1060.json",
-      "name": "XP-Pen CT1060",
+      "name": "XP-Pen Deco Fun L (CT1060)",
       "specs": {
         "widthMM": 254.505,
         "heightMM": 159.305,
@@ -5618,7 +7066,7 @@
     {
       "vendor": "XP-Pen",
       "file": "XP-Pen/CT430.json",
-      "name": "XP-Pen CT430",
+      "name": "XP-Pen Deco Fun XS (CT430)",
       "specs": {
         "widthMM": 121.92,
         "heightMM": 76.2,
@@ -5642,7 +7090,7 @@
     {
       "vendor": "XP-Pen",
       "file": "XP-Pen/CT640.json",
-      "name": "XP-Pen CT640",
+      "name": "XP-Pen Deco Fun S (CT640)",
       "specs": {
         "widthMM": 160,
         "heightMM": 101.6,
@@ -5683,7 +7131,11 @@
         },
         {
           "vendorID": 10429,
-          "productID": 2309
+          "productID": 2306
+        },
+        {
+          "vendorID": 10429,
+          "productID": 2306
         }
       ]
     },
@@ -5708,6 +7160,50 @@
         {
           "vendorID": 10429,
           "productID": 2306
+        },
+        {
+          "vendorID": 10429,
+          "productID": 2309
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco 01 V3 (Variant 2).json",
+      "name": "XP-Pen Deco 01 V3 (Variant 2)",
+      "specs": {
+        "widthMM": 255.98,
+        "heightMM": 159.13,
+        "maxX": 51196,
+        "maxY": 31826,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2375
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco 01 V3.json",
+      "name": "XP-Pen Deco 01 V3",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 158.75,
+        "maxX": 50800,
+        "maxY": 31750,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2375
         }
       ]
     },
@@ -5722,7 +7218,7 @@
         "maxY": 15875,
         "penMaxPressure": 8191,
         "penButtons": 2,
-        "auxButtons": 6
+        "auxButtons": 8
       },
       "identifiers": [
         {
@@ -5773,8 +7269,68 @@
     },
     {
       "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco 640 (IT640).json",
+      "name": "XP-Pen Deco 640 (IT640)",
+      "specs": {
+        "widthMM": 159.99,
+        "heightMM": 89.99,
+        "maxX": 31998,
+        "maxY": 17998,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 10500
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
       "file": "XP-Pen/Deco L.json",
       "name": "XP-Pen Deco L",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 152.4,
+        "maxX": 50800,
+        "maxY": 30480,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2357
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco LW (Variant 2).json",
+      "name": "XP-Pen Deco LW (Variant 2)",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 152.4,
+        "maxX": 50800,
+        "maxY": 30480,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2357
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco LW.json",
+      "name": "XP-Pen Deco LW",
       "specs": {
         "widthMM": 254,
         "heightMM": 152.4,
@@ -5837,6 +7393,30 @@
     },
     {
       "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco mini7 V2.json",
+      "name": "XP-Pen Deco mini7 V2",
+      "specs": {
+        "widthMM": 177.975,
+        "heightMM": 111.095,
+        "maxX": 35595,
+        "maxY": 22219,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2376
+        },
+        {
+          "vendorID": 10429,
+          "productID": 2376
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
       "file": "XP-Pen/Deco mini7.json",
       "name": "XP-Pen Deco mini7",
       "specs": {
@@ -5864,6 +7444,46 @@
         {
           "vendorID": 10429,
           "productID": 2344
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco mini7W V2.json",
+      "name": "XP-Pen Deco mini7W V2",
+      "specs": {
+        "widthMM": 177.975,
+        "heightMM": 111.095,
+        "maxX": 35595,
+        "maxY": 22219,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2377
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco MW.json",
+      "name": "XP-Pen Deco MW",
+      "specs": {
+        "widthMM": 203.2,
+        "heightMM": 127,
+        "maxX": 40640,
+        "maxY": 25400,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2358
         }
       ]
     },
@@ -5904,6 +7524,50 @@
         {
           "vendorID": 10429,
           "productID": 2308
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco Pro MW Gen2.json",
+      "name": "XP-Pen Deco Pro MW Gen2",
+      "specs": {
+        "widthMM": 229.005,
+        "heightMM": 143,
+        "maxX": 45801,
+        "maxY": 28600,
+        "penMaxPressure": 16383,
+        "penButtons": 2,
+        "auxButtons": null
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2370
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Deco Pro MW.json",
+      "name": "XP-Pen Deco Pro MW",
+      "specs": {
+        "widthMM": 278.99,
+        "heightMM": 156.995,
+        "maxX": 55798,
+        "maxY": 31399,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2356
+        },
+        {
+          "vendorID": 10429,
+          "productID": 2356
         }
       ]
     },
@@ -5989,6 +7653,26 @@
     },
     {
       "vendor": "XP-Pen",
+      "file": "XP-Pen/Star 02.json",
+      "name": "XP-Pen Star 02",
+      "specs": {
+        "widthMM": 203.2,
+        "heightMM": 127,
+        "maxX": 32000,
+        "maxY": 20000,
+        "penMaxPressure": 2047,
+        "penButtons": 2,
+        "auxButtons": 5
+      },
+      "identifiers": [
+        {
+          "vendorID": 21827,
+          "productID": 80
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
       "file": "XP-Pen/Star 03 Pro.json",
       "name": "XP-Pen Star 03 Pro",
       "specs": {
@@ -6004,6 +7688,26 @@
         {
           "vendorID": 10429,
           "productID": 119
+        }
+      ]
+    },
+    {
+      "vendor": "XP-Pen",
+      "file": "XP-Pen/Star 03 V2.json",
+      "name": "XP-Pen Star 03 V2",
+      "specs": {
+        "widthMM": 254,
+        "heightMM": 152.4,
+        "maxX": 50800,
+        "maxY": 30480,
+        "penMaxPressure": 8191,
+        "penButtons": 2,
+        "auxButtons": 8
+      },
+      "identifiers": [
+        {
+          "vendorID": 10429,
+          "productID": 2311
         }
       ]
     },
@@ -6208,8 +7912,8 @@
       "file": "XP-Pen/Star G640 (Variant 2).json",
       "name": "XP-Pen Star G640 (Variant 2)",
       "specs": {
-        "widthMM": 160,
-        "heightMM": 100,
+        "widthMM": 159.99,
+        "heightMM": 99.99,
         "maxX": 15999,
         "maxY": 9999,
         "penMaxPressure": 8191,
@@ -6252,8 +7956,8 @@
       "file": "XP-Pen/Star G640S.json",
       "name": "XP-Pen Star G640S",
       "specs": {
-        "widthMM": 165,
-        "heightMM": 103,
+        "widthMM": 164.995,
+        "heightMM": 102.995,
         "maxX": 32999,
         "maxY": 20599,
         "penMaxPressure": 8191,
@@ -6312,6 +8016,10 @@
         {
           "vendorID": 10429,
           "productID": 2328
+        },
+        {
+          "vendorID": 10429,
+          "productID": 2328
         }
       ]
     },
@@ -6320,8 +8028,8 @@
       "file": "XP-Pen/Star G960S.json",
       "name": "XP-Pen Star G960S",
       "specs": {
-        "widthMM": 228.8,
-        "heightMM": 152.6,
+        "widthMM": 228.6,
+        "heightMM": 152.4,
         "maxX": 22860,
         "maxY": 15240,
         "penMaxPressure": 8191,

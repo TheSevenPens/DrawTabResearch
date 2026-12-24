@@ -1,5 +1,5 @@
 {
-  "otdCommit": "1cad28e3f6bc1616d4f01fbea127b105cddc0bbe",
+  "otdCommit": "3b3c521252996ec7a11c9f69d603b70c85efba21",
   "matches": [
     {
       "otdFile": "Wacom/CTC-4110WL.json",
@@ -8,11 +8,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.ctc4110wl",
+      "entityIds": [
+        "wacom.tablet.ctc4110wl"
+      ],
       "modelId": "CTC-4110WL",
       "modelName": "Wacom One S 2023",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -22,11 +26,15 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.ctc6110wl",
+      "entityIds": [
+        "wacom.tablet.ctc6110wl"
+      ],
       "modelId": "CTC-6110WL",
       "modelName": "Wacom One M 2023",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -36,11 +44,15 @@
       "otdWidthMM": 127.6,
       "otdHeightMM": 92.8,
       "entityId": "wacom.tablet.cte430",
+      "entityIds": [
+        "wacom.tablet.cte430"
+      ],
       "modelId": "CTE-430",
       "modelName": "Graphire3 4x5",
       "ourWidthMM": 127.6,
       "ourHeightMM": 92.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -50,11 +62,15 @@
       "otdWidthMM": 127.6,
       "otdHeightMM": 92.8,
       "entityId": "wacom.tablet.cte440",
+      "entityIds": [
+        "wacom.tablet.cte440"
+      ],
       "modelId": "CTE-440",
       "modelName": "Graphire4 4x5",
       "ourWidthMM": 127.6,
       "ourHeightMM": 92.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -64,11 +80,15 @@
       "otdWidthMM": 147.6,
       "otdHeightMM": 92.25,
       "entityId": "wacom.tablet.cte450",
+      "entityIds": [
+        "wacom.tablet.cte450"
+      ],
       "modelId": "CTE-450",
       "modelName": "Bamboo Fun Small",
       "ourWidthMM": 147.6,
       "ourHeightMM": 92.3,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -78,11 +98,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.cte460",
+      "entityIds": [
+        "wacom.tablet.cte460"
+      ],
       "modelId": "CTE-460",
       "modelName": "Bamboo One 2005",
       "ourWidthMM": 147.6,
       "ourHeightMM": 92.3,
       "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -92,11 +116,15 @@
       "otdWidthMM": 208.8,
       "otdHeightMM": 150.8,
       "entityId": "wacom.tablet.cte630",
+      "entityIds": [
+        "wacom.tablet.cte630"
+      ],
       "modelId": "CTE-630",
       "modelName": "Graphire3 6x8",
       "ourWidthMM": 208.8,
       "ourHeightMM": 150.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -106,11 +134,15 @@
       "otdWidthMM": 208.8,
       "otdHeightMM": 150.8,
       "entityId": "wacom.tablet.cte640",
+      "entityIds": [
+        "wacom.tablet.cte640"
+      ],
       "modelId": "CTE-640",
       "modelName": "Graphire4 6x8",
       "ourWidthMM": 208.8,
       "ourHeightMM": 150.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -120,11 +152,15 @@
       "otdWidthMM": 216.48,
       "otdHeightMM": 135.3,
       "entityId": "wacom.tablet.cte650",
+      "entityIds": [
+        "wacom.tablet.cte650"
+      ],
       "modelId": "CTE-650",
       "modelName": "Bamboo Fun Medium",
       "ourWidthMM": 216.5,
       "ourHeightMM": 135.3,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -134,11 +170,15 @@
       "otdWidthMM": 216.48,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.cte660",
+      "entityIds": [
+        "wacom.tablet.cte660"
+      ],
       "modelId": "CTE-660",
       "modelName": "Wacom CTE-660",
       "ourWidthMM": 216.5,
       "ourHeightMM": 135.3,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -148,39 +188,51 @@
       "otdWidthMM": 127.6,
       "otdHeightMM": 92.8,
       "entityId": "wacom.tablet.ctf430",
+      "entityIds": [
+        "wacom.tablet.ctf430"
+      ],
       "modelId": "CTF-430",
       "modelName": "Bamboo One 2007",
       "ourWidthMM": 127.6,
       "ourHeightMM": 92.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "Wacom/CTH-300.json",
       "otdName": "Wacom CTH-300",
       "otdVendor": "Wacom",
-      "otdWidthMM": 107,
-      "otdHeightMM": 67,
+      "otdWidthMM": 106.9,
+      "otdHeightMM": 66.8,
       "entityId": "wacom.tablet.cth300",
+      "entityIds": [
+        "wacom.tablet.cth300"
+      ],
       "modelId": "CTH-300",
       "modelName": "Wacom CTH-300",
       "ourWidthMM": 107,
       "ourHeightMM": 67,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "Wacom/CTH-301.json",
       "otdName": "Wacom CTH-301",
       "otdVendor": "Wacom",
-      "otdWidthMM": 107,
-      "otdHeightMM": 67,
+      "otdWidthMM": 106.9,
+      "otdHeightMM": 66.8,
       "entityId": "wacom.tablet.cth301",
+      "entityIds": [
+        "wacom.tablet.cth301"
+      ],
       "modelId": "CTH-301",
       "modelName": "Wacom CTH-301",
       "ourWidthMM": 107,
       "ourHeightMM": 67,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -190,11 +242,15 @@
       "otdWidthMM": 147.2,
       "otdHeightMM": 92,
       "entityId": "wacom.tablet.cth460",
+      "entityIds": [
+        "wacom.tablet.cth460"
+      ],
       "modelId": "CTH-460",
       "modelName": "Bamboo Pen & Touch S",
       "ourWidthMM": 147.2,
       "ourHeightMM": 92,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -204,11 +260,15 @@
       "otdWidthMM": 147.2,
       "otdHeightMM": 92,
       "entityId": "wacom.tablet.cth461",
+      "entityIds": [
+        "wacom.tablet.cth461"
+      ],
       "modelId": "CTH-461",
       "modelName": "Bamboo Fun Pen & Touch S 2009",
       "ourWidthMM": 147.2,
       "ourHeightMM": 92,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -218,11 +278,15 @@
       "otdWidthMM": 147.2,
       "otdHeightMM": 92,
       "entityId": "wacom.tablet.cth470",
+      "entityIds": [
+        "wacom.tablet.cth470"
+      ],
       "modelId": "CTH-470",
       "modelName": "Bamboo Capture",
       "ourWidthMM": 147.2,
       "ourHeightMM": 92,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -232,11 +296,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.cth480",
+      "entityIds": [
+        "wacom.tablet.cth480"
+      ],
       "modelId": "CTH-480",
       "modelName": "Intuos Pen & Touch S 2013",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -246,11 +314,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.cth490",
+      "entityIds": [
+        "wacom.tablet.cth490"
+      ],
       "modelId": "CTH-490",
       "modelName": "Intuos Draw|Art|Photo|Comic Small",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -260,11 +332,15 @@
       "otdWidthMM": 216.48,
       "otdHeightMM": 137,
       "entityId": "wacom.tablet.cth661",
+      "entityIds": [
+        "wacom.tablet.cth661"
+      ],
       "modelId": "CTH-661",
       "modelName": "Bamboo Fun Pen & Touch M 2009",
       "ourWidthMM": 216.48,
       "ourHeightMM": 137,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -274,11 +350,15 @@
       "otdWidthMM": 216.48,
       "otdHeightMM": 137,
       "entityId": "wacom.tablet.cth670",
+      "entityIds": [
+        "wacom.tablet.cth670"
+      ],
       "modelId": "CTH-670",
       "modelName": "Bamboo Create",
       "ourWidthMM": 216.48,
       "ourHeightMM": 137,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -288,11 +368,15 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.cth680",
+      "entityIds": [
+        "wacom.tablet.cth680"
+      ],
       "modelId": "CTH-680",
       "modelName": "Intuos Pen & Touch M 2013",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -302,11 +386,33 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.cth690",
+      "entityIds": [
+        "wacom.tablet.cth690"
+      ],
       "modelId": "CTH-690",
       "modelName": "Intuos Draw|Art|Photo|Comic Medium",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/CTK-4120.json",
+      "otdName": "Wacom CTK-4120",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 170,
+      "otdHeightMM": 96,
+      "entityId": "wacom.tablet.ctk4120",
+      "entityIds": [
+        "wacom.tablet.ctk4120"
+      ],
+      "modelId": "CTK-4120",
+      "modelName": "Intuos 2026 Small",
+      "ourWidthMM": 170,
+      "ourHeightMM": 96,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -316,11 +422,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.ctl4100",
+      "entityIds": [
+        "wacom.tablet.ctl4100"
+      ],
       "modelId": "CTL-4100",
       "modelName": "Intuos Small",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -330,11 +440,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.ctl4100wl",
+      "entityIds": [
+        "wacom.tablet.ctl4100wl"
+      ],
       "modelId": "CTL-4100WL",
       "modelName": "Intuos Small Bluetooth",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -344,11 +458,15 @@
       "otdWidthMM": 147.2,
       "otdHeightMM": 92,
       "entityId": "wacom.tablet.ctl460",
+      "entityIds": [
+        "wacom.tablet.ctl460"
+      ],
       "modelId": "CTL-460",
       "modelName": "Bamboo Pen 2009",
       "ourWidthMM": 147.2,
       "ourHeightMM": 92,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -358,11 +476,15 @@
       "otdWidthMM": 147.2,
       "otdHeightMM": 92,
       "entityId": "wacom.tablet.ctl470",
+      "entityIds": [
+        "wacom.tablet.ctl470"
+      ],
       "modelId": "CTL-470",
       "modelName": "Bamboo Connect",
       "ourWidthMM": 147.2,
       "ourHeightMM": 92,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -372,11 +494,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.ctl471",
+      "entityIds": [
+        "wacom.tablet.ctl471"
+      ],
       "modelId": "CTL-471",
       "modelName": "One by Wacom 2012 S",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -386,11 +512,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.ctl472",
+      "entityIds": [
+        "wacom.tablet.ctl472"
+      ],
       "modelId": "CTL-472",
       "modelName": "One by Wacom Small",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -400,11 +530,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.ctl480",
+      "entityIds": [
+        "wacom.tablet.ctl480"
+      ],
       "modelId": "CTL-480",
       "modelName": "Intuos 2013 CTL-480",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -414,11 +548,15 @@
       "otdWidthMM": 152,
       "otdHeightMM": 95,
       "entityId": "wacom.tablet.ctl490",
+      "entityIds": [
+        "wacom.tablet.ctl490"
+      ],
       "modelId": "CTL-490",
       "modelName": "Intuos Small",
       "ourWidthMM": 152,
       "ourHeightMM": 95,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -428,11 +566,15 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.ctl6100",
+      "entityIds": [
+        "wacom.tablet.ctl6100"
+      ],
       "modelId": "CTL-6100",
       "modelName": "Intuos Medium",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -442,11 +584,15 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.ctl6100wl",
+      "entityIds": [
+        "wacom.tablet.ctl6100wl"
+      ],
       "modelId": "CTL-6100WL",
       "modelName": "Intuos Medium Bluetooth",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -456,11 +602,15 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.ctl671",
+      "entityIds": [
+        "wacom.tablet.ctl671"
+      ],
       "modelId": "CTL-671",
       "modelName": "One by Wacom 2012 M",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -470,11 +620,15 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.ctl672",
+      "entityIds": [
+        "wacom.tablet.ctl672"
+      ],
       "modelId": "CTL-672",
       "modelName": "One by Wacom Medium",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -484,11 +638,15 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.ctl680",
+      "entityIds": [
+        "wacom.tablet.ctl680"
+      ],
       "modelId": "CTL-680",
       "modelName": "Intuos 2013 CTL-680",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -498,11 +656,33 @@
       "otdWidthMM": 216,
       "otdHeightMM": 135,
       "entityId": "wacom.tablet.ctl690",
+      "entityIds": [
+        "wacom.tablet.ctl690"
+      ],
       "modelId": "CTL-690",
       "modelName": "Intuos Medium",
       "ourWidthMM": 216,
       "ourHeightMM": 135,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTC-121.json",
+      "otdName": "Wacom DTC-121",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 256.32,
+      "otdHeightMM": 144.18,
+      "entityId": "wacom.tablet.dtc121",
+      "entityIds": [
+        "wacom.tablet.dtc121"
+      ],
+      "modelId": "DTC-121",
+      "modelName": "Wacom One 12 2023",
+      "ourWidthMM": 257,
+      "ourHeightMM": 145,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -512,11 +692,33 @@
       "otdWidthMM": 294.34,
       "otdHeightMM": 165.56,
       "entityId": "wacom.tablet.dtc133",
+      "entityIds": [
+        "wacom.tablet.dtc133"
+      ],
       "modelId": "DTC-133",
       "modelName": "Wacom One 13 2019",
       "ourWidthMM": 294,
       "ourHeightMM": 166,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTH-1300.json",
+      "otdName": "Wacom Cintiq 13HD Touch (DTH-1300)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 297.76,
+      "otdHeightMM": 169.24,
+      "entityId": "wacom.tablet.dth1300",
+      "entityIds": [
+        "wacom.tablet.dth1300"
+      ],
+      "modelId": "DTH-1300",
+      "modelName": "Cintiq 13H touch",
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -526,11 +728,15 @@
       "otdWidthMM": 297.76,
       "otdHeightMM": 169.24,
       "entityId": "wacom.tablet.dth1320",
+      "entityIds": [
+        "wacom.tablet.dth1320"
+      ],
       "modelId": "DTH-1320",
       "modelName": "Cintiq Pro 13",
       "ourWidthMM": 294,
       "ourHeightMM": 166,
       "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -540,11 +746,70 @@
       "otdWidthMM": 297.76,
       "otdHeightMM": 169.24,
       "entityId": "wacom.tablet.dth135",
+      "entityIds": [
+        "wacom.tablet.dth135"
+      ],
       "modelId": "DTH-135",
       "modelName": "Movink 13",
       "ourWidthMM": 294,
       "ourHeightMM": 165,
       "basis": "id",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTH-2200.json",
+      "otdName": "Wacom Cintiq 22HD Touch (DTH-2200)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 478,
+      "otdHeightMM": 271,
+      "entityId": "wacom.tablet.dth2200",
+      "entityIds": [
+        "wacom.tablet.dth2200"
+      ],
+      "modelId": "DTH-2200",
+      "modelName": "Cintiq 22HD Touch",
+      "ourWidthMM": 479,
+      "ourHeightMM": 271,
+      "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTH-227.json",
+      "otdName": "Wacom Cintiq Pro 22 (DTH-227)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 480.06,
+      "otdHeightMM": 271.78,
+      "entityId": "wacom.tablet.dth227",
+      "entityIds": [
+        "wacom.tablet.dth227"
+      ],
+      "modelId": "DTH-227",
+      "modelName": "Cintiq Pro 22",
+      "ourWidthMM": 476,
+      "ourHeightMM": 268,
+      "basis": "id",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTH-2700.json",
+      "otdName": "Wacom Cintiq 27QHD (DTH-2700)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 600.7,
+      "otdHeightMM": 339,
+      "entityId": "wacom.tablet.dth2700",
+      "entityIds": [
+        "wacom.tablet.dth2700",
+        "wacom.tablet.dtk2700"
+      ],
+      "modelId": "DTH-2700",
+      "modelName": "Cintiq 27 QHD touch",
+      "ourWidthMM": 597,
+      "ourHeightMM": 336,
+      "basis": "manual",
+      "cardinality": "1:many",
       "audit": "approved"
     },
     {
@@ -554,11 +819,33 @@
       "otdWidthMM": 600.16,
       "otdHeightMM": 339.34,
       "entityId": "wacom.tablet.dth271",
+      "entityIds": [
+        "wacom.tablet.dth271"
+      ],
       "modelId": "DTH-271",
       "modelName": "Cintiq Pro 27",
       "ourWidthMM": 596,
       "ourHeightMM": 335,
       "basis": "id",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTH-3220.json",
+      "otdName": "Wacom Cintiq Pro 32 (DTH-3220)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 701.92,
+      "otdHeightMM": 396.58,
+      "entityId": "wacom.tablet.dth3220",
+      "entityIds": [
+        "wacom.tablet.dth3220"
+      ],
+      "modelId": "DTH-3220",
+      "modelName": "Cintiq Pro 32",
+      "ourWidthMM": 697,
+      "ourHeightMM": 392,
+      "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -568,39 +855,69 @@
       "otdWidthMM": 299,
       "otdHeightMM": 171,
       "entityId": "wacom.tablet.dtk1300",
+      "entityIds": [
+        "wacom.tablet.dtk1300"
+      ],
       "modelId": "DTK-1300",
       "modelName": "Cintiq 13HD",
       "ourWidthMM": 299,
       "ourHeightMM": 171,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "Wacom/DTK-1660.json",
-      "otdName": "Wacom Cintiq 16 (DTK1660)",
+      "otdName": "Wacom Cintiq 16 (DTK-1660)",
       "otdVendor": "Wacom",
       "otdWidthMM": 348.16,
       "otdHeightMM": 197.59,
       "entityId": "wacom.tablet.dtk1660",
+      "entityIds": [
+        "wacom.tablet.dtk1660"
+      ],
       "modelId": "DTK-1660",
       "modelName": "Cintiq 16",
       "ourWidthMM": 344,
       "ourHeightMM": 194,
       "basis": "id",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTK-2100.json",
+      "otdName": "Wacom Cintiq 21UX (DTK-2100)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 436,
+      "otdHeightMM": 328,
+      "entityId": "wacom.tablet.dtk2100",
+      "entityIds": [
+        "wacom.tablet.dtk2100"
+      ],
+      "modelId": "DTK-2100",
+      "modelName": "Cintiq 21UX 2010",
+      "ourWidthMM": 431.8,
+      "ourHeightMM": 323.9,
+      "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "Wacom/DTK-2200.json",
       "otdName": "Wacom Cintiq 22HD (DTK-2200)",
       "otdVendor": "Wacom",
-      "otdWidthMM": 479,
-      "otdHeightMM": 271,
+      "otdWidthMM": 475.2,
+      "otdHeightMM": 271.3,
       "entityId": "wacom.tablet.dtk2200",
+      "entityIds": [
+        "wacom.tablet.dtk2200"
+      ],
       "modelId": "DTK-2200",
       "modelName": "Cintiq 22HD",
       "ourWidthMM": 479,
       "ourHeightMM": 271,
-      "basis": "id+area",
+      "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -610,11 +927,34 @@
       "otdWidthMM": 261.1,
       "otdHeightMM": 163.2,
       "entityId": "wacom.tablet.dtz1200w",
+      "entityIds": [
+        "wacom.tablet.dtz1200w"
+      ],
       "modelId": "DTZ-1200W",
       "modelName": "Cintiq 12WX 2007",
       "ourWidthMM": 261.1,
       "ourHeightMM": 163.2,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/DTZ-2100.json",
+      "otdName": "Wacom Cintiq 21UX (DTZ-2100)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 436,
+      "otdHeightMM": 328,
+      "entityId": "wacom.tablet.dtz2100",
+      "entityIds": [
+        "wacom.tablet.dtz2100",
+        "wacom.tablet.dtz2100d"
+      ],
+      "modelId": "DTZ-2100",
+      "modelName": "Cintiq 21UX 2005",
+      "ourWidthMM": 432,
+      "ourHeightMM": 324,
+      "basis": "manual",
+      "cardinality": "1:many",
       "audit": "approved"
     },
     {
@@ -624,11 +964,15 @@
       "otdWidthMM": 127.6,
       "otdHeightMM": 92.8,
       "entityId": "wacom.tablet.et0405u",
+      "entityIds": [
+        "wacom.tablet.et0405u"
+      ],
       "modelId": "ET-0405-U",
       "modelName": "Graphire1 USB",
       "ourWidthMM": 127.6,
       "ourHeightMM": 92.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -638,11 +982,15 @@
       "otdWidthMM": 127.6,
       "otdHeightMM": 92.8,
       "entityId": "wacom.tablet.et0405au",
+      "entityIds": [
+        "wacom.tablet.et0405au"
+      ],
       "modelId": "ET-0405A-U",
       "modelName": "Graphire2 USB",
       "ourWidthMM": 127.6,
       "ourHeightMM": 92.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -652,11 +1000,15 @@
       "otdWidthMM": 127.6,
       "otdHeightMM": 92.8,
       "entityId": "wacom.tablet.ft0405u",
+      "entityIds": [
+        "wacom.tablet.ft0405u"
+      ],
       "modelId": "FT-0405-U",
       "modelName": "Wacom FT-0405-U",
       "ourWidthMM": 127.6,
       "ourHeightMM": 92.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -666,11 +1018,15 @@
       "otdWidthMM": 127,
       "otdHeightMM": 106,
       "entityId": "wacom.tablet.gd0405u",
+      "entityIds": [
+        "wacom.tablet.gd0405u"
+      ],
       "modelId": "GD-0405-U",
       "modelName": "Intuos 4x5 USB",
       "ourWidthMM": 127,
       "ourHeightMM": 106,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -680,11 +1036,15 @@
       "otdWidthMM": 203.2,
       "otdHeightMM": 162.4,
       "entityId": "wacom.tablet.gd0608u",
+      "entityIds": [
+        "wacom.tablet.gd0608u"
+      ],
       "modelId": "GD-0608-U",
       "modelName": "Intuos 6x8 USB",
       "ourWidthMM": 203.2,
       "ourHeightMM": 162.4,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -694,11 +1054,15 @@
       "otdWidthMM": 304.8,
       "otdHeightMM": 240.6,
       "entityId": "wacom.tablet.gd0912u",
+      "entityIds": [
+        "wacom.tablet.gd0912u"
+      ],
       "modelId": "GD-0912-U",
       "modelName": "Intuos 9x12 USB",
       "ourWidthMM": 304.8,
       "ourHeightMM": 240.6,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -708,11 +1072,15 @@
       "otdWidthMM": 304.8,
       "otdHeightMM": 316.8,
       "entityId": "wacom.tablet.gd1212u",
+      "entityIds": [
+        "wacom.tablet.gd1212u"
+      ],
       "modelId": "GD-1212-U",
       "modelName": "Intuos 12x12 USB",
       "ourWidthMM": 304.8,
       "ourHeightMM": 316.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -722,11 +1090,15 @@
       "otdWidthMM": 457.2,
       "otdHeightMM": 316.8,
       "entityId": "wacom.tablet.gd1218u",
+      "entityIds": [
+        "wacom.tablet.gd1218u"
+      ],
       "modelId": "GD-1218-U",
       "modelName": "Intuos 12x18 USB",
       "ourWidthMM": 457.2,
       "ourHeightMM": 316.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -736,11 +1108,33 @@
       "otdWidthMM": 147.6,
       "otdHeightMM": 92.25,
       "entityId": "wacom.tablet.mte450",
+      "entityIds": [
+        "wacom.tablet.mte450"
+      ],
       "modelId": "MTE-450",
       "modelName": "Bamboo MTE-450",
       "ourWidthMM": 147.6,
       "ourHeightMM": 92.3,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/PL-800.json",
+      "otdName": "Wacom Cintiq 18SX (PL-800-U)",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 361,
+      "otdHeightMM": 289,
+      "entityId": "wacom.tablet.pl800",
+      "entityIds": [
+        "wacom.tablet.pl800"
+      ],
+      "modelId": "PL-800",
+      "modelName": "Cintiq 18SX",
+      "ourWidthMM": 359,
+      "ourHeightMM": 287.2,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -750,11 +1144,15 @@
       "otdWidthMM": 157.48,
       "otdHeightMM": 98.425,
       "entityId": "wacom.tablet.pth450",
+      "entityIds": [
+        "wacom.tablet.pth450"
+      ],
       "modelId": "PTH-450",
       "modelName": "Intuos5 touch Small",
       "ourWidthMM": 157.48,
       "ourHeightMM": 98.43,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -764,11 +1162,15 @@
       "otdWidthMM": 157.48,
       "otdHeightMM": 98.425,
       "entityId": "wacom.tablet.pth451",
+      "entityIds": [
+        "wacom.tablet.pth451"
+      ],
       "modelId": "PTH-451",
       "modelName": "Intuos Pro 2013 Small",
       "ourWidthMM": 157.48,
       "ourHeightMM": 98.43,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -778,11 +1180,15 @@
       "otdWidthMM": 159.6,
       "otdHeightMM": 99.75,
       "entityId": "wacom.tablet.pth460",
+      "entityIds": [
+        "wacom.tablet.pth460"
+      ],
       "modelId": "PTH-460",
       "modelName": "Intuos Pro 2017 Small",
       "ourWidthMM": 159.6,
       "ourHeightMM": 99.75,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -792,11 +1198,15 @@
       "otdWidthMM": 223.52,
       "otdHeightMM": 139.7,
       "entityId": "wacom.tablet.pth650",
+      "entityIds": [
+        "wacom.tablet.pth650"
+      ],
       "modelId": "PTH-650",
       "modelName": "Intuos5 touch Medium",
       "ourWidthMM": 223.52,
       "ourHeightMM": 139.7,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -806,11 +1216,16 @@
       "otdWidthMM": 223.52,
       "otdHeightMM": 139.7,
       "entityId": "wacom.tablet.pth651",
+      "entityIds": [
+        "wacom.tablet.pth651",
+        "wacom.tablet.pth651se"
+      ],
       "modelId": "PTH-651",
       "modelName": "Intuos Pro 2013 Medium",
       "ourWidthMM": 223.52,
       "ourHeightMM": 139.7,
-      "basis": "id+area",
+      "basis": "manual",
+      "cardinality": "1:many",
       "audit": "approved"
     },
     {
@@ -820,11 +1235,15 @@
       "otdWidthMM": 224,
       "otdHeightMM": 148,
       "entityId": "wacom.tablet.pth660",
+      "entityIds": [
+        "wacom.tablet.pth660"
+      ],
       "modelId": "PTH-660",
       "modelName": "Intuos Pro 2017 Medium",
       "ourWidthMM": 224,
       "ourHeightMM": 148,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -834,11 +1253,15 @@
       "otdWidthMM": 325.12,
       "otdHeightMM": 203.2,
       "entityId": "wacom.tablet.pth850",
+      "entityIds": [
+        "wacom.tablet.pth850"
+      ],
       "modelId": "PTH-850",
       "modelName": "Intuos5 touch Large",
       "ourWidthMM": 325.12,
       "ourHeightMM": 203.2,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -848,11 +1271,15 @@
       "otdWidthMM": 325.12,
       "otdHeightMM": 203.2,
       "entityId": "wacom.tablet.pth851",
+      "entityIds": [
+        "wacom.tablet.pth851"
+      ],
       "modelId": "PTH-851",
       "modelName": "Intuos Pro 2013 Large",
       "ourWidthMM": 325.12,
       "ourHeightMM": 203.2,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -862,11 +1289,15 @@
       "otdWidthMM": 311,
       "otdHeightMM": 216,
       "entityId": "wacom.tablet.pth860",
+      "entityIds": [
+        "wacom.tablet.pth860"
+      ],
       "modelId": "PTH-860",
       "modelName": "Intuos Pro 2017 Large",
       "ourWidthMM": 311,
       "ourHeightMM": 216,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -876,11 +1307,15 @@
       "otdWidthMM": 487.68,
       "otdHeightMM": 304.8,
       "entityId": "wacom.tablet.ptk1240",
+      "entityIds": [
+        "wacom.tablet.ptk1240"
+      ],
       "modelId": "PTK-1240",
       "modelName": "Intuos4 XL",
       "ourWidthMM": 487.7,
       "ourHeightMM": 304.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -890,11 +1325,15 @@
       "otdWidthMM": 157.48,
       "otdHeightMM": 98.425,
       "entityId": "wacom.tablet.ptk440",
+      "entityIds": [
+        "wacom.tablet.ptk440"
+      ],
       "modelId": "PTK-440",
       "modelName": "Intuos4 Small",
       "ourWidthMM": 157.48,
       "ourHeightMM": 98.43,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -904,11 +1343,33 @@
       "otdWidthMM": 157.48,
       "otdHeightMM": 98.425,
       "entityId": "wacom.tablet.ptk450",
+      "entityIds": [
+        "wacom.tablet.ptk450"
+      ],
       "modelId": "PTK-450",
       "modelName": "Intuos5 Small",
       "ourWidthMM": 157.48,
       "ourHeightMM": 98.43,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/PTK-470.json",
+      "otdName": "Wacom PTK-470",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 187,
+      "otdHeightMM": 105,
+      "entityId": "wacom.tablet.ptk470",
+      "entityIds": [
+        "wacom.tablet.ptk470"
+      ],
+      "modelId": "PTK-470",
+      "modelName": "Intuos Pro 2025 Small",
+      "ourWidthMM": 187,
+      "ourHeightMM": 105,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -918,11 +1379,15 @@
       "otdWidthMM": 203.2,
       "otdHeightMM": 127,
       "entityId": "wacom.tablet.ptk540wl",
+      "entityIds": [
+        "wacom.tablet.ptk540wl"
+      ],
       "modelId": "PTK-540WL",
       "modelName": "Intuos4 Wireless",
       "ourWidthMM": 203.2,
       "ourHeightMM": 127,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -932,11 +1397,15 @@
       "otdWidthMM": 223.52,
       "otdHeightMM": 139.7,
       "entityId": "wacom.tablet.ptk640",
+      "entityIds": [
+        "wacom.tablet.ptk640"
+      ],
       "modelId": "PTK-640",
       "modelName": "Intuos4 Medium",
       "ourWidthMM": 223.52,
       "ourHeightMM": 139.7,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -946,11 +1415,33 @@
       "otdWidthMM": 223.52,
       "otdHeightMM": 139.7,
       "entityId": "wacom.tablet.ptk650",
+      "entityIds": [
+        "wacom.tablet.ptk650"
+      ],
       "modelId": "PTK-650",
       "modelName": "Intuos5 Medium",
       "ourWidthMM": 223.52,
       "ourHeightMM": 139.7,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/PTK-670.json",
+      "otdName": "Wacom PTK-670",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 263,
+      "otdHeightMM": 148,
+      "entityId": "wacom.tablet.ptk670",
+      "entityIds": [
+        "wacom.tablet.ptk670"
+      ],
+      "modelId": "PTK-670",
+      "modelName": "Intuos Pro 2025 Medium",
+      "ourWidthMM": 263,
+      "ourHeightMM": 148,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -960,11 +1451,33 @@
       "otdWidthMM": 325.12,
       "otdHeightMM": 203.2,
       "entityId": "wacom.tablet.ptk840",
+      "entityIds": [
+        "wacom.tablet.ptk840"
+      ],
       "modelId": "PTK-840",
       "modelName": "Intuos4 Large",
       "ourWidthMM": 325.12,
       "ourHeightMM": 203.2,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Wacom/PTK-870.json",
+      "otdName": "Wacom PTK-870",
+      "otdVendor": "Wacom",
+      "otdWidthMM": 349,
+      "otdHeightMM": 195,
+      "entityId": "wacom.tablet.ptk870",
+      "entityIds": [
+        "wacom.tablet.ptk870"
+      ],
+      "modelId": "PTK-870",
+      "modelName": "Intuos Pro 2025 Large",
+      "ourWidthMM": 349,
+      "ourHeightMM": 195,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -974,11 +1487,15 @@
       "otdWidthMM": 204.8,
       "otdHeightMM": 153.6,
       "entityId": "wacom.tablet.ptu600u",
+      "entityIds": [
+        "wacom.tablet.ptu600u"
+      ],
       "modelId": "PTU-600U",
       "modelName": "Wacom PTU-600U",
       "ourWidthMM": 204.8,
       "ourHeightMM": 153.6,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -988,11 +1505,15 @@
       "otdWidthMM": 304.8,
       "otdHeightMM": 304.8,
       "entityId": "wacom.tablet.ptz1230",
+      "entityIds": [
+        "wacom.tablet.ptz1230"
+      ],
       "modelId": "PTZ-1230",
       "modelName": "Intuos3 12x12",
       "ourWidthMM": 304.8,
       "ourHeightMM": 304.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1002,11 +1523,15 @@
       "otdWidthMM": 487.68,
       "otdHeightMM": 304.8,
       "entityId": "wacom.tablet.ptz1231w",
+      "entityIds": [
+        "wacom.tablet.ptz1231w"
+      ],
       "modelId": "PTZ-1231W",
       "modelName": "Intuos3 12x19",
       "ourWidthMM": 487.7,
       "ourHeightMM": 304.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1016,11 +1541,15 @@
       "otdWidthMM": 127,
       "otdHeightMM": 101.6,
       "entityId": "wacom.tablet.ptz430",
+      "entityIds": [
+        "wacom.tablet.ptz430"
+      ],
       "modelId": "PTZ-430",
       "modelName": "Intuos3 4x5",
       "ourWidthMM": 127,
       "ourHeightMM": 101.6,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1030,11 +1559,15 @@
       "otdWidthMM": 157.48,
       "otdHeightMM": 98.425,
       "entityId": "wacom.tablet.ptz431w",
+      "entityIds": [
+        "wacom.tablet.ptz431w"
+      ],
       "modelId": "PTZ-431W",
       "modelName": "Intuos3 4x6",
       "ourWidthMM": 157.5,
       "ourHeightMM": 98.4,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1044,11 +1577,15 @@
       "otdWidthMM": 203.2,
       "otdHeightMM": 152.4,
       "entityId": "wacom.tablet.ptz630",
+      "entityIds": [
+        "wacom.tablet.ptz630"
+      ],
       "modelId": "PTZ-630",
       "modelName": "Intuos3 6x8",
       "ourWidthMM": 203.2,
       "ourHeightMM": 152.4,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1058,11 +1595,15 @@
       "otdWidthMM": 271.02,
       "otdHeightMM": 158.75,
       "entityId": "wacom.tablet.ptz631w",
+      "entityIds": [
+        "wacom.tablet.ptz631w"
+      ],
       "modelId": "PTZ-631W",
       "modelName": "Intuos3 6x11",
       "ourWidthMM": 271,
       "ourHeightMM": 158.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1072,11 +1613,15 @@
       "otdWidthMM": 304.8,
       "otdHeightMM": 228.6,
       "entityId": "wacom.tablet.ptz930",
+      "entityIds": [
+        "wacom.tablet.ptz930"
+      ],
       "modelId": "PTZ-930",
       "modelName": "Intuos3 9x12",
       "ourWidthMM": 304.8,
       "ourHeightMM": 228.6,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1086,11 +1631,15 @@
       "otdWidthMM": 127,
       "otdHeightMM": 106,
       "entityId": "wacom.tablet.xd0405u",
+      "entityIds": [
+        "wacom.tablet.xd0405u"
+      ],
       "modelId": "XD-0405-U",
       "modelName": "Intuos2 4x5 USB",
       "ourWidthMM": 127,
       "ourHeightMM": 106,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1100,11 +1649,15 @@
       "otdWidthMM": 203.2,
       "otdHeightMM": 162.4,
       "entityId": "wacom.tablet.xd0608u",
+      "entityIds": [
+        "wacom.tablet.xd0608u"
+      ],
       "modelId": "XD-0608-U",
       "modelName": "Intuos2 6x8 USB",
       "ourWidthMM": 203.2,
       "ourHeightMM": 162.4,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1114,11 +1667,15 @@
       "otdWidthMM": 304.8,
       "otdHeightMM": 240.6,
       "entityId": "wacom.tablet.xd0912u",
+      "entityIds": [
+        "wacom.tablet.xd0912u"
+      ],
       "modelId": "XD-0912-U",
       "modelName": "Intuos2 9x12 USB",
       "ourWidthMM": 304.8,
       "ourHeightMM": 240.6,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1128,11 +1685,15 @@
       "otdWidthMM": 304.8,
       "otdHeightMM": 316.8,
       "entityId": "wacom.tablet.xd1212u",
+      "entityIds": [
+        "wacom.tablet.xd1212u"
+      ],
       "modelId": "XD-1212-U",
       "modelName": "Intuos2 12x12 USB",
       "ourWidthMM": 304.8,
       "ourHeightMM": 316.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1142,11 +1703,15 @@
       "otdWidthMM": 457.2,
       "otdHeightMM": 316.8,
       "entityId": "wacom.tablet.xd1218u",
+      "entityIds": [
+        "wacom.tablet.xd1218u"
+      ],
       "modelId": "XD-1218-U",
       "modelName": "Intuos2 12x18 USB",
       "ourWidthMM": 457.2,
       "ourHeightMM": 316.8,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1156,26 +1721,32 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
       "otdFile": "Huion/420.json",
       "otdName": "Huion 420",
       "otdVendor": "Huion",
-      "otdWidthMM": 101.6,
-      "otdHeightMM": 57.01295,
+      "otdWidthMM": 105.918,
+      "otdHeightMM": 59.436,
       "entityId": "huion.tablet.420",
+      "entityIds": [
+        "huion.tablet.420"
+      ],
       "modelId": "420",
       "modelName": "Inspiroy 420",
       "ourWidthMM": 106,
       "ourHeightMM": 64.6,
       "basis": "id",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/G10T.json",
@@ -1184,11 +1755,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -1198,11 +1771,15 @@
       "otdWidthMM": 345.44,
       "otdHeightMM": 215.9,
       "entityId": "huion.tablet.g930l",
+      "entityIds": [
+        "huion.tablet.g930l"
+      ],
       "modelId": "G930L",
       "modelName": "Inspiroy Giano G930L",
       "ourWidthMM": 345.4,
       "ourHeightMM": 215.9,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1212,11 +1789,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -1226,11 +1805,67 @@
       "otdWidthMM": 343.9,
       "otdHeightMM": 193.55,
       "entityId": "huion.tablet.gt156hdv2",
+      "entityIds": [
+        "huion.tablet.gt156hdv2"
+      ],
       "modelId": "GT156HDV2",
       "modelName": "Kamvas GT-156HD V2",
       "ourWidthMM": 344,
       "ourHeightMM": 194,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/GT-156HD.json",
+      "otdName": "Huion GT-156HD",
+      "otdVendor": "Huion",
+      "otdWidthMM": 344.17,
+      "otdHeightMM": 193.55,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Huion/GT-191 V2.json",
+      "otdName": "Huion GT-191 V2",
+      "otdVendor": "Huion",
+      "otdWidthMM": 434.88,
+      "otdHeightMM": 238.68,
+      "entityId": "huion.tablet.gt191v2",
+      "entityIds": [
+        "huion.tablet.gt191v2"
+      ],
+      "modelId": "GT191V2",
+      "modelName": "Kamvas GT-191 V2 (2018)",
+      "ourWidthMM": 435,
+      "ourHeightMM": 239,
+      "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/GT-220 V2 (2048).json",
+      "otdName": "Huion GT-220 V2 (2048)",
+      "otdVendor": "Huion",
+      "otdWidthMM": 476.758,
+      "otdHeightMM": 268.224,
+      "entityId": "huion.tablet.gt220v2",
+      "entityIds": [
+        "huion.tablet.gt220v2"
+      ],
+      "modelId": "GT220V2",
+      "modelName": "Kamvas GT-220 V2",
+      "ourWidthMM": 477,
+      "ourHeightMM": 268,
+      "basis": "id+area",
+      "cardinality": "many:1",
       "audit": "approved"
     },
     {
@@ -1240,11 +1875,15 @@
       "otdWidthMM": 476.68,
       "otdHeightMM": 268.145,
       "entityId": "huion.tablet.gt220v2",
+      "entityIds": [
+        "huion.tablet.gt220v2"
+      ],
       "modelId": "GT220V2",
       "modelName": "Kamvas GT-220 V2",
       "ourWidthMM": 477,
       "ourHeightMM": 268,
       "basis": "id+area",
+      "cardinality": "many:1",
       "audit": "approved"
     },
     {
@@ -1254,11 +1893,13 @@
       "otdWidthMM": 476.73,
       "otdHeightMM": 268.205,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -1268,11 +1909,15 @@
       "otdWidthMM": 476.73,
       "otdHeightMM": 268.205,
       "entityId": "huion.tablet.gt221",
+      "entityIds": [
+        "huion.tablet.gt221"
+      ],
       "modelId": "GT221",
       "modelName": "Kamvas Pro 22 (2019)",
       "ourWidthMM": 477,
       "ourHeightMM": 268,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1282,11 +1927,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "huion.tablet.h1060p",
+      "entityIds": [
+        "huion.tablet.h1060p"
+      ],
       "modelId": "H1060P",
       "modelName": "H1060P",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1296,11 +1945,15 @@
       "otdWidthMM": 266.7,
       "otdHeightMM": 166.7,
       "entityId": "huion.tablet.h1061p",
+      "entityIds": [
+        "huion.tablet.h1061p"
+      ],
       "modelId": "H1061P",
       "modelName": "Inspiroy 2 L",
       "ourWidthMM": 266.7,
       "ourHeightMM": 166.7,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1310,11 +1963,15 @@
       "otdWidthMM": 279.4,
       "otdHeightMM": 174.625,
       "entityId": "huion.tablet.h1161",
+      "entityIds": [
+        "huion.tablet.h1161"
+      ],
       "modelId": "H1161",
       "modelName": "H1161",
       "ourWidthMM": 279,
       "ourHeightMM": 175,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1324,26 +1981,34 @@
       "otdWidthMM": 228.5,
       "otdHeightMM": 142.9,
       "entityId": "huion.tablet.h320m",
+      "entityIds": [
+        "huion.tablet.h320m"
+      ],
       "modelId": "H320M",
       "modelName": "320M",
       "ourWidthMM": 229,
       "ourHeightMM": 143,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "Huion/H420.json",
       "otdName": "Huion H420",
       "otdVendor": "Huion",
-      "otdWidthMM": 101.6,
-      "otdHeightMM": 57.01295,
+      "otdWidthMM": 105.918,
+      "otdHeightMM": 59.436,
       "entityId": "huion.tablet.h420",
+      "entityIds": [
+        "huion.tablet.h420"
+      ],
       "modelId": "H420",
       "modelName": "H420",
       "ourWidthMM": 106,
       "ourHeightMM": 65,
       "basis": "id",
-      "audit": "unclear"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/H420X.json",
@@ -1352,11 +2017,15 @@
       "otdWidthMM": 106,
       "otdHeightMM": 66,
       "entityId": "huion.tablet.h420x",
+      "entityIds": [
+        "huion.tablet.h420x"
+      ],
       "modelId": "H420X",
       "modelName": "H420X",
       "ourWidthMM": 106,
       "ourHeightMM": 66,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1366,11 +2035,15 @@
       "otdWidthMM": 121.92,
       "otdHeightMM": 76.2,
       "entityId": "huion.tablet.h430p",
+      "entityIds": [
+        "huion.tablet.h430p"
+      ],
       "modelId": "H430P",
       "modelName": "H430P",
       "ourWidthMM": 121.92,
       "ourHeightMM": 76.2,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1380,12 +2053,16 @@
       "otdWidthMM": 203.2,
       "otdHeightMM": 127,
       "entityId": "huion.tablet.h580x",
+      "entityIds": [
+        "huion.tablet.h580x"
+      ],
       "modelId": "H580X",
       "modelName": "Inspiroy H580X",
       "ourWidthMM": 203.2,
       "ourHeightMM": 127,
       "basis": "id+area",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/H610 Pro V2.json",
@@ -1394,11 +2071,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "huion.tablet.h610prov2",
+      "entityIds": [
+        "huion.tablet.h610prov2"
+      ],
       "modelId": "H610PROV2",
       "modelName": "H610PRO V2",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1408,11 +2089,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -1422,11 +2105,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "huion.tablet.h610pro",
+      "entityIds": [
+        "huion.tablet.h610pro"
+      ],
       "modelId": "H610PRO",
       "modelName": "H610PRO",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1436,11 +2123,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.8,
       "entityId": "huion.tablet.h610x",
+      "entityIds": [
+        "huion.tablet.h610x"
+      ],
       "modelId": "H610X",
       "modelName": "H610X",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1450,11 +2141,15 @@
       "otdWidthMM": 160,
       "otdHeightMM": 100,
       "entityId": "huion.tablet.h640p",
+      "entityIds": [
+        "huion.tablet.h640p"
+      ],
       "modelId": "H640P",
       "modelName": "H640P",
       "ourWidthMM": 160,
       "ourHeightMM": 100,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1464,11 +2159,15 @@
       "otdWidthMM": 160,
       "otdHeightMM": 100,
       "entityId": "huion.tablet.h641p",
+      "entityIds": [
+        "huion.tablet.h641p"
+      ],
       "modelId": "H641P",
       "modelName": "Inspiroy 2 S",
       "ourWidthMM": 160,
       "ourHeightMM": 100,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1478,11 +2177,13 @@
       "otdWidthMM": 160.02,
       "otdHeightMM": 99.06,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -1492,12 +2193,32 @@
       "otdWidthMM": 228.6,
       "otdHeightMM": 142.875,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
+    },
+    {
+      "otdFile": "Huion/H950P (16K).json",
+      "otdName": "Huion H950P (16K)",
+      "otdVendor": "Huion",
+      "otdWidthMM": 221,
+      "otdHeightMM": 138,
+      "entityId": "huion.tablet.h950p",
+      "entityIds": [
+        "huion.tablet.h950p"
+      ],
+      "modelId": "H950P",
+      "modelName": "H950P",
+      "ourWidthMM": 221,
+      "ourHeightMM": 138,
+      "basis": "id+area",
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/H950P.json",
@@ -1506,11 +2227,15 @@
       "otdWidthMM": 221,
       "otdHeightMM": 138,
       "entityId": "huion.tablet.h950p",
+      "entityIds": [
+        "huion.tablet.h950p"
+      ],
       "modelId": "H950P",
       "modelName": "H950P",
       "ourWidthMM": 221,
       "ourHeightMM": 138,
       "basis": "id+area",
+      "cardinality": "many:1",
       "audit": "approved"
     },
     {
@@ -1520,12 +2245,32 @@
       "otdWidthMM": 221,
       "otdHeightMM": 138,
       "entityId": "huion.tablet.h951p",
+      "entityIds": [
+        "huion.tablet.h951p"
+      ],
       "modelId": "H951P",
       "modelName": "Inspiroy 2 M",
       "ourWidthMM": 221,
       "ourHeightMM": 138,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/HC16 (Variant 2).json",
+      "otdName": "Huion HC16 (Variant 2)",
+      "otdVendor": "Huion",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
     },
     {
       "otdFile": "Huion/HC16.json",
@@ -1534,11 +2279,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -1548,11 +2295,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "huion.tablet.hs610",
+      "entityIds": [
+        "huion.tablet.hs610"
+      ],
       "modelId": "HS610",
       "modelName": "HS610",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1562,11 +2313,15 @@
       "otdWidthMM": 258.4,
       "otdHeightMM": 161.5,
       "entityId": "huion.tablet.hs611",
+      "entityIds": [
+        "huion.tablet.hs611"
+      ],
       "modelId": "HS611",
       "modelName": "HS611",
       "ourWidthMM": 258.4,
       "ourHeightMM": 161.5,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1576,11 +2331,15 @@
       "otdWidthMM": 160,
       "otdHeightMM": 102,
       "entityId": "huion.tablet.hs64",
+      "entityIds": [
+        "huion.tablet.hs64"
+      ],
       "modelId": "HS64",
       "modelName": "HS64",
       "ourWidthMM": 160,
       "ourHeightMM": 102,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1590,11 +2349,13 @@
       "otdWidthMM": 203.19,
       "otdHeightMM": 126.99,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -1604,12 +2365,16 @@
       "otdWidthMM": 267.9,
       "otdHeightMM": 168.2,
       "entityId": "huion.tablet.gs1161",
+      "entityIds": [
+        "huion.tablet.gs1161"
+      ],
       "modelId": "GS1161",
       "modelName": "Kamvas 12",
       "ourWidthMM": 256,
       "ourHeightMM": 144,
       "basis": "name",
-      "audit": "unclear"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas 13 (Gen 3).json",
@@ -1618,11 +2383,15 @@
       "otdWidthMM": 293.8,
       "otdHeightMM": 165.2,
       "entityId": "huion.tablet.gs1333",
+      "entityIds": [
+        "huion.tablet.gs1333"
+      ],
       "modelId": "GS1333",
       "modelName": "Kamvas 13 GEN3",
       "ourWidthMM": 293.8,
       "ourHeightMM": 165.2,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1632,11 +2401,15 @@
       "otdWidthMM": 293.76,
       "otdHeightMM": 165.24,
       "entityId": "huion.tablet.gs1331",
+      "entityIds": [
+        "huion.tablet.gs1331"
+      ],
       "modelId": "GS1331",
       "modelName": "Kamvas 13",
       "ourWidthMM": 293.76,
       "ourHeightMM": 165.24,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1646,11 +2419,33 @@
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
       "entityId": "huion.tablet.gs1562",
+      "entityIds": [
+        "huion.tablet.gs1562"
+      ],
       "modelId": "GS1562",
       "modelName": "Kamvas 16 (2021)",
       "ourWidthMM": 344.16,
       "ourHeightMM": 193.59,
       "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/Kamvas 16 (Gen 3).json",
+      "otdName": "Huion Kamvas 16 (Gen 3)",
+      "otdVendor": "Huion",
+      "otdWidthMM": 349.6,
+      "otdHeightMM": 196.7,
+      "entityId": "huion.tablet.gs1563",
+      "entityIds": [
+        "huion.tablet.gs1563"
+      ],
+      "modelId": "GS1563",
+      "modelName": "Kamvas 16 GEN3",
+      "ourWidthMM": 350,
+      "ourHeightMM": 197,
+      "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1659,13 +2454,17 @@
       "otdVendor": "Huion",
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "huion.tablet.unkkamvas16_2019",
+      "entityIds": [
+        "huion.tablet.unkkamvas16_2019"
+      ],
+      "modelId": "UNK_Kamvas_16",
+      "modelName": "Kamvas 16 (2019)",
+      "ourWidthMM": 344,
+      "ourHeightMM": 194,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas 20.json",
@@ -1673,13 +2472,17 @@
       "otdVendor": "Huion",
       "otdWidthMM": 434.75,
       "otdHeightMM": 238.75,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "huion.tablet.unkkamvas20_2019",
+      "entityIds": [
+        "huion.tablet.unkkamvas20_2019"
+      ],
+      "modelId": "UNK_Kamvas_20",
+      "modelName": "Kamvas 20 (2019)",
+      "ourWidthMM": 435,
+      "ourHeightMM": 239,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas 22 Plus.json",
@@ -1688,11 +2491,15 @@
       "otdWidthMM": 476.64,
       "otdHeightMM": 268.11,
       "entityId": "huion.tablet.gs2202",
+      "entityIds": [
+        "huion.tablet.gs2202"
+      ],
       "modelId": "GS2202",
       "modelName": "Kamvas 22 Plus",
       "ourWidthMM": 476.64,
       "ourHeightMM": 268.11,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1702,11 +2509,15 @@
       "otdWidthMM": 476.76,
       "otdHeightMM": 268.225,
       "entityId": "huion.tablet.gs2201",
+      "entityIds": [
+        "huion.tablet.gs2201"
+      ],
       "modelId": "GS2201",
       "modelName": "Kamvas 22",
       "ourWidthMM": 477,
       "ourHeightMM": 268,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1716,11 +2527,33 @@
       "otdWidthMM": 526.85,
       "otdHeightMM": 296.35,
       "entityId": "huion.tablet.gs2402",
+      "entityIds": [
+        "huion.tablet.gs2402"
+      ],
       "modelId": "GS2402",
       "modelName": "Kamvas 24 Plus",
       "ourWidthMM": 527,
       "ourHeightMM": 296,
       "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/Kamvas 24.json",
+      "otdName": "Huion Kamvas 24",
+      "otdVendor": "Huion",
+      "otdWidthMM": 526.85,
+      "otdHeightMM": 296.35,
+      "entityId": "huion.tablet.gs2401",
+      "entityIds": [
+        "huion.tablet.gs2401"
+      ],
+      "modelId": "GS2401",
+      "modelName": "Kamvas 24",
+      "ourWidthMM": 526.85,
+      "ourHeightMM": 296.35,
+      "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1730,12 +2563,16 @@
       "otdWidthMM": 267.9,
       "otdHeightMM": 168.2,
       "entityId": "huion.tablet.gt116",
+      "entityIds": [
+        "huion.tablet.gt116"
+      ],
       "modelId": "GT116",
       "modelName": "Kamvas Pro 12",
       "ourWidthMM": 256,
       "ourHeightMM": 144,
       "basis": "name",
-      "audit": "unclear"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas Pro 13 (2.5k).json",
@@ -1744,11 +2581,15 @@
       "otdWidthMM": 286.465,
       "otdHeightMM": 179.04,
       "entityId": "huion.tablet.gt1302",
+      "entityIds": [
+        "huion.tablet.gt1302"
+      ],
       "modelId": "GT1302",
       "modelName": "Kamvas Pro 13 2.5K",
       "ourWidthMM": 287,
       "ourHeightMM": 179,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1758,11 +2599,15 @@
       "otdWidthMM": 293.76,
       "otdHeightMM": 165.24,
       "entityId": "huion.tablet.gt133",
+      "entityIds": [
+        "huion.tablet.gt133"
+      ],
       "modelId": "GT133",
       "modelName": "Kamvas Pro 13",
       "ourWidthMM": 294,
       "ourHeightMM": 165,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1772,11 +2617,15 @@
       "otdWidthMM": 349.63,
       "otdHeightMM": 196.665,
       "entityId": "huion.tablet.gt1602",
+      "entityIds": [
+        "huion.tablet.gt1602"
+      ],
       "modelId": "GT1602",
       "modelName": "Kamvas Pro 16 2.5K",
       "ourWidthMM": 350,
       "ourHeightMM": 197,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1786,11 +2635,15 @@
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
       "entityId": "huion.tablet.gt1561",
+      "entityIds": [
+        "huion.tablet.gt1561"
+      ],
       "modelId": "GT1561",
       "modelName": "Kamvas Pro 16 4K",
       "ourWidthMM": 346,
       "ourHeightMM": 194,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1799,13 +2652,35 @@
       "otdVendor": "Huion",
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "huion.tablet.gt1562",
+      "entityIds": [
+        "huion.tablet.gt1562"
+      ],
+      "modelId": "GT1562",
+      "modelName": "Kamvas Pro 16 4K Plus",
+      "ourWidthMM": 345.6,
+      "ourHeightMM": 194.4,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/Kamvas Pro 16 V2.json",
+      "otdName": "Huion Kamvas Pro 16 V2",
+      "otdVendor": "Huion",
+      "otdWidthMM": 344.2,
+      "otdHeightMM": 193.6,
+      "entityId": "huion.tablet.gt156v2",
+      "entityIds": [
+        "huion.tablet.gt156v2"
+      ],
+      "modelId": "GT156V2",
+      "modelName": "Kamvas Pro 16 V2",
+      "ourWidthMM": 344.16,
+      "ourHeightMM": 193.59,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas Pro 16.json",
@@ -1813,13 +2688,17 @@
       "otdVendor": "Huion",
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "huion.tablet.unkkamvaspro16_2019",
+      "entityIds": [
+        "huion.tablet.unkkamvaspro16_2019"
+      ],
+      "modelId": "UNK_Kamvas_Pro_16",
+      "modelName": "Kamvas Pro 16 (2019)",
+      "ourWidthMM": 344,
+      "ourHeightMM": 194,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas Pro 19 (4K).json",
@@ -1827,13 +2706,17 @@
       "otdVendor": "Huion",
       "otdWidthMM": 408.96,
       "otdHeightMM": 230.03,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "huion.tablet.gt1902",
+      "entityIds": [
+        "huion.tablet.gt1902"
+      ],
+      "modelId": "GT1902",
+      "modelName": "Kamvas Pro 19",
+      "ourWidthMM": 409,
+      "ourHeightMM": 230,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas Pro 20.json",
@@ -1842,12 +2725,16 @@
       "otdWidthMM": 435.375,
       "otdHeightMM": 238.75,
       "entityId": "huion.tablet.gt192",
+      "entityIds": [
+        "huion.tablet.gt192"
+      ],
       "modelId": "GT-192",
       "modelName": "Kamvas Pro 20",
       "ourWidthMM": 434.88,
       "ourHeightMM": 238.68,
       "basis": "name+area",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas Pro 22 (2019).json",
@@ -1855,26 +2742,52 @@
       "otdVendor": "Huion",
       "otdWidthMM": 476.75,
       "otdHeightMM": 268.22,
-      "entityId": "huion.tablet.gt221",
-      "modelId": "GT221",
-      "modelName": "Kamvas Pro 22 (2019)",
+      "entityId": "huion.tablet.gt2201",
+      "entityIds": [
+        "huion.tablet.gt2201"
+      ],
+      "modelId": "GT2201",
+      "modelName": "Kamvas 22 Pro (2019)",
       "ourWidthMM": 477,
       "ourHeightMM": 268,
-      "basis": "name+area",
+      "basis": "manual",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "Huion/Kamvas Pro 24 (4K).json",
       "otdName": "Huion Kamvas Pro 24 (4K)",
       "otdVendor": "Huion",
-      "otdWidthMM": 527.04,
-      "otdHeightMM": 296.46,
+      "otdWidthMM": 526.85,
+      "otdHeightMM": 296.35,
       "entityId": "huion.tablet.gt2401",
+      "entityIds": [
+        "huion.tablet.gt2401"
+      ],
       "modelId": "GT2401",
       "modelName": "Kamvas Pro 24 4K",
       "ourWidthMM": 527.04,
       "ourHeightMM": 296.46,
       "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/Kamvas Pro 24 (Gen 3).json",
+      "otdName": "Huion Kamvas Pro 24 (Gen 3)",
+      "otdVendor": "Huion",
+      "otdWidthMM": 527.04,
+      "otdHeightMM": 296.45,
+      "entityId": "huion.tablet.gt2402",
+      "entityIds": [
+        "huion.tablet.gt2402"
+      ],
+      "modelId": "GT2402",
+      "modelName": "Kamvas Pro 24 GEN3",
+      "ourWidthMM": 525.888,
+      "ourHeightMM": 295.812,
+      "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1884,11 +2797,87 @@
       "otdWidthMM": 526.895,
       "otdHeightMM": 296.18,
       "entityId": "huion.tablet.gt240",
+      "entityIds": [
+        "huion.tablet.gt240"
+      ],
       "modelId": "GT240",
       "modelName": "Kamvas Pro 24",
       "ourWidthMM": 527,
       "ourHeightMM": 296,
       "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/Kamvas Pro 27.json",
+      "otdName": "Huion Kamvas Pro 27",
+      "otdVendor": "Huion",
+      "otdWidthMM": 596.735,
+      "otdHeightMM": 335.66,
+      "entityId": "huion.tablet.gt2701",
+      "entityIds": [
+        "huion.tablet.gt2701"
+      ],
+      "modelId": "GT2701",
+      "modelName": "Kamvas Pro 27",
+      "ourWidthMM": 597,
+      "ourHeightMM": 336,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/KD200.json",
+      "otdName": "Huion KD200",
+      "otdVendor": "Huion",
+      "otdWidthMM": 228.6,
+      "otdHeightMM": 142.875,
+      "entityId": "huion.tablet.kd200",
+      "entityIds": [
+        "huion.tablet.kd200"
+      ],
+      "modelId": "KD200",
+      "modelName": "Inspiroy Keydial",
+      "ourWidthMM": 226,
+      "ourHeightMM": 142.88,
+      "basis": "id",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/L310.json",
+      "otdName": "Huion L310",
+      "otdVendor": "Huion",
+      "otdWidthMM": 160,
+      "otdHeightMM": 100,
+      "entityId": "huion.tablet.l310",
+      "entityIds": [
+        "huion.tablet.l310"
+      ],
+      "modelId": "L310",
+      "modelName": "Inspiroy Frego S L310",
+      "ourWidthMM": 160,
+      "ourHeightMM": 100,
+      "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/L610.json",
+      "otdName": "Huion L610",
+      "otdVendor": "Huion",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": "huion.tablet.l610",
+      "entityIds": [
+        "huion.tablet.l610"
+      ],
+      "modelId": "L610",
+      "modelName": "Inspiroy Frego M",
+      "ourWidthMM": 254,
+      "ourHeightMM": 158.8,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1898,12 +2887,16 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "huion.tablet.new1060plus",
+      "entityIds": [
+        "huion.tablet.new1060plus"
+      ],
       "modelId": "NEW1060PLUS",
       "modelName": "NEW 1060 PLUS",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
-      "audit": "unclear"
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/New 1060 Plus.json",
@@ -1912,12 +2905,32 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "huion.tablet.new1060plus",
+      "entityIds": [
+        "huion.tablet.new1060plus"
+      ],
       "modelId": "NEW1060PLUS",
       "modelName": "NEW 1060 PLUS",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
-      "audit": "unclear"
+      "cardinality": "many:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/Note X10.json",
+      "otdName": "Huion Note X10",
+      "otdVendor": "Huion",
+      "otdWidthMM": 187,
+      "otdHeightMM": 141,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
     },
     {
       "otdFile": "Huion/Q11K V2.json",
@@ -1926,11 +2939,15 @@
       "otdWidthMM": 279.4,
       "otdHeightMM": 174.625,
       "entityId": "huion.tablet.q11kv2",
+      "entityIds": [
+        "huion.tablet.q11kv2"
+      ],
       "modelId": "Q11KV2",
       "modelName": "Inspiroy Q11K V2",
       "ourWidthMM": 279,
       "ourHeightMM": 175,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1940,11 +2957,15 @@
       "otdWidthMM": 279.4,
       "otdHeightMM": 174.625,
       "entityId": "huion.tablet.q11k",
+      "entityIds": [
+        "huion.tablet.q11k"
+      ],
       "modelId": "Q11K",
       "modelName": "Inspiroy Q11K",
       "ourWidthMM": 279,
       "ourHeightMM": 175,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1954,11 +2975,15 @@
       "otdWidthMM": 266.7,
       "otdHeightMM": 165.1,
       "entityId": "huion.tablet.q620m",
+      "entityIds": [
+        "huion.tablet.q620m"
+      ],
       "modelId": "Q620M",
       "modelName": "Inspiroy Dial",
       "ourWidthMM": 267,
       "ourHeightMM": 167,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1968,11 +2993,15 @@
       "otdWidthMM": 266.7,
       "otdHeightMM": 166.7,
       "entityId": "huion.tablet.q630m",
+      "entityIds": [
+        "huion.tablet.q630m"
+      ],
       "modelId": "Q630M",
       "modelName": "Inspiroy Dial 2",
       "ourWidthMM": 267,
       "ourHeightMM": 167,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1982,11 +3011,33 @@
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
       "entityId": "huion.tablet.rds160",
+      "entityIds": [
+        "huion.tablet.rds160"
+      ],
       "modelId": "RDS160",
       "modelName": "Kamvas RDS-160",
       "ourWidthMM": 344,
       "ourHeightMM": 194,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "Huion/RDS-220.json",
+      "otdName": "Huion RDS-220",
+      "otdVendor": "Huion",
+      "otdWidthMM": 476.76,
+      "otdHeightMM": 268.225,
+      "entityId": "huion.tablet.rds220",
+      "entityIds": [
+        "huion.tablet.rds220"
+      ],
+      "modelId": "RDS220",
+      "modelName": "Kamvas RDS-220",
+      "ourWidthMM": 475,
+      "ourHeightMM": 323,
+      "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -1996,12 +3047,16 @@
       "otdWidthMM": 121.92,
       "otdHeightMM": 76.19,
       "entityId": "huion.tablet.rte100",
+      "entityIds": [
+        "huion.tablet.rte100"
+      ],
       "modelId": "RTE-100",
       "modelName": "Inspiroy RTE-100",
       "ourWidthMM": 121.9,
       "ourHeightMM": 76.2,
       "basis": "id+area",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/RTM 500.json",
@@ -2010,11 +3065,15 @@
       "otdWidthMM": 220.995,
       "otdHeightMM": 137.995,
       "entityId": "huion.tablet.rtm500",
+      "entityIds": [
+        "huion.tablet.rtm500"
+      ],
       "modelId": "RTM500",
       "modelName": "Inspiroy RTM-500",
       "ourWidthMM": 221,
       "ourHeightMM": 138,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2024,11 +3083,15 @@
       "otdWidthMM": 279.4,
       "otdHeightMM": 174.6,
       "entityId": "huion.tablet.rtp700",
+      "entityIds": [
+        "huion.tablet.rtp700"
+      ],
       "modelId": "RTP700",
       "modelName": "Inspiroy RTP-700",
       "ourWidthMM": 279,
       "ourHeightMM": 175,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2038,12 +3101,16 @@
       "otdWidthMM": 350.52,
       "otdHeightMM": 219.0623,
       "entityId": "huion.tablet.wh1409v2",
+      "entityIds": [
+        "huion.tablet.wh1409v2"
+      ],
       "modelId": "WH1409V2",
       "modelName": "Inspiroy WH1409 V2",
       "ourWidthMM": 350,
       "ourHeightMM": 218,
       "basis": "id+area",
-      "audit": "unclear"
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/WH1409 V2.json",
@@ -2052,12 +3119,16 @@
       "otdWidthMM": 350,
       "otdHeightMM": 218,
       "entityId": "huion.tablet.wh1409v2",
+      "entityIds": [
+        "huion.tablet.wh1409v2"
+      ],
       "modelId": "WH1409V2",
       "modelName": "Inspiroy WH1409 V2",
       "ourWidthMM": 350,
       "ourHeightMM": 218,
       "basis": "id+area",
-      "audit": "unclear"
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Huion/WH1409.json",
@@ -2065,13 +3136,17 @@
       "otdVendor": "Huion",
       "otdWidthMM": 350,
       "otdHeightMM": 218,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "huion.tablet.wh14098192",
+      "entityIds": [
+        "huion.tablet.wh14098192"
+      ],
+      "modelId": "WH1409(8192)",
+      "modelName": "Inspiroy WH1409(8192)",
+      "ourWidthMM": 350,
+      "ourHeightMM": 218,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 10 (2nd Gen).json",
@@ -2079,13 +3154,17 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 224.51,
       "otdHeightMM": 126.695,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "xppen.tablet.cd100fh",
+      "entityIds": [
+        "xppen.tablet.cd100fh"
+      ],
+      "modelId": "CD100FH",
+      "modelName": "Artist 10 GEN2",
+      "ourWidthMM": 224.49,
+      "ourHeightMM": 126.7,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 10S.json",
@@ -2094,11 +3173,13 @@
       "otdWidthMM": 216.96,
       "otdHeightMM": 135.6,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2107,13 +3188,17 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 263.19,
       "otdHeightMM": 148.08,
-      "entityId": "xppen.tablet.artist12",
-      "modelId": "ARTIST12",
-      "modelName": "Artist 12",
-      "ourWidthMM": 256.32,
-      "ourHeightMM": 144.18,
-      "basis": "id",
-      "audit": "unclear"
+      "entityId": "xppen.tablet.cd120fh",
+      "entityIds": [
+        "xppen.tablet.cd120fh"
+      ],
+      "modelId": "CD120FH",
+      "modelName": "Artist 12 GEN2",
+      "ourWidthMM": 263.23,
+      "ourHeightMM": 148.07,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 12 Pro.json",
@@ -2122,11 +3207,15 @@
       "otdWidthMM": 256.34,
       "otdHeightMM": 144.15,
       "entityId": "xppen.tablet.artist12pro",
+      "entityIds": [
+        "xppen.tablet.artist12pro"
+      ],
       "modelId": "ARTIST12PRO",
       "modelName": "Artist 12 Pro",
       "ourWidthMM": 256,
       "ourHeightMM": 144,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2136,26 +3225,52 @@
       "otdWidthMM": 256.32,
       "otdHeightMM": 144.18,
       "entityId": "xppen.tablet.artist12",
+      "entityIds": [
+        "xppen.tablet.artist12"
+      ],
       "modelId": "ARTIST12",
       "modelName": "Artist 12",
       "ourWidthMM": 256.32,
       "ourHeightMM": 144.18,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 13 (2nd Gen).json",
       "otdName": "XP-Pen Artist 13 (2nd Gen)",
       "otdVendor": "XP-Pen",
-      "otdWidthMM": 293.76,
-      "otdHeightMM": 165.24,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "otdWidthMM": 293.8,
+      "otdHeightMM": 165.2,
+      "entityId": "xppen.tablet.cd130fh",
+      "entityIds": [
+        "xppen.tablet.cd130fh"
+      ],
+      "modelId": "CD130FH",
+      "modelName": "Artist 13 GEN2",
+      "ourWidthMM": 293.76,
+      "ourHeightMM": 165.24,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist 13.3 Pro V2.json",
+      "otdName": "XP-Pen Artist 13.3 Pro V2",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 293.8,
+      "otdHeightMM": 165.225,
+      "entityId": "xppen.tablet.md130fh",
+      "entityIds": [
+        "xppen.tablet.md130fh"
+      ],
+      "modelId": "MD130FH",
+      "modelName": "Artist 13.3 Pro V2",
+      "ourWidthMM": 294.76,
+      "ourHeightMM": 166.24,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 13.3 Pro.json",
@@ -2164,11 +3279,15 @@
       "otdWidthMM": 293.62,
       "otdHeightMM": 165.1,
       "entityId": "xppen.tablet.artist133pro",
+      "entityIds": [
+        "xppen.tablet.artist133pro"
+      ],
       "modelId": "ARTIST13.3PRO",
       "modelName": "Artist 13.3 Pro",
       "ourWidthMM": 293.76,
       "ourHeightMM": 165.24,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2178,12 +3297,32 @@
       "otdWidthMM": 293.76,
       "otdHeightMM": 165.24,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
+    },
+    {
+      "otdFile": "XP-Pen/Artist 15.6 Pro V2.json",
+      "otdName": "XP-Pen Artist 15.6 Pro V2",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 340.995,
+      "otdHeightMM": 191.995,
+      "entityId": "xppen.tablet.md160fh",
+      "entityIds": [
+        "xppen.tablet.md160fh"
+      ],
+      "modelId": "MD160FH",
+      "modelName": "Artist 15.6 Pro V2",
+      "ourWidthMM": 340.99,
+      "ourHeightMM": 191.81,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 15.6 Pro.json",
@@ -2192,11 +3331,15 @@
       "otdWidthMM": 344.16,
       "otdHeightMM": 193.59,
       "entityId": "xppen.tablet.artist156pro",
+      "entityIds": [
+        "xppen.tablet.artist156pro"
+      ],
       "modelId": "ARTIST15.6PRO",
       "modelName": "Artist 15.6 Pro",
       "ourWidthMM": 344.16,
       "ourHeightMM": 193.59,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2206,11 +3349,15 @@
       "otdWidthMM": 344.19,
       "otdHeightMM": 194.61,
       "entityId": "xppen.tablet.artist156",
+      "entityIds": [
+        "xppen.tablet.artist156"
+      ],
       "modelId": "ARTIST15.6",
       "modelName": "Artist 15.6",
       "ourWidthMM": 344,
       "ourHeightMM": 194,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2219,13 +3366,35 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 340.99,
       "otdHeightMM": 191.81,
-      "entityId": "xppen.tablet.artist16",
-      "modelId": "ARTIST16",
-      "modelName": "Artist 16",
-      "ourWidthMM": 344,
-      "ourHeightMM": 194,
-      "basis": "id",
-      "audit": "unclear"
+      "entityId": "xppen.tablet.cd160fh",
+      "entityIds": [
+        "xppen.tablet.cd160fh"
+      ],
+      "modelId": "CD160FH",
+      "modelName": "Artist 16 GEN2",
+      "ourWidthMM": 340.99,
+      "ourHeightMM": 191.81,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist 16 (3rd Gen).json",
+      "otdName": "XP-Pen Artist 16 (3rd Gen)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 340.995,
+      "otdHeightMM": 191.795,
+      "entityId": "xppen.tablet.cd161fh",
+      "entityIds": [
+        "xppen.tablet.cd161fh"
+      ],
+      "modelId": "CD161FH",
+      "modelName": "Artist 16 3rd",
+      "ourWidthMM": 342,
+      "ourHeightMM": 193,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 16 Pro.json",
@@ -2233,13 +3402,17 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 341.07,
       "otdHeightMM": 191.795,
-      "entityId": "xppen.tablet.artist16pro",
-      "modelId": "ARTIST16PRO",
-      "modelName": "Artist 16 Pro",
-      "ourWidthMM": 344,
-      "ourHeightMM": 194,
-      "basis": "id",
-      "audit": "unclear"
+      "entityId": "xppen.tablet.id160fe",
+      "entityIds": [
+        "xppen.tablet.id160fe"
+      ],
+      "modelId": "ID160FE",
+      "modelName": "Artist Pro 16",
+      "ourWidthMM": 341,
+      "ourHeightMM": 192,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 16.json",
@@ -2248,11 +3421,15 @@
       "otdWidthMM": 344.16,
       "otdHeightMM": 193.59,
       "entityId": "xppen.tablet.artist16",
+      "entityIds": [
+        "xppen.tablet.artist16"
+      ],
       "modelId": "ARTIST16",
       "modelName": "Artist 16",
       "ourWidthMM": 344,
       "ourHeightMM": 194,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2261,27 +3438,51 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 476.64,
       "otdHeightMM": 267.78,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "xppen.tablet.cd220f",
+      "entityIds": [
+        "xppen.tablet.cd220f"
+      ],
+      "modelId": "CD220F",
+      "modelName": "Artist 22 GEN2",
+      "ourWidthMM": 476,
+      "ourHeightMM": 268,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 22HD.json",
       "otdName": "XP-Pen Artist 22HD",
       "otdVendor": "XP-Pen",
-      "otdWidthMM": 476.64,
-      "otdHeightMM": 268.11,
+      "otdWidthMM": 477.0125,
+      "otdHeightMM": 268.225,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
+    },
+    {
+      "otdFile": "XP-Pen/Artist 22R Pro.json",
+      "otdName": "XP-Pen Artist 22R Pro",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 476.64,
+      "otdHeightMM": 267.78,
+      "entityId": "xppen.tablet.artist22rpro",
+      "entityIds": [
+        "xppen.tablet.artist22rpro"
+      ],
+      "modelId": "ARTIST22RPRO",
+      "modelName": "Artist 22R Pro",
+      "ourWidthMM": 476.064,
+      "ourHeightMM": 267.786,
+      "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist 24 Pro.json",
@@ -2290,26 +3491,70 @@
       "otdWidthMM": 526.85,
       "otdHeightMM": 296.35,
       "entityId": "xppen.tablet.artist24pro",
+      "entityIds": [
+        "xppen.tablet.artist24pro"
+      ],
       "modelId": "ARTIST24PRO",
       "modelName": "Artist 24 Pro",
       "ourWidthMM": 527,
       "ourHeightMM": 296,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist 24.json",
+      "otdName": "XP-Pen Artist 24",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 526.85,
+      "otdHeightMM": 296.35,
+      "entityId": "xppen.tablet.cd240q",
+      "entityIds": [
+        "xppen.tablet.cd240q"
+      ],
+      "modelId": "CD240Q",
+      "modelName": "Artist 24",
+      "ourWidthMM": 527,
+      "ourHeightMM": 296,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist Pro 14 (Gen2).json",
+      "otdName": "XP-Pen Artist Pro 14 (Gen2)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 301.6,
+      "otdHeightMM": 188.49,
+      "entityId": "xppen.tablet.md140fh",
+      "entityIds": [
+        "xppen.tablet.md140fh"
+      ],
+      "modelId": "MD140FH",
+      "modelName": "Artist Pro 14 GEN2",
+      "ourWidthMM": 298.94,
+      "ourHeightMM": 186.84,
+      "basis": "name",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist Pro 16 (Gen2).json",
       "otdName": "XP-Pen Artist Pro 16 (Gen2)",
       "otdVendor": "XP-Pen",
-      "otdWidthMM": 344.68,
-      "otdHeightMM": 215.42,
+      "otdWidthMM": 344.6,
+      "otdHeightMM": 215.39,
       "entityId": "xppen.tablet.md160qh",
+      "entityIds": [
+        "xppen.tablet.md160qh"
+      ],
       "modelId": "MD160QH",
       "modelName": "Artist Pro 16 GEN2",
       "ourWidthMM": 344.68,
       "ourHeightMM": 215.42,
       "basis": "name+area",
-      "audit": "unclear"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Artist Pro 16TP.json",
@@ -2318,53 +3563,160 @@
       "otdWidthMM": 345.615,
       "otdHeightMM": 194.385,
       "entityId": "xppen.tablet.md160u",
+      "entityIds": [
+        "xppen.tablet.md160u"
+      ],
       "modelId": "MD160U",
       "modelName": "Artist Pro 16TP",
       "ourWidthMM": 346,
       "ourHeightMM": 194,
       "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist Pro 19 (Gen2).json",
+      "otdName": "XP-Pen Artist Pro 19 (Gen2)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 408.965,
+      "otdHeightMM": 230.045,
+      "entityId": "xppen.tablet.md180uh",
+      "entityIds": [
+        "xppen.tablet.md180uh"
+      ],
+      "modelId": "MD180UH",
+      "modelName": "Artist Pro 19 GEN2",
+      "ourWidthMM": 409,
+      "ourHeightMM": 230,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist Pro 22 (Gen2).json",
+      "otdName": "XP-Pen Artist Pro 22 (Gen2)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 476.065,
+      "otdHeightMM": 267.785,
+      "entityId": "xppen.tablet.md220qh",
+      "entityIds": [
+        "xppen.tablet.md220qh"
+      ],
+      "modelId": "MD220QH",
+      "modelName": "Artist Pro 22 GEN2",
+      "ourWidthMM": 475.39,
+      "ourHeightMM": 267.41,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist Pro 24 (Gen2).json",
+      "otdName": "XP-Pen Artist Pro 24 (Gen2)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 526.08,
+      "otdHeightMM": 295.91,
+      "entityId": "xppen.tablet.md240uh",
+      "entityIds": [
+        "xppen.tablet.md240uh",
+        "xppen.tablet.md240qh"
+      ],
+      "modelId": "MD240UH",
+      "modelName": "Artist Pro 24 GEN2 4K",
+      "ourWidthMM": 526,
+      "ourHeightMM": 296,
+      "basis": "manual",
+      "cardinality": "1:many",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist Ultra 14.json",
+      "otdName": "XP-Pen Artist Ultra 14",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 301.82,
+      "otdHeightMM": 188.64,
+      "entityId": "xppen.tablet.md140qh",
+      "entityIds": [
+        "xppen.tablet.md140qh"
+      ],
+      "modelId": "MD140QH",
+      "modelName": "Artist Ultra 14",
+      "ourWidthMM": 301.8,
+      "ourHeightMM": 188.6,
+      "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Artist Ultra 16.json",
+      "otdName": "XP-Pen Artist Ultra 16",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 345.005,
+      "otdHeightMM": 193.975,
+      "entityId": "xppen.tablet.md160uh",
+      "entityIds": [
+        "xppen.tablet.md160uh"
+      ],
+      "modelId": "MD160UH",
+      "modelName": "Artist Ultra 16",
+      "ourWidthMM": 344.2,
+      "ourHeightMM": 193.6,
+      "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/CT1060.json",
-      "otdName": "XP-Pen CT1060",
+      "otdName": "XP-Pen Deco Fun L (CT1060)",
       "otdVendor": "XP-Pen",
       "otdWidthMM": 254.505,
       "otdHeightMM": 159.305,
       "entityId": "xppen.tablet.ct1060",
+      "entityIds": [
+        "xppen.tablet.ct1060"
+      ],
       "modelId": "CT1060",
       "modelName": "Deco Fun L",
       "ourWidthMM": 254,
       "ourHeightMM": 159.26,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/CT430.json",
-      "otdName": "XP-Pen CT430",
+      "otdName": "XP-Pen Deco Fun XS (CT430)",
       "otdVendor": "XP-Pen",
       "otdWidthMM": 121.92,
       "otdHeightMM": 76.2,
       "entityId": "xppen.tablet.ct430",
+      "entityIds": [
+        "xppen.tablet.ct430"
+      ],
       "modelId": "CT430",
       "modelName": "Deco Fun XS",
       "ourWidthMM": 121.92,
       "ourHeightMM": 76.2,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/CT640.json",
-      "otdName": "XP-Pen CT640",
+      "otdName": "XP-Pen Deco Fun S (CT640)",
       "otdVendor": "XP-Pen",
       "otdWidthMM": 160,
       "otdHeightMM": 101.6,
       "entityId": "xppen.tablet.ct640",
+      "entityIds": [
+        "xppen.tablet.ct640"
+      ],
       "modelId": "CT640",
       "modelName": "Deco Fun S",
       "ourWidthMM": 160.02,
       "ourHeightMM": 101.6,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2374,11 +3726,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "xppen.tablet.deco01v2",
+      "entityIds": [
+        "xppen.tablet.deco01v2"
+      ],
       "modelId": "DECO01V2",
       "modelName": "Deco 01 V2",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "many:1",
       "audit": "approved"
     },
     {
@@ -2388,11 +3744,51 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "xppen.tablet.deco01v2",
+      "entityIds": [
+        "xppen.tablet.deco01v2"
+      ],
       "modelId": "DECO01V2",
       "modelName": "Deco 01 V2",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "many:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco 01 V3 (Variant 2).json",
+      "otdName": "XP-Pen Deco 01 V3 (Variant 2)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 255.98,
+      "otdHeightMM": 159.13,
+      "entityId": "xppen.tablet.deco01v3",
+      "entityIds": [
+        "xppen.tablet.deco01v3"
+      ],
+      "modelId": "DECO01V3",
+      "modelName": "Deco 01 V3",
+      "ourWidthMM": 254,
+      "ourHeightMM": 159,
+      "basis": "id+area",
+      "cardinality": "many:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco 01 V3.json",
+      "otdName": "XP-Pen Deco 01 V3",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": "xppen.tablet.deco01v3",
+      "entityIds": [
+        "xppen.tablet.deco01v3"
+      ],
+      "modelId": "DECO01V3",
+      "modelName": "Deco 01 V3",
+      "ourWidthMM": 254,
+      "ourHeightMM": 159,
+      "basis": "id+area",
+      "cardinality": "many:1",
       "audit": "approved"
     },
     {
@@ -2402,11 +3798,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "xppen.tablet.deco01",
+      "entityIds": [
+        "xppen.tablet.deco01"
+      ],
       "modelId": "DECO01",
       "modelName": "Deco 01",
       "ourWidthMM": 254,
       "ourHeightMM": 159,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2416,11 +3816,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 142.875,
       "entityId": "xppen.tablet.deco02",
+      "entityIds": [
+        "xppen.tablet.deco02"
+      ],
       "modelId": "DECO02",
       "modelName": "Deco 02",
       "ourWidthMM": 254,
       "ourHeightMM": 143,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2430,11 +3834,33 @@
       "otdWidthMM": 254,
       "otdHeightMM": 142.875,
       "entityId": "xppen.tablet.deco03",
+      "entityIds": [
+        "xppen.tablet.deco03"
+      ],
       "modelId": "DECO03",
       "modelName": "Deco 03",
       "ourWidthMM": 254,
       "ourHeightMM": 143,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco 640 (IT640).json",
+      "otdName": "XP-Pen Deco 640 (IT640)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 159.99,
+      "otdHeightMM": 89.99,
+      "entityId": "xppen.tablet.it640",
+      "entityIds": [
+        "xppen.tablet.it640"
+      ],
+      "modelId": "IT640",
+      "modelName": "Deco 640",
+      "ourWidthMM": 160,
+      "ourHeightMM": 90,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2444,11 +3870,51 @@
       "otdWidthMM": 254,
       "otdHeightMM": 152.4,
       "entityId": "xppen.tablet.it1060",
+      "entityIds": [
+        "xppen.tablet.it1060"
+      ],
       "modelId": "IT1060",
       "modelName": "Deco L",
       "ourWidthMM": 254,
       "ourHeightMM": 152,
       "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco LW (Variant 2).json",
+      "otdName": "XP-Pen Deco LW (Variant 2)",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": "xppen.tablet.it1060b",
+      "entityIds": [
+        "xppen.tablet.it1060b"
+      ],
+      "modelId": "IT1060B",
+      "modelName": "Deco LW",
+      "ourWidthMM": 254,
+      "ourHeightMM": 152,
+      "basis": "name+area",
+      "cardinality": "many:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco LW.json",
+      "otdName": "XP-Pen Deco LW",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": "xppen.tablet.it1060b",
+      "entityIds": [
+        "xppen.tablet.it1060b"
+      ],
+      "modelId": "IT1060B",
+      "modelName": "Deco LW",
+      "ourWidthMM": 254,
+      "ourHeightMM": 152,
+      "basis": "name+area",
+      "cardinality": "many:1",
       "audit": "approved"
     },
     {
@@ -2458,11 +3924,15 @@
       "otdWidthMM": 203.2,
       "otdHeightMM": 127,
       "entityId": "xppen.tablet.it850",
+      "entityIds": [
+        "xppen.tablet.it850"
+      ],
       "modelId": "IT850",
       "modelName": "Deco M",
       "ourWidthMM": 203,
       "ourHeightMM": 127,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2472,11 +3942,33 @@
       "otdWidthMM": 101.6,
       "otdHeightMM": 76.2,
       "entityId": "xppen.tablet.decomini4",
+      "entityIds": [
+        "xppen.tablet.decomini4"
+      ],
       "modelId": "DECOMINI4",
       "modelName": "Deco Mini 4",
       "ourWidthMM": 101.6,
       "ourHeightMM": 76.2,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco mini7 V2.json",
+      "otdName": "XP-Pen Deco mini7 V2",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 177.975,
+      "otdHeightMM": 111.095,
+      "entityId": "xppen.tablet.decomini7v2",
+      "entityIds": [
+        "xppen.tablet.decomini7v2"
+      ],
+      "modelId": "DECOMINI7V2",
+      "modelName": "Deco Mini7 V2",
+      "ourWidthMM": 177.8,
+      "ourHeightMM": 111.1,
+      "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2486,11 +3978,51 @@
       "otdWidthMM": 177.8,
       "otdHeightMM": 111.095,
       "entityId": "xppen.tablet.decomini7",
+      "entityIds": [
+        "xppen.tablet.decomini7"
+      ],
       "modelId": "DECOMINI7",
       "modelName": "Deco Mini 7",
       "ourWidthMM": 177.8,
       "ourHeightMM": 111.1,
       "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco mini7W V2.json",
+      "otdName": "XP-Pen Deco mini7W V2",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 177.975,
+      "otdHeightMM": 111.095,
+      "entityId": "xppen.tablet.decomini7wv2",
+      "entityIds": [
+        "xppen.tablet.decomini7wv2"
+      ],
+      "modelId": "DECOMINI7WV2",
+      "modelName": "Deco mini7W V2",
+      "ourWidthMM": 177.8,
+      "ourHeightMM": 111,
+      "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco MW.json",
+      "otdName": "XP-Pen Deco MW",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 203.2,
+      "otdHeightMM": 127,
+      "entityId": "xppen.tablet.it850b",
+      "entityIds": [
+        "xppen.tablet.it850b"
+      ],
+      "modelId": "IT850B",
+      "modelName": "Deco MW",
+      "ourWidthMM": 203,
+      "ourHeightMM": 127,
+      "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2500,11 +4032,15 @@
       "otdWidthMM": 278.99,
       "otdHeightMM": 173.99,
       "entityId": "xppen.tablet.mt1172b",
+      "entityIds": [
+        "xppen.tablet.mt1172b"
+      ],
       "modelId": "MT1172B",
       "modelName": "Deco Pro LW GEN2",
       "ourWidthMM": 279,
       "ourHeightMM": 178,
       "basis": "name",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2513,13 +4049,53 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 278.99,
       "otdHeightMM": 156.995,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "xppen.tablet.decoprom",
+      "entityIds": [
+        "xppen.tablet.decoprom"
+      ],
+      "modelId": "DECOPROM",
+      "modelName": "Deco Pro M",
+      "ourWidthMM": 279,
+      "ourHeightMM": 152,
+      "basis": "name",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco Pro MW Gen2.json",
+      "otdName": "XP-Pen Deco Pro MW Gen2",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 229.005,
+      "otdHeightMM": 143,
+      "entityId": "xppen.tablet.mt0962b",
+      "entityIds": [
+        "xppen.tablet.mt0962b"
+      ],
+      "modelId": "MT0962B",
+      "modelName": "Deco Pro MW GEN2",
+      "ourWidthMM": 229,
+      "ourHeightMM": 152,
+      "basis": "name",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Deco Pro MW.json",
+      "otdName": "XP-Pen Deco Pro MW",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 278.99,
+      "otdHeightMM": 156.995,
+      "entityId": "xppen.tablet.decopromw",
+      "entityIds": [
+        "xppen.tablet.decopromw"
+      ],
+      "modelId": "DECOPROMW",
+      "modelName": "Deco Pro MW",
+      "ourWidthMM": 279,
+      "ourHeightMM": 152,
+      "basis": "id",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Deco Pro Small.json",
@@ -2527,13 +4103,17 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 230.12,
       "otdHeightMM": 129.54,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "xppen.tablet.decopros",
+      "entityIds": [
+        "xppen.tablet.decopros"
+      ],
+      "modelId": "DECOPROS",
+      "modelName": "Deco Pro S",
+      "ourWidthMM": 229,
+      "ourHeightMM": 126,
+      "basis": "name",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Deco Pro SW.json",
@@ -2542,11 +4122,15 @@
       "otdWidthMM": 230.12,
       "otdHeightMM": 129.54,
       "entityId": "xppen.tablet.decoprosw",
+      "entityIds": [
+        "xppen.tablet.decoprosw"
+      ],
       "modelId": "DECOPROSW",
       "modelName": "Deco Pro SW",
       "ourWidthMM": 229,
       "ourHeightMM": 126,
       "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2556,11 +4140,15 @@
       "otdWidthMM": 381,
       "otdHeightMM": 229.005,
       "entityId": "xppen.tablet.mt1592b",
+      "entityIds": [
+        "xppen.tablet.mt1592b"
+      ],
       "modelId": "MT1592B",
       "modelName": "Deco Pro XLW GEN2",
       "ourWidthMM": 381,
       "ourHeightMM": 229,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2570,12 +4158,32 @@
       "otdWidthMM": 343.915,
       "otdHeightMM": 193.545,
       "entityId": "xppen.tablet.id160f",
+      "entityIds": [
+        "xppen.tablet.id160f"
+      ],
       "modelId": "ID160F",
       "modelName": "Innovator 16",
       "ourWidthMM": 344,
       "ourHeightMM": 194,
       "basis": "name+area",
+      "cardinality": "1:1",
       "audit": "approved"
+    },
+    {
+      "otdFile": "XP-Pen/Star 02.json",
+      "otdName": "XP-Pen Star 02",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 203.2,
+      "otdHeightMM": 127,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
     },
     {
       "otdFile": "XP-Pen/Star 03 Pro.json",
@@ -2584,12 +4192,32 @@
       "otdWidthMM": 254,
       "otdHeightMM": 152.4,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
+    },
+    {
+      "otdFile": "XP-Pen/Star 03 V2.json",
+      "otdName": "XP-Pen Star 03 V2",
+      "otdVendor": "XP-Pen",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": "xppen.tablet.star03v2",
+      "entityIds": [
+        "xppen.tablet.star03v2"
+      ],
+      "modelId": "STAR03V2",
+      "modelName": "Star 03 V2",
+      "ourWidthMM": 254,
+      "ourHeightMM": 152,
+      "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star 03.json",
@@ -2598,11 +4226,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 152.4,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2611,13 +4241,17 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 203.2,
       "otdHeightMM": 127,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "xppen.tablet.star05",
+      "entityIds": [
+        "xppen.tablet.star05"
+      ],
+      "modelId": "STAR05",
+      "modelName": "Star 05 Wireless",
+      "ourWidthMM": 203,
+      "ourHeightMM": 127,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star 06.json",
@@ -2626,12 +4260,16 @@
       "otdWidthMM": 254,
       "otdHeightMM": 152.4,
       "entityId": "xppen.tablet.star06",
+      "entityIds": [
+        "xppen.tablet.star06"
+      ],
       "modelId": "STAR06",
       "modelName": "Star 06 Wireless",
       "ourWidthMM": 254,
       "ourHeightMM": 152,
       "basis": "id+area",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star 06C.json",
@@ -2640,12 +4278,16 @@
       "otdWidthMM": 254,
       "otdHeightMM": 152.4,
       "entityId": "xppen.tablet.star06c",
+      "entityIds": [
+        "xppen.tablet.star06c"
+      ],
       "modelId": "STAR06C",
       "modelName": "Star 06C Wired",
       "ourWidthMM": 254,
       "ourHeightMM": 152,
       "basis": "id+area",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star G430.json",
@@ -2654,11 +4296,13 @@
       "otdWidthMM": 101.6,
       "otdHeightMM": 76.2,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2667,13 +4311,17 @@
       "otdVendor": "XP-Pen",
       "otdWidthMM": 101.6,
       "otdHeightMM": 76.2,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "xppen.tablet.g430s",
+      "entityIds": [
+        "xppen.tablet.g430s"
+      ],
+      "modelId": "G430S",
+      "modelName": "Star G430S",
+      "ourWidthMM": 101.6,
+      "ourHeightMM": 76.2,
+      "basis": "manual",
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star G430S.json",
@@ -2682,12 +4330,16 @@
       "otdWidthMM": 101.6,
       "otdHeightMM": 76.2,
       "entityId": "xppen.tablet.g430s",
+      "entityIds": [
+        "xppen.tablet.g430s"
+      ],
       "modelId": "G430S",
       "modelName": "Star G430S",
       "ourWidthMM": 101.6,
       "ourHeightMM": 76.2,
       "basis": "name+area",
-      "audit": "unreviewed"
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star G540 Pro.json",
@@ -2696,11 +4348,13 @@
       "otdWidthMM": 136.8,
       "otdHeightMM": 73.025,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2710,26 +4364,32 @@
       "otdWidthMM": 228.6,
       "otdHeightMM": 146.05,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
       "otdFile": "XP-Pen/Star G640 (Variant 2).json",
       "otdName": "XP-Pen Star G640 (Variant 2)",
       "otdVendor": "XP-Pen",
-      "otdWidthMM": 160,
-      "otdHeightMM": 100,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "otdWidthMM": 159.99,
+      "otdHeightMM": 99.99,
+      "entityId": "xppen.tablet.g640",
+      "entityIds": [
+        "xppen.tablet.g640"
+      ],
+      "modelId": "G640",
+      "modelName": "Star G640",
+      "ourWidthMM": 152.4,
+      "ourHeightMM": 101.6,
+      "basis": "name",
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star G640.json",
@@ -2738,25 +4398,31 @@
       "otdWidthMM": 160,
       "otdHeightMM": 100,
       "entityId": "xppen.tablet.g640",
+      "entityIds": [
+        "xppen.tablet.g640"
+      ],
       "modelId": "G640",
       "modelName": "Star G640",
       "ourWidthMM": 152.4,
       "ourHeightMM": 101.6,
       "basis": "name",
+      "cardinality": "many:1",
       "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star G640S.json",
       "otdName": "XP-Pen Star G640S",
       "otdVendor": "XP-Pen",
-      "otdWidthMM": 165,
-      "otdHeightMM": 103,
+      "otdWidthMM": 164.995,
+      "otdHeightMM": 102.995,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2766,12 +4432,16 @@
       "otdWidthMM": 223.52,
       "otdHeightMM": 139.7,
       "entityId": "xppen.tablet.g960",
+      "entityIds": [
+        "xppen.tablet.g960"
+      ],
       "modelId": "G960",
       "modelName": "Star G960",
       "ourWidthMM": 212,
       "ourHeightMM": 135,
       "basis": "name",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star G960S Plus.json",
@@ -2780,40 +4450,70 @@
       "otdWidthMM": 228.6,
       "otdHeightMM": 152.4,
       "entityId": "xppen.tablet.g960splus",
+      "entityIds": [
+        "xppen.tablet.g960splus"
+      ],
       "modelId": "G960SPLUS",
       "modelName": "Star G960S Plus",
       "ourWidthMM": 228.8,
       "ourHeightMM": 152.6,
       "basis": "name+area",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "XP-Pen/Star G960S.json",
       "otdName": "XP-Pen Star G960S",
       "otdVendor": "XP-Pen",
-      "otdWidthMM": 228.8,
-      "otdHeightMM": 152.6,
+      "otdWidthMM": 228.6,
+      "otdHeightMM": 152.4,
       "entityId": "xppen.tablet.g960s",
+      "entityIds": [
+        "xppen.tablet.g960s"
+      ],
       "modelId": "G960S",
       "modelName": "Star G960S",
       "ourWidthMM": 228.8,
       "ourHeightMM": 152.6,
       "basis": "name+area",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "UGEE/M708 V2.json",
       "otdName": "UGEE M708 V2",
       "otdVendor": "UGEE",
-      "otdWidthMM": 253.96,
-      "otdHeightMM": 152.305,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": "ugee.tablet.m708",
+      "entityIds": [
+        "ugee.tablet.m708"
+      ],
+      "modelId": "M708",
+      "modelName": "M708 Pen Tablet",
+      "ourWidthMM": 254,
+      "ourHeightMM": 152.4,
+      "basis": "manual",
+      "cardinality": "many:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "UGEE/M708 V3.json",
+      "otdName": "UGEE M708 V3",
+      "otdVendor": "UGEE",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": "ugee.tablet.m708",
+      "entityIds": [
+        "ugee.tablet.m708"
+      ],
+      "modelId": "M708",
+      "modelName": "M708 Pen Tablet",
+      "ourWidthMM": 254,
+      "ourHeightMM": 152.4,
+      "basis": "manual",
+      "cardinality": "many:1",
+      "audit": "approved"
     },
     {
       "otdFile": "UGEE/M708.json",
@@ -2822,11 +4522,15 @@
       "otdWidthMM": 200,
       "otdHeightMM": 120,
       "entityId": "ugee.tablet.m708",
+      "entityIds": [
+        "ugee.tablet.m708"
+      ],
       "modelId": "M708",
       "modelName": "M708 Pen Tablet",
       "ourWidthMM": 254,
       "ourHeightMM": 152.4,
       "basis": "id",
+      "cardinality": "many:1",
       "audit": "unclear"
     },
     {
@@ -2836,11 +4540,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "ugee.tablet.m808",
+      "entityIds": [
+        "ugee.tablet.m808"
+      ],
       "modelId": "M808",
       "modelName": "M808 Drawing Tablet",
       "ourWidthMM": 254,
       "ourHeightMM": 158.75,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2850,11 +4558,15 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": "ugee.tablet.m908",
+      "entityIds": [
+        "ugee.tablet.m908"
+      ],
       "modelId": "M908",
       "modelName": "M908 Drawing Tablet",
       "ourWidthMM": 254,
       "ourHeightMM": 158.75,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2864,11 +4576,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 160,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2878,11 +4592,13 @@
       "otdWidthMM": 159.99,
       "otdHeightMM": 99.97,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2892,11 +4608,15 @@
       "otdWidthMM": 263.22,
       "otdHeightMM": 148.055,
       "entityId": "ugee.tablet.u1200",
+      "entityIds": [
+        "ugee.tablet.u1200"
+      ],
       "modelId": "U1200",
       "modelName": "U1200 Drawing Monitor",
       "ourWidthMM": 263.2,
       "ourHeightMM": 148.1,
       "basis": "id+area",
+      "cardinality": "1:1",
       "audit": "approved"
     },
     {
@@ -2906,12 +4626,34 @@
       "otdWidthMM": 344.14,
       "otdHeightMM": 193.57,
       "entityId": "ugee.tablet.u1600",
+      "entityIds": [
+        "ugee.tablet.u1600"
+      ],
       "modelId": "U1600",
       "modelName": "U1600 Drawing Monitor",
       "ourWidthMM": 341,
       "ourHeightMM": 191.8,
       "basis": "id",
-      "audit": "unreviewed"
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "UGEE/UE16.json",
+      "otdName": "UGEE UE16",
+      "otdVendor": "UGEE",
+      "otdWidthMM": 340.995,
+      "otdHeightMM": 191.995,
+      "entityId": "ugee.tablet.ue16",
+      "entityIds": [
+        "ugee.tablet.ue16"
+      ],
+      "modelId": "UE16",
+      "modelName": "Drawing Monitor UE16",
+      "ourWidthMM": 341,
+      "ourHeightMM": 191.8,
+      "basis": "id+area",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Gaomon/1060 Pro.json",
@@ -2920,11 +4662,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2934,11 +4678,29 @@
       "otdWidthMM": 256.3,
       "otdHeightMM": 144.2,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/GM156HD (16K).json",
+      "otdName": "Gaomon GM156HD (16K)",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 344.2,
+      "otdHeightMM": 193.6,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2948,11 +4710,13 @@
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2962,11 +4726,13 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -2976,25 +4742,45 @@
       "otdWidthMM": 200,
       "otdHeightMM": 125,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/M10K Pro (16K).json",
+      "otdName": "Gaomon M10K Pro (16K)",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
       "otdFile": "Gaomon/M10K Pro.json",
       "otdName": "Gaomon M10K Pro",
       "otdVendor": "Gaomon",
-      "otdWidthMM": 254.1,
+      "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3003,13 +4789,17 @@
       "otdVendor": "Gaomon",
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "gaomon.tablet.m10k2018",
+      "entityIds": [
+        "gaomon.tablet.m10k2018"
+      ],
+      "modelId": "M10K-2018",
+      "modelName": "M10K 2018",
+      "ourWidthMM": 255,
+      "ourHeightMM": 159,
+      "basis": "manual",
+      "cardinality": "1:1",
+      "audit": "approved"
     },
     {
       "otdFile": "Gaomon/M1220.json",
@@ -3018,11 +4808,13 @@
       "otdWidthMM": 258.5,
       "otdHeightMM": 161.55,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3032,11 +4824,45 @@
       "otdWidthMM": 258.5,
       "otdHeightMM": 171.525,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/M5 V2.json",
+      "otdName": "Gaomon M5 V2",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 177.8,
+      "otdHeightMM": 110,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/M5.json",
+      "otdName": "Gaomon M5",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 179.15,
+      "otdHeightMM": 118.5,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3046,11 +4872,29 @@
       "otdWidthMM": 254,
       "otdHeightMM": 158.75,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/M7.json",
+      "otdName": "Gaomon M7",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 258.445,
+      "otdHeightMM": 171.54,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3060,11 +4904,13 @@
       "otdWidthMM": 258.465,
       "otdHeightMM": 161.535,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3074,11 +4920,13 @@
       "otdWidthMM": 258.465,
       "otdHeightMM": 161.535,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3088,25 +4936,45 @@
       "otdWidthMM": 256.32,
       "otdHeightMM": 144.18,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/PD1320.json",
+      "otdName": "Gaomon PD1320",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 293.76,
+      "otdHeightMM": 165.24,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
       "otdFile": "Gaomon/PD156 Pro.json",
       "otdName": "Gaomon PD156 Pro",
       "otdVendor": "Gaomon",
-      "otdWidthMM": 344.4,
+      "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3116,11 +4984,13 @@
       "otdWidthMM": 344.16,
       "otdHeightMM": 193.59,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3130,25 +5000,29 @@
       "otdWidthMM": 344.2,
       "otdHeightMM": 193.6,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
       "otdFile": "Gaomon/PD2200.json",
       "otdName": "Gaomon PD2200",
       "otdVendor": "Gaomon",
-      "otdWidthMM": 476.765,
+      "otdWidthMM": 476.725,
       "otdHeightMM": 268.225,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3158,11 +5032,29 @@
       "otdWidthMM": 160,
       "otdHeightMM": 120,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/S620 (16K).json",
+      "otdName": "Gaomon S620 (16K)",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 165.1,
+      "otdHeightMM": 101.6,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3172,11 +5064,13 @@
       "otdWidthMM": 165.1,
       "otdHeightMM": 101.6,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3186,25 +5080,45 @@
       "otdWidthMM": 129.3,
       "otdHeightMM": 80.8,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
       "otdFile": "Gaomon/S830.json",
       "otdName": "Gaomon S830",
       "otdVendor": "Gaomon",
-      "otdWidthMM": 182.3,
+      "otdWidthMM": 172.3,
       "otdHeightMM": 107.7,
       "entityId": null,
+      "entityIds": [],
       "modelId": null,
       "modelName": null,
       "ourWidthMM": null,
       "ourHeightMM": null,
       "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "Gaomon/WH851.json",
+      "otdName": "Gaomon WH851",
+      "otdVendor": "Gaomon",
+      "otdWidthMM": 203.2,
+      "otdHeightMM": 127,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
       "audit": null
     },
     {
@@ -3213,13 +5127,18 @@
       "otdVendor": "XenceLabs",
       "otdWidthMM": 261.62,
       "otdHeightMM": 148,
-      "entityId": null,
-      "modelId": null,
-      "modelName": null,
-      "ourWidthMM": null,
-      "ourHeightMM": null,
-      "basis": "none",
-      "audit": null
+      "entityId": "xencelabs.tablet.bph1212wv1",
+      "entityIds": [
+        "xencelabs.tablet.bph1212wv1",
+        "xencelabs.tablet.bph1212wv2"
+      ],
+      "modelId": "BPH1212W-V1",
+      "modelName": "Pen Tablet Medium V1",
+      "ourWidthMM": 262.4,
+      "ourHeightMM": 147.4,
+      "basis": "manual",
+      "cardinality": "1:many",
+      "audit": "approved"
     },
     {
       "otdFile": "XenceLabs/Pen Tablet Small.json",
@@ -3228,11 +5147,305 @@
       "otdWidthMM": 178,
       "otdHeightMM": 101,
       "entityId": "xencelabs.tablet.bph0812wa",
+      "entityIds": [
+        "xencelabs.tablet.bph0812wa"
+      ],
       "modelId": "BPH0812W-A",
       "modelName": "Pen Tablet Small",
       "ourWidthMM": 176,
       "ourHeightMM": 99,
       "basis": "name+area",
+      "cardinality": "1:1",
+      "audit": "approved"
+    },
+    {
+      "otdFile": "VEIKK/A15 Pro.json",
+      "otdName": "VEIKK A15 Pro",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/A15 V2.json",
+      "otdName": "VEIKK A15 V2",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/A15.json",
+      "otdName": "VEIKK A15",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/A30 V2.json",
+      "otdName": "VEIKK A30 V2",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/A30.json",
+      "otdName": "VEIKK A30",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/A50 (Variant 2).json",
+      "otdName": "VEIKK A50 (Variant 2)",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/A50.json",
+      "otdName": "VEIKK A50",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 152.4,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/S640 V2.json",
+      "otdName": "VEIKK S640 V2",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 152.4,
+      "otdHeightMM": 101.6,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/S640.json",
+      "otdName": "VEIKK S640",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 152.4,
+      "otdHeightMM": 101.6,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK1060.json",
+      "otdName": "VEIKK VK1060",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK1060PRO.json",
+      "otdName": "VEIKK VK1060PRO",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK1200.json",
+      "otdName": "VEIKK VK1200",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 294.4,
+      "otdHeightMM": 165.6,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK2200PRO.json",
+      "otdName": "VEIKK VK2200PRO",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 476,
+      "otdHeightMM": 268,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK430 V2.json",
+      "otdName": "VEIKK VK430 V2",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 101.6,
+      "otdHeightMM": 76.2,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK430.json",
+      "otdName": "VEIKK VK430",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 101.6,
+      "otdHeightMM": 76.2,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK640.json",
+      "otdName": "VEIKK VK640",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 152.4,
+      "otdHeightMM": 101.6,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VK850.json",
+      "otdName": "VEIKK VK850",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 203.2,
+      "otdHeightMM": 127,
+      "entityId": null,
+      "entityIds": [],
+      "modelId": null,
+      "modelName": null,
+      "ourWidthMM": null,
+      "ourHeightMM": null,
+      "basis": "none",
+      "cardinality": "unmatched",
+      "audit": null
+    },
+    {
+      "otdFile": "VEIKK/VO1060.json",
+      "otdName": "VEIKK Voila (VO1060)",
+      "otdVendor": "VEIKK",
+      "otdWidthMM": 254,
+      "otdHeightMM": 158.75,
+      "entityId": "veikk.tablet.vo1060",
+      "entityIds": [
+        "veikk.tablet.vo1060"
+      ],
+      "modelId": "VO1060",
+      "modelName": "Voila L",
+      "ourWidthMM": 254,
+      "ourHeightMM": 152.4,
+      "basis": "id",
+      "cardinality": "1:1",
       "audit": "approved"
     }
   ]
