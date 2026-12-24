@@ -10,7 +10,7 @@
  * identical file (no wall-clock noise — provenance is the commit, not "now").
  *
  * Usage:
- *   node extract-otd-configs.mjs            # latest master
+ *   node extract-otd-configs.mjs            # latest 0.6.x (OTD's default branch)
  *   node extract-otd-configs.mjs <ref|sha>  # pin to a ref or SHA
  *   GITHUB_TOKEN=… node extract-otd-configs.mjs   # raise API limit
  *
@@ -27,7 +27,7 @@ import { fileURLToPath } from 'url';
 const OWNER = 'OpenTabletDriver';
 const REPO = 'OpenTabletDriver';
 const PREFIX = 'OpenTabletDriver.Configurations/Configurations/';
-const REF = process.argv[2] || 'master';
+const REF = process.argv[2] || '0.6.x';
 const CONCURRENCY = 12;
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
