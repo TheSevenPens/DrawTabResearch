@@ -17,6 +17,8 @@ Research on drawing tablets, pen displays, drivers, and related software. Each i
 
 - [osu! Drawing Tablet Usage Analysis](investigations/osu-drawtab-usage/README.md) preserves dated `osuconfigs.com` and osu! community snapshots, anonymized `CTL-472` active area CSVs, and reproducible chart scripts supporting DrawingTabletDocs.
 
+- [OpenTabletDriver Tablet Mapping](investigations/otd-tablet-mapping/README.md) preserves a snapshot of OpenTabletDriver's tablet configurations, the match from each one to a DrawTabData tablet, and the hand-made review verdicts.
+
 ## OpenTabletDriver on Linux
 
 - [Install OpenTabletDriver](otd-linux-install-guide/linux-otd-install.md)
