@@ -6,6 +6,7 @@ Public-source export of the original research, not a reconstruction from today's
 | --- | --- |
 | [evidence.json](evidence.json) | 398 original model identities and assessments, and 564 public evidence records. Includes source URLs, date precision, geography, event type, model applicability, and source independence. |
 | [judgment-audit-2026-11-01.json](judgment-audit-2026-11-01.json) | 398 historical judgments, including baseline comparison, original category, recommendations, and source IDs. |
+| [followup-2026-12-24.json](followup-2026-12-24.json) | Follow-up pass (Dec 24, 2026) covering all 115 undated (10) and year-only (105) tablets against DrawTabData commit `655938d`, with proposed dates (`YYYY-MM-DD`, `YYYY-MM`, or `YYYY`), confidence levels, source URLs, applied/deferred status, and 5 companion pen `ReleaseYear` adjustments. Leaves the Oct/Nov 2026 baseline files untouched. |
 
 ## How to read it
 
